@@ -75,3 +75,49 @@ export const SITE_VERIFICATION = {
   bing: "",
   yandex: "",
 } as const;
+
+/**
+ * Xizmat ko‘rsatuvchi — «Aloqa», «Ommaviy oferta» va «Maxfiylik siyosati»
+ * sahifalari hamda Organization JSON-LD uchun. Egasi (2026-10-20): yakka
+ * tartibdagi tadbirkor (YaTT). Ism-familiya, STIR va telefon egasi bergach
+ * yoziladi — to‘qib yozilmaydi. Bo‘sh maydon sahifada KO‘RSATILMAYDI.
+ */
+export const LEGAL_ENTITY: {
+  form: "yatt" | "llc" | "self" | "none";
+  /** YaTT ism-familiyasi (yoki yuridik shaxs nomi) */
+  name: string;
+  /** STIR (INN) */
+  stir: string;
+  /** Aloqa telefoni — +998 formatida; bo‘sh bo‘lsa chiqmaydi */
+  phone: string;
+  /** Manzil (ixtiyoriy) */
+  address: string;
+  /** Oferta va maxfiylik siyosati amal qila boshlagan sana (ISO) */
+  effectiveDate: string;
+} = {
+  form: "yatt",
+  name: "",
+  stir: "",
+  phone: "",
+  address: "",
+  effectiveDate: "2026-10-20",
+};
+
+/** Hujjatlarda ijrochi qanday ataladi (uz/ru/en). Nom bo‘sh bo‘lsa — faqat shakl. */
+export function legalEntityLabel(locale: string): string {
+  const form = {
+    yatt: { uz: "Yakka tartibdagi tadbirkor", ru: "Индивидуальный предприниматель", en: "Individual entrepreneur" },
+    llc: { uz: "MChJ", ru: "ООО", en: "LLC" },
+    self: { uz: "O‘zini o‘zi band qilgan shaxs", ru: "Самозанятый", en: "Self-employed individual" },
+    none: { uz: "Xizmat egasi", ru: "Владелец сервиса", en: "Service owner" },
+  }[LEGAL_ENTITY.form];
+  const f = form[locale as "uz" | "ru" | "en"] ?? form.uz;
+  return LEGAL_ENTITY.name ? `${f} ${LEGAL_ENTITY.name}` : `${f} (StarsPaymee)`;
+}
+
+/**
+ * Yandex Metrica hisoblagich raqami (8 xonali). Bo‘sh — kod umuman ulanmaydi.
+ * Egasi metrika.yandex.ru da yaratib, raqamni bergach shu yerga yoziladi.
+ * Webvisor (sessiya yozuvi) ataylab o‘chiq — maxfiylik siyosatida shunday deyilgan.
+ */
+export const YANDEX_METRICA_ID: string = "";

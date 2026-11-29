@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState, type CSSProperties } from "react";
+import { CalendarClock, PackageCheck, Star, Users } from "lucide-react";
 
 /**
  * `/instagram` dagi raqamlar — ANIQ va JONLI (egasining so'rovi, 2026-09-27).
@@ -30,6 +31,7 @@ const FIELDS: Record<Exclude<LiveStatId, "years">, { key: string; max: number }>
 
 const POLL_MS = 30_000;
 const COUNT_MS = 900;
+const STAT_ICONS = { stars: Star, orders: PackageCheck, users: Users, years: CalendarClock };
 
 /** `formatStatNumber` (lib/live-stats.ts) bilan aynan bir xil — server va brauzer matni mos kelsin. */
 function fmt(value: number, locale: string): string {
@@ -37,35 +39,40 @@ function fmt(value: number, locale: string): string {
   return locale !== "en" ? text.replace(".", ",") : text;
 }
 
-/** Yangi son kelganda eskisidan unga sanab o'tadi; harakat o'chirilgan bo'lsa — darhol. */
-function useCountUp(target: number): number {
+/** Birinchi ko'rinishda noldan, keyingi yangilanishda oldingi sondan sanaydi. */
+function useCountUp(target: number, entered: boolean): number {
   const [shown, setShown] = useState(target);
   const shownRef = useRef(target);
+  const started = useRef(false);
 
   useEffect(() => {
-    const start = shownRef.current;
+    if (!entered) return;
+    const start = started.current ? shownRef.current : 0;
+    started.current = true;
     if (start === target) return;
-    // Harakat o'chirilgan bo'lsa — birinchi kadrdayoq yangi son
     const duration = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : COUNT_MS;
-    const t0 = performance.now();
+    const precision = Number.isInteger(target) && Number.isInteger(start) ? 1 : 100;
+    let t0: number | undefined;
     let raf = 0;
     const step = (now: number) => {
+      t0 ??= now;
       const k = duration ? Math.min(1, (now - t0) / duration) : 1;
       const eased = 1 - (1 - k) ** 3;
-      const v = Math.round(start + (target - start) * eased);
+      const v = k === 1 ? target : Math.round((start + (target - start) * eased) * precision) / precision;
       shownRef.current = v;
       setShown(v);
       if (k < 1) raf = requestAnimationFrame(step);
     };
     raf = requestAnimationFrame(step);
     return () => cancelAnimationFrame(raf);
-  }, [target]);
+  }, [target, entered]);
 
-  return shown;
+  return entered ? shown : target;
 }
 
-function Stat({ value, label, locale }: { value: number; label: string; locale: string }) {
-  const shown = useCountUp(value);
+function Stat({ id, value, label, locale, entered }: LiveStatTile & { locale: string; entered: boolean }) {
+  const shown = useCountUp(value, entered);
+  const Icon = STAT_ICONS[id];
   // Son o'zgarganini render paytida aniqlaymiz (effect'da emas) — bir lahza yonadi
   const [prev, setPrev] = useState(value);
   const [bump, setBump] = useState(false);
@@ -76,9 +83,12 @@ function Stat({ value, label, locale }: { value: number; label: string; locale: 
 
   return (
     <div className="ig-stat">
-      <b className={bump ? "is-bump" : undefined} onAnimationEnd={() => setBump(false)}>
-        {fmt(shown, locale)}
-      </b>
+      <div className="ig-stat-value">
+        <Icon className={`ig-stat-icon is-${id}`} size={18} strokeWidth={2.1} aria-hidden="true" />
+        <b className={bump ? "is-bump" : undefined} onAnimationEnd={() => setBump(false)}>
+          {fmt(shown, locale)}
+        </b>
+      </div>
       <span>{label}</span>
     </div>
   );
@@ -99,9 +109,22 @@ export function LiveStats({
   className?: string;
   style?: CSSProperties;
 }) {
+  const section = useRef<HTMLElement>(null);
+  const [entered, setEntered] = useState(false);
   const [values, setValues] = useState<Partial<Record<LiveStatId, number>>>(() =>
     Object.fromEntries(tiles.map((t) => [t.id, t.value])),
   );
+
+  useEffect(() => {
+    if (!section.current || !("IntersectionObserver" in window)) return;
+    const observer = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) return;
+      observer.disconnect();
+      setEntered(true);
+    }, { threshold: 0.15 });
+    observer.observe(section.current);
+    return () => observer.disconnect();
+  }, []);
 
   useEffect(() => {
     let alive = true;
@@ -140,9 +163,9 @@ export function LiveStats({
   }, [apiBase]);
 
   return (
-    <section className={className} style={style} aria-label={ariaLabel}>
+    <section ref={section} className={className} style={style} aria-label={ariaLabel}>
       {tiles.map((t) => (
-        <Stat key={t.id} value={values[t.id] ?? t.value} label={t.label} locale={locale} />
+        <Stat key={t.id} {...t} value={values[t.id] ?? t.value} locale={locale} entered={entered} />
       ))}
     </section>
   );

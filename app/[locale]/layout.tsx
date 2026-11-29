@@ -242,8 +242,8 @@ export default async function LocaleLayout({ children, params }: Props) {
           <JsonLd data={rootGraphLd} />
           {children}
         </NextIntlClientProvider>
-        {/* Vercel Web Analytics — tashriflar va sahifa ko‘rishlarini sanaydi. */}
-        <Analytics />
+        {/* Tashrif analitikasi — saytning o‘z domenidan yuklanadi. */}
+        <Analytics scriptSrc="/_t/s.js" />
         {/* Botga bosishlarni konversiya hodisasi sifatida yozadi. */}
         <TelegramClickTracker />
         {/* Speed Insights — real foydalanuvchilarda Core Web Vitals (LCP/CLS/INP). */}
