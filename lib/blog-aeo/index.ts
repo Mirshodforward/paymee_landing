@@ -247,6 +247,8 @@ import { post as p253 } from "./posts/253-telegram-stars-21-kunlik-kutish-muddat
 import { post as p254 } from "./posts/254-telegram-kanalga-sovga-yuborish";
 // 2026-12-02 (Avtoblogyoz): Botda Stars to‘lovidan keyin nima qilinadi: yetkazish, takror va qaytarish
 import { post as p255 } from "./posts/255-bot-stars-tolovidan-keyin-yetkazish-qaytarish";
+// 2026-12-02 (Avtoblogyoz): XTR, /paysupport, Star reaksiya nima? Telegram Stars atamalari lug‘ati
+import { post as p256 } from "./posts/256-telegram-stars-atamalari-lugati";
 // Gift marketlar nomidan yozadigan soxta akkauntlar (Telegram ogohlantirishi)
 
 /** Barcha AEO-optimized maqolalar (sana bo‘yicha yangidan eskiga). */
@@ -322,6 +324,7 @@ export const aeoPosts: AeoPost[] = [
   p253,
   p254,
   p255,
+  p256,
 ].sort((a, b) => (a.datePublished < b.datePublished ? 1 : a.datePublished > b.datePublished ? -1 : 0));
 
 const bySlug = new Map(aeoPosts.map((p) => [p.slug, p]));
