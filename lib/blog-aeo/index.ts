@@ -237,6 +237,8 @@ import { post as p248 } from "./posts/248-biznes-uchun-stars-kop-miqdorda-tarqat
 import { post as p249 } from "./posts/249-kanal-direct-messages-stars-narxi";
 // 2026-11-30 (Avtoblogyoz): Botga Stars bilan to‘lash xavfsizmi: to‘lovdan oldin nimani tekshirasiz
 import { post as p250 } from "./posts/250-botga-stars-bilan-tolashdan-oldin-tekshiruv";
+// 2026-12-01 (Avtoblogyoz): Telegram Stars maxfiyligi: to‘lasangiz bot, kanal va do‘st nimani ko‘radi?
+import { post as p251 } from "./posts/251-telegram-stars-maxfiylik-kim-nimani-koradi";
 // Gift marketlar nomidan yozadigan soxta akkauntlar (Telegram ogohlantirishi)
 
 /** Barcha AEO-optimized maqolalar (sana bo‘yicha yangidan eskiga). */
@@ -307,6 +309,7 @@ export const aeoPosts: AeoPost[] = [
   p248,
   p249,
   p250,
+  p251,
 ].sort((a, b) => (a.datePublished < b.datePublished ? 1 : a.datePublished > b.datePublished ? -1 : 0));
 
 const bySlug = new Map(aeoPosts.map((p) => [p.slug, p]));
