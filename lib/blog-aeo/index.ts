@@ -241,6 +241,8 @@ import { post as p250 } from "./posts/250-botga-stars-bilan-tolashdan-oldin-teks
 import { post as p251 } from "./posts/251-telegram-stars-maxfiylik-kim-nimani-koradi";
 // 2026-12-01 (Avtoblogyoz): Telegram akkaunt yo‘qolsa Stars balansi nima bo‘ladi: telefon, SIM, o‘g‘irlik
 import { post as p252 } from "./posts/252-akkaunt-yoqolsa-stars-balansi-nima-boladi";
+// 2026-12-02 (Avtoblogyoz): Telegram Stars 21 kunlik kutish muddati: Stars qachon yechiladi?
+import { post as p253 } from "./posts/253-telegram-stars-21-kunlik-kutish-muddati";
 // Gift marketlar nomidan yozadigan soxta akkauntlar (Telegram ogohlantirishi)
 
 /** Barcha AEO-optimized maqolalar (sana bo‘yicha yangidan eskiga). */
@@ -313,6 +315,7 @@ export const aeoPosts: AeoPost[] = [
   p250,
   p251,
   p252,
+  p253,
 ].sort((a, b) => (a.datePublished < b.datePublished ? 1 : a.datePublished > b.datePublished ? -1 : 0));
 
 const bySlug = new Map(aeoPosts.map((p) => [p.slug, p]));
