@@ -253,6 +253,8 @@ import { post as p256 } from "./posts/256-telegram-stars-atamalari-lugati";
 import { post as p257 } from "./posts/257-bepul-telegram-stars-firibgarlik-afsonalar";
 // 2026-12-02 (Avtoblogyoz): Telegram sovg‘asini Gram yoki Stars evaziga sotish: qaysi biri foydaliroq?
 import { post as p258 } from "./posts/258-sovgani-gram-yoki-stars-evaziga-sotish";
+// 2026-12-02 (Avtoblogyoz): Telegram sovg‘a qidiruv filtri: model, fon va belgi bo‘yicha NFT topish
+import { post as p259 } from "./posts/259-telegram-sovga-bozori-yangi-qidiruv-filtrlar";
 // Gift marketlar nomidan yozadigan soxta akkauntlar (Telegram ogohlantirishi)
 
 /** Barcha AEO-optimized maqolalar (sana bo‘yicha yangidan eskiga). */
@@ -331,6 +333,7 @@ export const aeoPosts: AeoPost[] = [
   p256,
   p257,
   p258,
+  p259,
 ].sort((a, b) => (a.datePublished < b.datePublished ? 1 : a.datePublished > b.datePublished ? -1 : 0));
 
 const bySlug = new Map(aeoPosts.map((p) => [p.slug, p]));
