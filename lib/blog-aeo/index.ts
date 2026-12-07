@@ -257,6 +257,8 @@ import { post as p258 } from "./posts/258-sovgani-gram-yoki-stars-evaziga-sotish
 import { post as p259 } from "./posts/259-telegram-sovga-bozori-yangi-qidiruv-filtrlar";
 // 2026-12-02 (Avtoblogyoz): Nomimga begona bot o‘tkazildi: akkauntim bloklanadimi, nima qilaman?
 import { post as p260 } from "./posts/260-begona-bot-nomimga-otkazildi-ban-xavfi";
+// 2026-12-07 (Avtoblogyoz): Telegram ovozli xabar zaifligi: ovozli xabar telefonni buza oladimi?
+import { post as p261 } from "./posts/261-telegram-ovozli-xabar-zaiflik-yangilash";
 // Gift marketlar nomidan yozadigan soxta akkauntlar (Telegram ogohlantirishi)
 
 /** Barcha AEO-optimized maqolalar (sana bo‘yicha yangidan eskiga). */
@@ -337,6 +339,7 @@ export const aeoPosts: AeoPost[] = [
   p258,
   p259,
   p260,
+  p261,
 ].sort((a, b) => (a.datePublished < b.datePublished ? 1 : a.datePublished > b.datePublished ? -1 : 0));
 
 const bySlug = new Map(aeoPosts.map((p) => [p.slug, p]));
