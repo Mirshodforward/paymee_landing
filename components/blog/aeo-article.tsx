@@ -3,6 +3,7 @@ import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { JsonLd } from "@/components/seo/json-ld";
 import { AnswerBox, BlogFaq } from "@/components/blog/aeo-blocks";
+import { BlogCover } from "@/components/blog/blog-cover";
 import { ArrowIcon, TelegramIcon } from "@/components/v2/icons";
 import { getSiteUrl, siteConfig } from "@/lib/site";
 import { botDeepLink } from "@/lib/telegram-deeplink";
@@ -47,6 +48,7 @@ export async function AeoArticle({
     inLanguage: locale === "ru" ? "ru-RU" : locale === "en" ? "en-US" : "uz-UZ",
     author: { "@type": "Organization", name: siteConfig.name, url: base },
     publisher: { "@type": "Organization", name: siteConfig.name, url: base, logo: `${base}/logo-512.png` },
+    image: `${url}/opengraph-image`,
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
     keywords: [post.category, "Telegram", siteConfig.name, ...post.keywords].join(", "),
   };
@@ -144,6 +146,7 @@ export async function AeoArticle({
           >
             {c.title}
           </h1>
+          <BlogCover locale={locale} slug={post.slug} title={c.title} />
           <p className="sec-sub" style={{ marginTop: 18 }}>
             {c.excerpt}
           </p>

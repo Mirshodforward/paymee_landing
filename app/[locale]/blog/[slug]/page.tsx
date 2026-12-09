@@ -12,16 +12,11 @@ import { localizeBlogPost } from "@/lib/blog-i18n";
 import { getAeoPostBySlug } from "@/lib/blog-aeo";
 import { resolveAeoContent } from "@/lib/blog-aeo/types";
 import { AeoArticle } from "@/components/blog/aeo-article";
+import { BlogCover } from "@/components/blog/blog-cover";
 import { allBlogSlugInfos, getRelatedSummaries, hasTranslation } from "@/lib/blog/all";
 import { blogHreflangAlternates } from "@/lib/hreflang-alternates";
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
-
-/**
- * Sahifa o'z openGraph'ini bersa, layout'dagi og:image meros bo'lmaydi (Next.js metadata
- * ustma-ust yoziladi) — Telegram/ijtimoiy tarmoqda havola rasmsiz chiqardi. Sayt rasmi.
- */
-const OG_IMAGES = [{ url: "/opengraph-image", width: 1200, height: 630, alt: siteConfig.name }];
 
 /** Statik prerender — maqola tarkibi so‘rovga bog‘liq emas, CDN keshlay oladi. */
 export const dynamic = "force-static";
@@ -75,7 +70,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         title: `${c.title} — ${siteConfig.name}`,
         description: c.metaDescription,
         url: `${siteUrl}/${locale}/blog/${slug}`,
-        images: OG_IMAGES,
       },
     };
   }
@@ -109,7 +103,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title: `${ui.title} — ${siteConfig.name}`,
       description: ui.excerpt,
       url: `${siteUrl}/${locale}/blog/${slug}`,
-      images: OG_IMAGES,
     },
   };
 }
@@ -149,6 +142,7 @@ export default async function BlogArticlePage({ params }: Props) {
     inLanguage: locale,
     author: { "@type": "Organization", name: siteConfig.name, url: base },
     publisher: { "@type": "Organization", name: siteConfig.name, url: base },
+    image: `${url}/opengraph-image`,
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
     keywords: [post.category, "Telegram", siteConfig.name, ...(post.seoKeywords ?? [])].join(", "),
   };
@@ -212,6 +206,7 @@ export default async function BlogArticlePage({ params }: Props) {
           >
             {copy.title}
           </h1>
+          <BlogCover locale={locale} slug={post.slug} title={copy.title} />
           <p className="sec-sub" itemProp="description" style={{ marginTop: 18 }}>
             {copy.excerpt}
           </p>
