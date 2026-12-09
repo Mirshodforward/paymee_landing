@@ -11,6 +11,7 @@ export function BlogCover({ locale, slug, title }: { locale: string; slug: strin
       height={630}
       alt={title}
       loading="eager"
+      fetchPriority="high"
       style={{ width: "100%", height: "auto", borderRadius: 16, marginTop: 26 }}
     />
   );

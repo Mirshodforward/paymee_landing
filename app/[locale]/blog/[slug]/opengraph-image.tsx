@@ -1,11 +1,12 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
+import { notFound } from "next/navigation";
 import { ImageResponse } from "next/og";
 import { getPostBySlug } from "@/lib/blog-posts";
 import { localizeBlogPost } from "@/lib/blog-i18n";
 import { getAeoPostBySlug } from "@/lib/blog-aeo";
 import { resolveAeoContent } from "@/lib/blog-aeo/types";
-import { coverKeyOf } from "@/lib/og/cover-key";
+import { coverKeyOf, coverTitle, type CoverKey } from "@/lib/og/cover-key";
 import { siteConfig } from "@/lib/site";
 
 export const alt = siteConfig.name;
@@ -18,6 +19,24 @@ export { generateStaticParams } from "./page";
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
 
+/** Shrift va ikonkalar jarayon davomida bir marta o‘qiladi (har renderda emas). */
+let fontData: Promise<Buffer> | undefined;
+const icons = new Map<CoverKey, Promise<string>>();
+
+const loadFont = () =>
+  (fontData ??= readFile(path.join(process.cwd(), "public/og/fonts/DejaVuSans-Bold.ttf")));
+
+function loadIcon(key: CoverKey): Promise<string> {
+  let p = icons.get(key);
+  if (!p) {
+    p = readFile(path.join(process.cwd(), "public/og/games", `${key}.png`)).then(
+      (b) => `data:image/png;base64,${b.toString("base64")}`,
+    );
+    icons.set(key, p);
+  }
+  return p;
+}
+
 function resolveCover(locale: string, slug: string): { title: string; keywords: readonly string[] } {
   const aeo = getAeoPostBySlug(slug);
   if (aeo) {
@@ -26,7 +45,7 @@ function resolveCover(locale: string, slug: string): { title: string; keywords: 
   }
   const post = getPostBySlug(slug);
   if (post) return { title: localizeBlogPost(post).title, keywords: post.seoKeywords ?? [] };
-  return { title: siteConfig.name, keywords: [] };
+  return notFound();
 }
 
 export default async function Image({ params }: Props) {
@@ -34,10 +53,7 @@ export default async function Image({ params }: Props) {
   const { title, keywords } = resolveCover(locale, slug);
   const key = coverKeyOf(slug, keywords);
 
-  const font = await readFile(path.join(process.cwd(), "public/og/fonts/DejaVuSans-Bold.ttf"));
-  const icon = key
-    ? `data:image/png;base64,${(await readFile(path.join(process.cwd(), "public/og/games", `${key}.png`))).toString("base64")}`
-    : null;
+  const [font, icon] = await Promise.all([loadFont(), key ? loadIcon(key) : null]);
 
   return new ImageResponse(
     (
@@ -62,14 +78,14 @@ export default async function Image({ params }: Props) {
             <div
               style={{
                 display: "block",
-                fontSize: 60,
+                fontSize: 48,
                 fontWeight: 700,
                 lineHeight: 1.2,
                 color: "#fff",
-                lineClamp: 3,
+                lineClamp: 4,
               }}
             >
-              {title}
+              {coverTitle(title)}
             </div>
           </div>
           {icon ? (

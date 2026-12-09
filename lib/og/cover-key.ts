@@ -35,24 +35,38 @@ const PATTERNS: Record<CoverKey, RegExp> = {
   "asphalt-9": /asphalt/,
 };
 
-/** Matnda eng erta (kichik indeksda) tilga olingan o‘yin kaliti; topilmasa null. */
-function firstMatch(haystack: string): CoverKey | null {
-  let best: CoverKey | null = null;
-  let bestIndex = Infinity;
+/** Matnda tilga olingan barcha o‘yin kalitlari, eng erta tilga olinganidan boshlab. */
+function matches(haystack: string): CoverKey[] {
+  const found: { key: CoverKey; index: number }[] = [];
   for (const key of COVER_KEYS) {
     const index = PATTERNS[key].exec(haystack)?.index;
-    if (index !== undefined && index < bestIndex) {
-      best = key;
-      bestIndex = index;
-    }
+    if (index !== undefined) found.push({ key, index });
   }
-  return best;
+  // Barqaror saralash: teng indeksda COVER_KEYS tartibi saqlanadi.
+  return found.sort((a, b) => a.index - b.index).map((m) => m.key);
 }
 
 /**
- * Maqola qaysi o‘yin haqida ekanini aniqlaydi: avval slug, topilmasa kalit so‘zlar.
- * O‘yin haqida bo‘lmagan maqola (Stars, Premium, NFT, eSIM) uchun null.
+ * Maqola qaysi o‘yin haqida ekanini aniqlaydi.
+ * 1) Slug: bir nechta o‘yin tilga olingan bo‘lsa, eng erta tilga olingani.
+ * 2) Kalit so‘zlar: aniq bitta o‘yin chiqsa shu; bir nechta o‘yin (umumiy,
+ *    ko‘p o‘yinli maqola) yoki hech narsa bo‘lsa — null (tasodifiy ikonka yo‘q).
+ * O‘yin haqida bo‘lmagan maqola (Stars, Premium, NFT, eSIM) uchun ham null.
  */
 export function coverKeyOf(slug: string, keywords: readonly string[]): CoverKey | null {
-  return firstMatch(slug.toLowerCase()) ?? firstMatch(keywords.join(" ").toLowerCase());
+  const fromSlug = matches(slug.toLowerCase())[0];
+  if (fromSlug) return fromSlug;
+  const fromKeywords = matches(keywords.join(" ").toLowerCase());
+  return fromKeywords.length === 1 ? fromKeywords[0] : null;
+}
+
+/**
+ * Muqova sarlavhasidan emoji/piktogrammalarni olib tashlaydi: shriftda ular yo‘q,
+ * next/og esa ularni twemoji CDN’dan yuklashga urinadi (build vaqtida tarmoqqa bog‘liqlik).
+ */
+export function coverTitle(title: string): string {
+  return title
+    .replace(/\p{Extended_Pictographic}|\uFE0F|\u200D/gu, "")
+    .replace(/\s+/g, " ")
+    .trim();
 }
