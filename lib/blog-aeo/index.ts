@@ -271,6 +271,8 @@ import { post as p265 } from "./posts/265-robux-sotib-olish-ozbekistonda";
 import { post as p266 } from "./posts/266-standoff-2-gold-sotib-olish";
 // 2026-12-10 (Avtoblogyoz): 50 mingga Free Fire olmosi: qancha chiqadi, 30–100 ming so‘m hisobi
 import { post as p267 } from "./posts/267-50-ming-somga-free-fire-olmos";
+// 2026-12-10 (Avtoblogyoz): PUBG RP qancha UC: Royale Pass uchun yana nechta UC kerak?
+import { post as p268 } from "./posts/268-pubg-royale-pass-uchun-qancha-uc-kerak";
 // Gift marketlar nomidan yozadigan soxta akkauntlar (Telegram ogohlantirishi)
 
 /** Barcha AEO-optimized maqolalar (sana bo‘yicha yangidan eskiga). */
@@ -358,6 +360,7 @@ export const aeoPosts: AeoPost[] = [
   p265,
   p266,
   p267,
+  p268,
 ].sort((a, b) => (a.datePublished < b.datePublished ? 1 : a.datePublished > b.datePublished ? -1 : 0));
 
 const bySlug = new Map(aeoPosts.map((p) => [p.slug, p]));
