@@ -267,6 +267,8 @@ import { post as p263 } from "./posts/263-ilovada-stars-tolov-balans-yangilanmad
 import { post as p264 } from "./posts/264-telegram-restore-akkauntni-tiklash-sahifasi";
 // 2026-12-09 (Avtoblogyoz): Robux sotib olish O‘zbekistonda: birinchi xarid nimadan boshlanadi?
 import { post as p265 } from "./posts/265-robux-sotib-olish-ozbekistonda";
+// 2026-12-10 (Avtoblogyoz): Standoff 2 Gold sotib olish: telefonda birinchi xarid nimadan boshlanadi?
+import { post as p266 } from "./posts/266-standoff-2-gold-sotib-olish";
 // Gift marketlar nomidan yozadigan soxta akkauntlar (Telegram ogohlantirishi)
 
 /** Barcha AEO-optimized maqolalar (sana bo‘yicha yangidan eskiga). */
@@ -352,6 +354,7 @@ export const aeoPosts: AeoPost[] = [
   p263,
   p264,
   p265,
+  p266,
 ].sort((a, b) => (a.datePublished < b.datePublished ? 1 : a.datePublished > b.datePublished ? -1 : 0));
 
 const bySlug = new Map(aeoPosts.map((p) => [p.slug, p]));
