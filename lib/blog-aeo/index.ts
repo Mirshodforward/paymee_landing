@@ -269,6 +269,8 @@ import { post as p264 } from "./posts/264-telegram-restore-akkauntni-tiklash-sah
 import { post as p265 } from "./posts/265-robux-sotib-olish-ozbekistonda";
 // 2026-12-10 (Avtoblogyoz): Standoff 2 Gold sotib olish: telefonda birinchi xarid nimadan boshlanadi?
 import { post as p266 } from "./posts/266-standoff-2-gold-sotib-olish";
+// 2026-12-10 (Avtoblogyoz): 50 mingga Free Fire olmosi: qancha chiqadi, 30–100 ming so‘m hisobi
+import { post as p267 } from "./posts/267-50-ming-somga-free-fire-olmos";
 // Gift marketlar nomidan yozadigan soxta akkauntlar (Telegram ogohlantirishi)
 
 /** Barcha AEO-optimized maqolalar (sana bo‘yicha yangidan eskiga). */
@@ -355,6 +357,7 @@ export const aeoPosts: AeoPost[] = [
   p264,
   p265,
   p266,
+  p267,
 ].sort((a, b) => (a.datePublished < b.datePublished ? 1 : a.datePublished > b.datePublished ? -1 : 0));
 
 const bySlug = new Map(aeoPosts.map((p) => [p.slug, p]));
