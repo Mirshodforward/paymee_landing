@@ -277,6 +277,8 @@ import { post as p268 } from "./posts/268-pubg-royale-pass-uchun-qancha-uc-kerak
 import { post as p269 } from "./posts/269-robux-narxi-paketlar-somda";
 // 2026-12-11 (Avtoblogyoz): CODM Garena yoki Global? Call of Duty: Mobile versiyasini tekshirish
 import { post as p270 } from "./posts/270-codm-garena-yoki-global-versiyani-aniqlash";
+// 2026-12-11 (Avtoblogyoz): Standoff 2 Gold narxi: 100, 500 va 1 000 Gold necha so‘m turadi?
+import { post as p271 } from "./posts/271-standoff-2-gold-narxi-somda";
 // Gift marketlar nomidan yozadigan soxta akkauntlar (Telegram ogohlantirishi)
 
 /** Barcha AEO-optimized maqolalar (sana bo‘yicha yangidan eskiga). */
@@ -367,6 +369,7 @@ export const aeoPosts: AeoPost[] = [
   p268,
   p269,
   p270,
+  p271,
 ].sort((a, b) => (a.datePublished < b.datePublished ? 1 : a.datePublished > b.datePublished ? -1 : 0));
 
 const bySlug = new Map(aeoPosts.map((p) => [p.slug, p]));
