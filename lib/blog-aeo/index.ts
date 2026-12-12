@@ -283,6 +283,8 @@ import { post as p271 } from "./posts/271-standoff-2-gold-narxi-somda";
 import { post as p272 } from "./posts/272-bigo-live-sovga-uchun-kimning-id-siga-olmos";
 // 2026-12-12 (Avtoblogyoz): Mobile Legends Weekly Pass yoki olmos: bugungi skin uchun qaysi biri?
 import { post as p273 } from "./posts/273-mlbb-weekly-pass-yoki-olmos-paketi";
+// 2026-12-12 (Avtoblogyoz): Steam balans 1 ga 1: $10 tanlasam hamyonga qancha tushadi?
+import { post as p274 } from "./posts/274-steam-balans-1-ga-1-10-dollar";
 // Gift marketlar nomidan yozadigan soxta akkauntlar (Telegram ogohlantirishi)
 
 /** Barcha AEO-optimized maqolalar (sana bo‘yicha yangidan eskiga). */
@@ -376,6 +378,7 @@ export const aeoPosts: AeoPost[] = [
   p271,
   p272,
   p273,
+  p274,
 ].sort((a, b) => (a.datePublished < b.datePublished ? 1 : a.datePublished > b.datePublished ? -1 : 0));
 
 const bySlug = new Map(aeoPosts.map((p) => [p.slug, p]));
