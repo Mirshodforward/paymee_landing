@@ -289,6 +289,8 @@ import { post as p274 } from "./posts/274-steam-balans-1-ga-1-10-dollar";
 import { post as p275 } from "./posts/275-brawl-stars-skin-gems-yoki-brawl-pass";
 // 2026-12-13 (Avtoblogyoz): NFT ijara narxi: botdagi summa bir kunlikmi yoki butun muddatlikmi?
 import { post as p276 } from "./posts/276-nft-ijara-narxi-somda-hisoblash";
+// 2026-12-13 (Avtoblogyoz): Turkiya eSIM raqam beradimi: +90 raqam va qo‘ng‘iroq qachon bo‘ladi?
+import { post as p277 } from "./posts/277-turkiya-esim-raqam-beradimi";
 // Gift marketlar nomidan yozadigan soxta akkauntlar (Telegram ogohlantirishi)
 
 /** Barcha AEO-optimized maqolalar (sana bo‘yicha yangidan eskiga). */
@@ -385,6 +387,7 @@ export const aeoPosts: AeoPost[] = [
   p274,
   p275,
   p276,
+  p277,
 ].sort((a, b) => (a.datePublished < b.datePublished ? 1 : a.datePublished > b.datePublished ? -1 : 0));
 
 const bySlug = new Map(aeoPosts.map((p) => [p.slug, p]));
