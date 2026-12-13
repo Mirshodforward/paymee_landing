@@ -287,6 +287,8 @@ import { post as p273 } from "./posts/273-mlbb-weekly-pass-yoki-olmos-paketi";
 import { post as p274 } from "./posts/274-steam-balans-1-ga-1-10-dollar";
 // 2026-12-12 (Avtoblogyoz): Brawl Stars Gems yoki Pass: aniq skin uchun qaysi birini olish kerak?
 import { post as p275 } from "./posts/275-brawl-stars-skin-gems-yoki-brawl-pass";
+// 2026-12-13 (Avtoblogyoz): NFT ijara narxi: botdagi summa bir kunlikmi yoki butun muddatlikmi?
+import { post as p276 } from "./posts/276-nft-ijara-narxi-somda-hisoblash";
 // Gift marketlar nomidan yozadigan soxta akkauntlar (Telegram ogohlantirishi)
 
 /** Barcha AEO-optimized maqolalar (sana bo‘yicha yangidan eskiga). */
@@ -382,6 +384,7 @@ export const aeoPosts: AeoPost[] = [
   p273,
   p274,
   p275,
+  p276,
 ].sort((a, b) => (a.datePublished < b.datePublished ? 1 : a.datePublished > b.datePublished ? -1 : 0));
 
 const bySlug = new Map(aeoPosts.map((p) => [p.slug, p]));
