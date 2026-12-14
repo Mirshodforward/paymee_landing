@@ -295,6 +295,8 @@ import { post as p277 } from "./posts/277-turkiya-esim-raqam-beradimi";
 import { post as p278 } from "./posts/278-blood-strike-bc-nima-gold";
 // 2026-12-14 (Avtoblogyoz): Free Fire olmos narxi: 110, 341 va 572 olmos necha so‘m turadi?
 import { post as p279 } from "./posts/279-free-fire-olmos-narxi-110-341-572";
+// 2026-12-14 (Avtoblogyoz): 325 UC yoki 660 UC: PUBG Mobile’da ikkita 325 olish foydaliroqmi?
+import { post as p280 } from "./posts/280-pubg-325-uc-yoki-660-uc";
 // Gift marketlar nomidan yozadigan soxta akkauntlar (Telegram ogohlantirishi)
 
 /** Barcha AEO-optimized maqolalar (sana bo‘yicha yangidan eskiga). */
@@ -394,6 +396,7 @@ export const aeoPosts: AeoPost[] = [
   p277,
   p278,
   p279,
+  p280,
 ].sort((a, b) => (a.datePublished < b.datePublished ? 1 : a.datePublished > b.datePublished ? -1 : 0));
 
 const bySlug = new Map(aeoPosts.map((p) => [p.slug, p]));
