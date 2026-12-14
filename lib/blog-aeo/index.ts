@@ -293,6 +293,8 @@ import { post as p276 } from "./posts/276-nft-ijara-narxi-somda-hisoblash";
 import { post as p277 } from "./posts/277-turkiya-esim-raqam-beradimi";
 // 2026-12-14 (Avtoblogyoz): Blood Strike BC nima: Gold bilan bir xil valyutami yoki boshqami?
 import { post as p278 } from "./posts/278-blood-strike-bc-nima-gold";
+// 2026-12-14 (Avtoblogyoz): Free Fire olmos narxi: 110, 341 va 572 olmos necha so‘m turadi?
+import { post as p279 } from "./posts/279-free-fire-olmos-narxi-110-341-572";
 // Gift marketlar nomidan yozadigan soxta akkauntlar (Telegram ogohlantirishi)
 
 /** Barcha AEO-optimized maqolalar (sana bo‘yicha yangidan eskiga). */
@@ -391,6 +393,7 @@ export const aeoPosts: AeoPost[] = [
   p276,
   p277,
   p278,
+  p279,
 ].sort((a, b) => (a.datePublished < b.datePublished ? 1 : a.datePublished > b.datePublished ? -1 : 0));
 
 const bySlug = new Map(aeoPosts.map((p) => [p.slug, p]));
