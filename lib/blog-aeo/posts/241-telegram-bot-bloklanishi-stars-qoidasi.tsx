@@ -370,7 +370,7 @@ function EnBody() {
       <p>Bot owners got a message from Telegram titled “Payments for digital goods and services”. The message says that in bots and mini apps, “digital goods can only be sold for Telegram Stars”. It also warns that any bot or mini app breaking the rule “may be blocked at any time, without warning”.</p>
       <p>On November 17, Durov published a short post on his channel: “Telegram bots and mini apps can accept only Stars (*Grams) for digital services”.</p>
       <p>Neither text appears as a separate announcement on telegram.org or core.telegram.org. That’s why we quote them from copies and say who wrote each statement.</p>
-      <p>The rule itself isn’t new. According to the official documentation, payments for digital goods and services made through bots and mini apps must use Telegram Stars only. The developer terms say these payments can’t go through third-party payment providers, and that such transactions must be completed entirely by exchanging Stars. Two things are new: Telegram is now checking whether bots follow the rule, and it has openly warned that bots can be blocked. We explain why Telegram is gradually moving to Stars in <Link href="/blog/nega-telegram-hammasini-stars-ga-otkazmoqda">a separate article</Link>.</p>
+      <p>The rule itself isn’t new. According to the official documentation, payments for digital goods and services made through bots and mini apps must use Telegram Stars only. The developer terms say these payments can’t go through third-party payment providers, and that such transactions must be completed entirely by exchanging Stars. Two things are new: Telegram is now checking whether bots follow the rule, and it has openly warned that bots can be blocked. Below, we explain why this rule applies to digital purchases.</p>
       <InlineCta text={"Get Telegram Stars, Premium or gifts in som — only a @username is needed, delivered in seconds."} />
       <h2 id="nima-raqamli-xizmat-hisoblanadi-va">What counts as a digital service, and what counts as physical goods?</h2>
       <p>The Telegram notice gives four examples of digital services:</p>
@@ -444,7 +444,7 @@ function EnBody() {
         <li>The minimum withdrawal amount is given as a parameter in the documentation, not as a number, so we don’t quote a figure here.</li>
       </ul>
       <p>If your bot works with crypto: according to the Telegram notice, only GRAM may be used for crypto operations other than storing, exchanging and swapping. This comes from the notice, so also check your project against the developer terms.</p>
-      <p>The coding side is covered in detail in our articles on <Link href="/blog/telegram-botga-stars-tolovini-ulash">adding Stars payments to a bot</Link> and <Link href="/blog/telegram-stars-api-nima-ulanish">connecting to the Stars API</Link>.</p>
+      <p>The coding side is covered in detail in our articles on <a href="https://core.telegram.org/bots/payments-stars" target="_blank" rel="noopener noreferrer">Telegram’s Stars invoice guide</a> and <Link href="/blog/telegram-stars-api-nima-ulanish">connecting to the Stars API</Link>.</p>
       <h2 id="botingiz-yopiladi-degan-soxta-ogohlantirishni">How to spot a fake “your bot will be shut down” warning</h2>
       <p>Big news is useful to scammers. They message bot owners “on behalf of Telegram” to scare them. The Telegram notice quoted above doesn’t ask for money, passwords, codes or clicking a link. If you see any of the following, the message is fake:</p>
       <ul>

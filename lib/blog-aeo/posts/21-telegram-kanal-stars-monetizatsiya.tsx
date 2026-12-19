@@ -305,12 +305,72 @@ function RuBody() {
   );
 }
 
+const enSteps = [
+  { name: "Choose a format", text: "Decide whether readers pay for access, a specific post or voluntary support." },
+  { name: "Check permissions", text: "Open the channel settings and check which options your account can manage." },
+  { name: "Set the terms", text: "Choose the feature and check the price and billing period shown to readers." },
+  { name: "Publish the offer", text: "Explain exactly what readers receive and how to request help." },
+  { name: "Review the results", text: "Compare the channel’s transaction records with views and renewals." },
+];
+
+function EnAnswer() {
+  return (
+    <p>
+      Telegram channel owners can use paid reactions for voluntary support, paid media for individual photos or videos and subscription links for monthly access. Pick a format that fits what you publish. Before sharing the offer, check how much a reader pays, what it unlocks and whether the charge repeats.
+    </p>
+  );
+}
+
+function EnBody() {
+  return (
+    <>
+      <Toc label="On this page" items={[
+        { href: "#nima", label: "Channel earnings" }, { href: "#usullar", label: "Six options" },
+        { href: "#bosqichlar", label: "Setup" }, { href: "#xarajat", label: "Costs" },
+        { href: "#pulga", label: "Balances" }, { href: "#maslahat", label: "Review" },
+      ]} />
+      <h2 id="nima">What does a channel earn?</h2>
+      <p>A reader can spend Stars on a specific offer or send a paid reaction to support a post. The offer determines where the Stars go. A channel, a separate bot and a personal account can have different balances.</p>
+      <h2 id="usullar">Which of these six options fits your channel?</h2>
+      <InfoGrid>
+        <InfoCard title="1. Paid media">Publish a preview and set a price for a photo or video. Tell readers what they’ll see once they unlock it.</InfoCard>
+        <InfoCard title="2. Monthly subscriptions">Create a paid invitation for recurring access to a private channel. See <Link href="/blog/telegram-pullik-kanal-stars-obuna">how paid channel subscriptions work</Link>.</InfoCard>
+        <InfoCard title="3. Star reactions">Keep the post open to everyone and let readers decide whether to support it with a <Link href="/blog/telegram-star-reaksiyalari">paid reaction</Link>.</InfoCard>
+        <InfoCard title="4. Paid messages">If enabled, the sender sees a price before contacting a channel. Read about <Link href="/blog/kanal-direct-messages-stars-narxi">channel direct messages</Link>.</InfoCard>
+        <InfoCard title="5. Gifts">Readers can <Link href="/blog/telegram-kanalga-sovga-yuborish">send a channel a gift</Link>. Check how the gift is recorded before counting it as spendable Stars.</InfoCard>
+        <InfoCard title="6. Bots and mini apps">A separate bot can sell a digital product to readers. Keep its payment and delivery records separate from the channel’s own activity.</InfoCard>
+      </InfoGrid>
+      <h2 id="bosqichlar">How do I start with one format?</h2>
+      <Steps>
+        {enSteps.map(({ name, text }) => <Step key={name} title={name}>{text}</Step>)}
+      </Steps>
+      <p>For paid reactions, open the channel’s reaction settings. For subscriptions, create an invite link in the channel’s invite management screen and look for the monthly fee option. Check the options available to the channel you manage.</p>
+      <h2 id="xarajat">Which costs should I record?</h2>
+      <p>Keep a separate record of what the channel receives and what you spend on design, editing, analytics and promotion. For a subscription, include the time it takes to prepare a month of material. For a paid video, record the production cost of that video.</p>
+      <h2 id="pulga">How do I read the balance?</h2>
+      <p>Check the channel’s own revenue and transaction screens. A reader’s personal balance is separate from creator earnings. Review the <Link href="/blog/telegram-stars-21-kunlik-kutish-muddati">availability period for earned Stars</Link> before treating a pending amount as available.</p>
+      <h2 id="maslahat">How can I compare results?</h2>
+      <KeyFacts label="Four questions after publication">
+        <li>How many people saw the offer?</li>
+        <li>How many readers paid, and how many chose to renew?</li>
+        <li>Did anyone need help finding the promised content?</li>
+        <li>After production costs, which format can you keep publishing consistently?</li>
+      </KeyFacts>
+      <Sources label="Sources" items={[
+        { href: "https://telegram.org/blog/superchannels-star-reactions-subscriptions", label: "Telegram", note: "Star reactions and subscription links" },
+        { href: "https://telegram.org/blog/mini-app-bar-paid-media-and-more", label: "Telegram", note: "Paid photos and videos" },
+        { href: "https://telegram.org/tos/stars", label: "Telegram Stars terms", note: "Personal balances and digital purchases" },
+      ]} />
+    </>
+  );
+}
+
 export const post: AeoPost = {
   slug: SLUG,
   category: "Biznes",
   type: "howto",
   datePublished: "2026-06-29",
-  dateModified: "2026-10-27",
+  dateModified: "2026-12-19",
   keywords: [
     "telegram kanal monetizatsiya",
     "telegram stars monetizatsiya",
@@ -405,6 +465,26 @@ export const post: AeoPost = {
           answer:
             "Для вывода Stars — да: Fragment работает через сеть TON, поэтому нужен TON-кошелёк (например, Wallet).",
         },
+      ],
+    },
+    en: {
+      title: "Telegram channel monetization with Stars — 6 options",
+      excerpt: "Match paid posts, subscriptions and reactions to the way your audience uses a channel. Check what the reader receives and where the earnings appear.",
+      metaTitle: "Telegram channel monetization with Stars — 6 options",
+      metaDescription: "Compare six ways a Telegram channel can use Stars. Learn how paid reactions, subscriptions and media work and how to check your channel’s results.",
+      answerTitle: "Short answer",
+      Answer: EnAnswer,
+      howToSteps: enSteps,
+      Body: EnBody,
+      ctaHeading: "Check a Stars order",
+      ctaBody: "Confirm the recipient’s username and the amount on an existing order.",
+      faq: [
+        { question: "Which format leaves posts open to everyone?", answer: "Star reactions let readers support a public post voluntarily." },
+        { question: "Is a subscription a one-time payment?", answer: "A paid channel invite link can carry a monthly fee. Show the fee and renewal terms clearly." },
+        { question: "What can a paid media post unlock?", answer: "A reader can pay to reveal a photo or video attached to the post." },
+        { question: "Is a channel gift the same as a paid reaction?", answer: "No. Check the gift’s own details and the channel’s records separately." },
+        { question: "Where should I check orders from a bot?", answer: "Use the bot’s payment and delivery records. They may appear separately from channel activity." },
+        { question: "Which number should I track first?", answer: "Choose a measure that matches the offer, such as paid views for a video or renewals for a subscription." },
       ],
     },
   },

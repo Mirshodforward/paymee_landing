@@ -361,7 +361,7 @@ function EnBody() {
         ]}
       />
       <p>About the fourth row: according to Telegram’s documentation, if the stargifts_blocked flag is set in the app configuration, the gifts feature must be disabled. In that case the gift window won’t appear for you at all.</p>
-      <p>Common issues when sending to regular friends are covered in <Link href="/blog/telegram-gift-yuborilmayapti">Telegram gift not sending</Link>.</p>
+      <p>Common issues when sending to regular friends are covered in <Link href="/blog/telegram-gifts-qanday-yuboriladi-qollanma#xatolar">common gift delivery problems</Link>.</p>
       <h2 id="shaxsiy-akkaunt-orniga-kanalga-yuborsa">Can you send a gift to a channel instead of a personal account?</h2>
       <p>Telegram allows gifts to both users and channels. A channel can only receive a gift if gifts are enabled there.</p>
       <p>Before sending to a famous person’s channel, keep three things in mind:</p>

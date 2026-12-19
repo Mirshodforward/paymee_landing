@@ -218,7 +218,7 @@ function EnBody() {
 
       <p>
         See: <Link href="/blog/telegram-stars-xavfsizmi">are Stars safe</Link>,{" "}
-        <Link href="/blog/telegram-stars-eng-yaxshi-botlar-2026">safe-purchase criteria</Link> and{" "}
+        <Link href="/blog/bepul-telegram-stars-firibgarlik-afsonalar">how to spot a fake Stars offer</Link> and{" "}
         <Link href="/blog/starspaymee-ishonchli-xavfsizmi">is the service trustworthy</Link>.
       </p>
 

@@ -377,7 +377,7 @@ function EnBody() {
       <p>After a high-profile warning, scammers show up with a ready-made script. The message usually opens like this: “A malicious sticker was sent to your account. If you don’t confirm within 24 hours, your Stars and gifts will be blocked.” Pressure to hurry is the first red flag. The most common versions:</p>
       <ul>
         <li><b>A “Telegram patch” file</b> — an APK, archive or “fix” file in a chat. Real updates come from the store, not from a private message.</li>
-        <li><b>“Your account was hacked via a sticker”</b> — followed by a demand to “send your confirmation code”. On the fake screens that show up in the login flow: <Link href="/blog/telegramga-kirishda-premium-sms-tolov">when Telegram asks for money or SMS at login</Link>.</li>
+        <li><b>“Your account was hacked via a sticker”</b> — followed by a demand to “send your confirmation code”. For help distinguishing login prompts from suspicious requests, see <Link href="/blog/telegram-sms-kod-kelmayotganda">how Telegram delivers login codes</Link>.</li>
         <li><b>“Move your Stars to a safe wallet”</b> or <b>“give us your gift temporarily, we’ll check it and send it back”</b> — nobody is obliged to return anything you transfer.</li>
         <li><b>A “verification bot” or fake support</b> — the profile picture looks like the Telegram logo and the name includes “Security” or “Support”, but it’s an ordinary account.</li>
         <li><b>A fake link for an NFT gift</b> — “your gift is at risk, confirm on this page”. How to check a link: <Link href="/blog/telegram-gift-havolasini-tekshirish">verifying a gift link</Link>.</li>

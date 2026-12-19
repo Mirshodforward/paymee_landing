@@ -435,7 +435,7 @@ function EnBody() {
       <p>Don’t try to squeeze a long guide under an image. In a rich message, you can place the image exactly where it belongs in the text. If you need one main image plus a lot of text, write the article in the editor and put the image inside the first section.</p>
       <h2 id="muharrir-uchun-premium-kimga-kerak">Who needs Premium for the editor, and how can you get it in UZS?</h2>
       <p>If your channel regularly publishes long text, such as weekly guides, reviews or lesson notes, Premium may well pay for itself. If your channel is mostly short news and one- or two-line announcements, you don’t need a subscription just for the editor.</p>
-      <p>The editor is only one Premium feature. You can read about the rest in <Link href="/blog/telegram-premium-arziydimi-foydalari">Is Premium worth it</Link> and <Link href="/blog/telegram-premium-yashirin-funksiyalari">lesser-known Premium features</Link>. If you also share video lessons and large archives, the <Link href="/blog/telegramda-4gb-fayl-yuborish">guide to sending large files</Link> will come in handy.</p>
+      <p>The editor is only one Premium feature. You can read about the rest in <Link href="/blog/telegram-premium-arziydimi-foydalari">Is Premium worth it</Link> and <Link href="/blog/telegram-premium-kerak">who benefits from Premium</Link>. If you also share video lessons and large archives, the <Link href="/blog/telegram-premium-arziydimi-foydalari#foydalar">overview of the 4 GB file limit</Link> will come in handy.</p>
       <CompareTable
         headers={["Duration", "Price (same for all payment methods)"]}
         rows={[

@@ -13,6 +13,8 @@ export type FaqItem = { question: string; answer: string };
 export type HowToStep = { name: string; text: string };
 
 export type AeoLocaleContent = {
+  /** Tarjima o‘z bosqichlarini bersa, HowTo shu tilda chiqariladi. */
+  howToSteps?: HowToStep[];
   /** H1 + ro‘yxat kartochkasi sarlavhasi. */
   title: string;
   /** Kartochka tavsifi + meta description zaxirasi. */

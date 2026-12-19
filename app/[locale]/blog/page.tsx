@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { hreflangAlternates } from "@/lib/hreflang-alternates";
 import { Suspense, type CSSProperties } from "react";
 import { Link } from "@/i18n/navigation";
 import { JsonLd } from "@/components/seo/json-ld";
@@ -34,7 +35,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     description: desc,
     alternates: {
       canonical: `/${locale}/blog`,
-      languages: Object.fromEntries(routing.locales.map((l) => [l, `${siteUrl}/${l}/blog`])),
+      languages: hreflangAlternates("/blog"),
     },
     openGraph: {
       title: `${title} — ${siteConfig.name}`,

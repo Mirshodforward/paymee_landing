@@ -67,6 +67,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "daily",
       priority: 0.88,
     });
+    for (const path of ["oferta", "maxfiylik", "aloqa"]) {
+      out.push({ url: `${base}/${locale}/${path}`, changeFrequency: "monthly", priority: 0.5 });
+    }
     // Faqat shu tilda haqiqiy tarkibi bor maqolalar — tarjimasizlari
     // `noindex` oladi va sitemapga tushmaydi (dublikat kontentning oldini olish).
     for (const p of blogSlugInfosForLocale(locale)) {

@@ -560,8 +560,8 @@ function EnBody() {
         </InfoCard>
       </InfoGrid>
       <p>
-        Every typical mistake when buying Stars, including payment and scams, is{" "}
-        <Link href="/blog/telegram-stars-sotib-olishda-xatolar">listed separately</Link>.
+        If the payment went through, see{" "}
+        <Link href="/blog/telegram-stars-kelmadi-nima-qilish">what to check if Stars don’t arrive</Link>.
       </p>
       <Notice label="Security">
         A username is public information and safe to share. But nobody should ask you for your{" "}

@@ -345,7 +345,7 @@ function EnBody() {
       />
       <h2 id="lugatni-qanday-oqish-kerak-tort">How to use this glossary: four groups and one rule</h2>
       <p>The terms are split into four groups by situation: buying Stars, spending them, earning from them and building a bot. A fifth group covers what to do when a payment goes wrong.</p>
-      <p>Each term gets a sentence or two. If you need more detail, the link next to it leads to a full article. For a general explanation of the system, see <Link href="/blog/telegram-stars-qanday-ishlaydi">how Telegram Stars works</Link>.</p>
+      <p>Each term gets a sentence or two. If you need more detail, the link next to it leads to a full article. For a general explanation of the system, see <Link href="/blog/telegram-yulduz-kerak">what Telegram Stars are for</Link>.</p>
       <p>This glossary only covers Stars. Collectible gift terms like model, backdrop and upgrade have their own glossary. Here, “gift” is treated as a single term.</p>
       <Notice label={"Important"}>Numbers, deadlines and prices that official sources don’t confirm were left out. Where that happens, you’ll find a link to the official page or a note saying the detail isn’t specified.</Notice>
       <h2 id="sotib-olishda-uchraydigan-sozlar-stars">Buying terms: Stars, balance, packages and Fragment</h2>
@@ -353,7 +353,7 @@ function EnBody() {
       <CompareTable
         headers={["Term", "Plain meaning", "Why it matters"]}
         rows={[
-          ["Telegram Stars", "A digital unit inside Telegram. You use it to pay for bots, channels, gifts and other services", <span key="r0c2">Every other term depends on it. See where they’re used: <Link href="/blog/telegram-stars-nima-uchun-ishlatiladi-usullar">what Telegram Stars are used for</Link></span>],
+          ["Telegram Stars", "A digital unit inside Telegram. You use it to pay for bots, channels, gifts and other services", <span key="r0c2">Every other term depends on it. See where they’re used: <Link href="/blog/telegram-stars-yoki-premium#stars-qachon">when to use Stars</Link></span>],
           ["Stars balance", "The number of Stars on your account", "This is where you check whether a purchase arrived"],
           ["Stars package", "A fixed amount of Stars sold as a bundle", "The final total depends on the amount and the payment method"],
           ["Buying via Fragment", <span key="r3c1">Paying with a crypto wallet on <a href={"https://fragment.com"} target="_blank" rel="noopener noreferrer">Fragment</a></span>, "You don’t need this route if you’re paying in som"],
@@ -368,7 +368,7 @@ function EnBody() {
       <ul>
         <li><b>Star reaction</b>: a paid reaction on a channel post, made with Stars. People use it to support the author. More: <Link href="/blog/telegram-star-reaksiyalari">Star reactions</Link>.</li>
         <li><b>Paid media</b>: a photo or video you pay Stars to unlock. You see the price first and decide whether to open it.</li>
-        <li><b>Paid message</b>: Stars you pay to message certain users or channels. If your message won’t send, this could be why. More: <Link href="/blog/telegram-pulli-xabarlar-paid-messages">paid messages</Link>.</li>
+        <li><b>Paid message</b>: Stars you pay to message certain users or channels. If your message won’t send, this could be why. More: <a href="https://telegram.org/blog/star-messages-gateway-2-0-and-more#how-to-enable-star-messages" target="_blank" rel="noopener noreferrer">Telegram’s guide to Star Messages</a>.</li>
         <li><b>Stars subscription</b>: a recurring payment for a private channel or a bot service. It helps to know this term so you can keep track of renewal dates. More: <Link href="/blog/telegram-pullik-kanal-stars-obuna">paid channels and Stars subscriptions</Link>.</li>
         <li><b>Star giveaway</b>: a contest run by a channel where the prize is Stars. The channel sets the rules for entering. If anyone asks you for a payment or a code to take part, be careful.</li>
         <li><b>Stars in Telegram Ads</b>: topping up an ad budget with Stars. This is for people who want to promote a channel or bot. More: <Link href="/blog/telegram-ads-stars-sarflash">spending Stars on Telegram Ads</Link>.</li>

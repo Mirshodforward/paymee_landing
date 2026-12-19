@@ -327,7 +327,7 @@ function EnBody() {
         <Step title={"Check for the “Sale” label"}>a gift listed for sale appears on the marketplace and gets a “Sale” label on the owner’s profile. If a seller says it’s for sale but there’s no label, ask why.</Step>
         <Step title={"Trust the card, not the image"}>check the number and supply on the card in the app, not on a picture sent in chat. Images are easy to edit.</Step>
       </Steps>
-      <p>More tips on browsing collections and hunting for rare copies: <Link href="/blog/telegram-gifts-kolleksiya-rare-sovgalar">How to find rare gifts</Link>.</p>
+      <p>More tips on browsing collections and hunting for rare copies: <Link href="/blog/telegram-sovga-bozori-yangi-qidiruv-filtrlar">how to use gift market filters</Link>.</p>
       <h2 id="kanallardagi-umumiy-sovgalar-statistikasiga-ishonsa">Can you trust gift statistics posted in channels?</h2>
       <p>Telegram channels regularly share posts like “this many million gifts have been issued” or “this many gifts are listed on marketplaces, worth such-and-such in total”. Figures like these aren’t confirmed on telegram.org, core.telegram.org, fragment.com or ton.org, so this article doesn’t repeat them.</p>
       <Notice label={"Important"}>Such posts often carry a referral link to an outside marketplace. Treat it as an ad: the author may earn something if you sign up.</Notice>

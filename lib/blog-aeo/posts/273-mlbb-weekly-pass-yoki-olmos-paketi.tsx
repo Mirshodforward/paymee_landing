@@ -439,7 +439,7 @@ function EnBody() {
         <li><b>First-purchase bonus.</b> Moonton sets the terms for the double-diamond bonus, and GemPay has no control over them. Don’t count on the bonus. The pack itself should cover your shortfall.</li>
         <li><b>You buy the skin yourself.</b> The bot only sends diamonds. You pick and buy the skin in the in-game shop.</li>
       </ul>
-      <p>For the general buying process, see <Link href="/blog/mobile-legends-olmos-sotib-olish">Mobile Legends diamonds: how to buy</Link>. This article only works out how many diamonds you need for today’s skin.</p>
+      <p>For the general buying process, see <Link href="/blog/oyin-hisobini-toldirish#mlbb_global">the Mobile Legends ID and server guide</Link>. This article only works out how many diamonds you need for today’s skin.</p>
       <h2 id="olmosni-bugun-qanday-toldirasiz-gempay">How to top up diamonds today: steps in the GemPay bot</h2>
       <p>GemPay sells Mobile Legends diamonds, the Weekly Diamond Pass and Starlight in so‘m. The “Mobile Legends Olmos” link in the Starstg.uz menu opens the same page.</p>
       <Steps>
@@ -458,7 +458,7 @@ function EnBody() {
       <ul>
         <li><b>No password needed.</b> Diamonds only require your User ID and Server ID. Never give anyone your password, an SMS code, or login details for your Google, Facebook or Moonton account. Nobody logs into your account. Anyone who asks for this is a scammer.</li>
         <li><b>Advance Server is a separate account.</b> It has a different ID, and diamonds don’t carry over to your main account. Ask <a href={"https://t.me/StarsPaymeeSupport"} target="_blank" rel="noopener noreferrer">@StarsPaymeeSupport</a> before ordering for it.</li>
-        <li><b>Magic Chess: Go Go is a different game.</b> Its diamonds are sold separately: <Link href="/blog/magic-chess-gogo-olmos-sotib-olish">Magic Chess: Go Go diamonds</Link>.</li>
+        <li><b>Magic Chess: Go Go is a different game.</b> Its diamonds are sold separately: <Link href="/blog/oyin-hisobini-toldirish#magic_chess_gogo">Magic Chess ID and currency</Link>.</li>
         <li><b>Diamonds can’t be moved to another account.</b> To give diamonds to a friend, buy the pack on their ID.</li>
         <li><b>Refund rule.</b> If an order isn’t completed, you get a full refund within 3 business days. Diamonds that have reached your account can’t be refunded.</li>
         <li><b>If your diamonds don’t arrive.</b> First read the <a href={"https://www.gempay.uz/blog/mobile-legends-olmos-kelmadi-nima-qilish"} target="_blank" rel="noopener noreferrer">guide on what to do when diamonds don’t arrive</a>. Then message @StarsPaymeeSupport with your order number.</li>

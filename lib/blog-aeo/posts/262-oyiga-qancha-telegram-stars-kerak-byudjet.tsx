@@ -357,7 +357,7 @@ function EnBody() {
         ]}
       />
       <p>According to the <a href={"https://core.telegram.org/api/stars"} target="_blank" rel="noopener noreferrer">Telegram Stars documentation</a>, channels and bots can set up subscriptions that charge users Stars on a regular schedule. When you join a channel through a paid link, the monthly payment is taken in Stars. Telegram announced this on the <a href={"https://telegram.org/blog/superchannels-star-reactions-subscriptions"} target="_blank" rel="noopener noreferrer">Telegram blog</a>.</p>
-      <p>Star reactions are optional. If you want to support a channel or creator, you send them Stars directly. Telegram’s documentation says channel owners receive 100% of these Stars. You can read about other uses in <Link href="/blog/telegram-stars-nima-uchun-ishlatiladi-usullar">what Telegram Stars are used for</Link>. Reactions get their own guide in <Link href="/blog/telegram-star-reaksiyalari">Telegram Star reactions</Link>.</p>
+      <p>Star reactions are optional. If you want to support a channel or creator, you send them Stars directly. Telegram’s documentation says channel owners receive 100% of these Stars. You can read about other uses in <Link href="/blog/telegram-stars-atamalari-lugati#sarflash-atamalari-star-reaksiya-pullik">ways to spend Stars</Link>. Reactions get their own guide in <Link href="/blog/telegram-star-reaksiyalari">Telegram Star reactions</Link>.</p>
       <InlineCta text={"Get Telegram Stars, Premium or gifts in som — only a @username is needed, delivered in seconds."} product={{ kind: "stars", amount: 100 }} />
       <h2 id="obunalar-oylik-byudjetni-qanday-belgilaydi">How do subscriptions shape your monthly budget?</h2>
       <p>Subscriptions are the easiest part of the budget to predict, but they don’t follow the calendar month. According to the <a href={"https://core.telegram.org/api/subscriptions"} target="_blank" rel="noopener noreferrer">subscriptions documentation</a>, there is currently only one subscription period: 30 days.</p>
@@ -408,7 +408,7 @@ function EnBody() {
         ]}
       />
       <p>In the hypothetical example above, paying by card comes to 550 × {som(STARS_PER_UNIT_UZS, "en")}. Paying through Click or Payme comes to 550 × {som(STARS_PER_UNIT_GATEWAY_UZS, "en")}. The bot shows the final amount before you pay.</p>
-      <p>The minimum order is 50 Stars. Even if you need fewer than that in a month, a purchase starts at 50, and whatever you don’t use stays on your balance. See <Link href="/blog/telegram-stars-eng-kam-nechta">the minimum number of Stars you can buy</Link> for details.</p>
+      <p>The minimum order is 50 Stars. Even if you need fewer than that in a month, a purchase starts at 50, and whatever you don’t use stays on your balance. See <Link href="/stars#narxlar">Stars packages and prices</Link> for details.</p>
       <p>Inside Telegram, you can also get Stars through Apple and Google in-app purchases or via @PremiumBot. This article can’t confirm what those routes cost in so’m. <Link href="/blog/telegram-stars-narxi">Telegram Stars price</Link> explains what affects the price, and current prices are on the <Link href="/stars">Stars page</Link>.</p>
       <h2 id="oylik-starsni-somda-qanday-toldirasiz">How do you top up your monthly Stars in so’m?</h2>
       <Steps>

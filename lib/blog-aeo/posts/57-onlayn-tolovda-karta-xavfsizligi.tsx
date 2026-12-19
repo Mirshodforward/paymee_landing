@@ -175,12 +175,55 @@ function RuBody() {
   );
 }
 
+function EnAnswer() {
+  return (
+    <p>
+      Keep your PIN, banking password and verification codes private. When you’re paying online, check the address, the merchant and the exact amount before you approve anything. If a caller asks you to read out a code, end the call and contact your bank through its official app.
+    </p>
+  );
+}
+
+function EnBody() {
+  return (
+    <>
+      <Toc label="On this page" items={[
+        { href: "#nima-berish", label: "Card details" }, { href: "#otp", label: "Verification codes" },
+        { href: "#phishing", label: "Suspicious links" }, { href: "#belgi", label: "Final checks" },
+      ]} />
+      <h2 id="nima-berish">Which details belong on a payment page?</h2>
+      <p>Start the payment from a service you recognize. Before typing anything, check that the checkout belongs to the expected merchant or payment provider.</p>
+      <CompareTable headers={["Detail", "Where it belongs", "What to check"]} rows={[
+        ["Card number and expiry", "Verified checkout", "Check the address and merchant first."],
+        ["Security code (CVV or CVC)", "Verified card form, if required", "Never send a photo of your card in chat."],
+        ["One-time code", "Your bank’s verification step", "Read the bank message and confirm the action matches."],
+        ["Banking password", "Your bank’s own sign-in", "Keep it out of merchant chats and forms."],
+        ["Card PIN", "Private", "No seller needs you to tell them your PIN."],
+      ]} />
+      <h2 id="otp">What does the bank code approve?</h2>
+      <KeyFacts label="Read the whole message">
+        <li>Check which action the code authorizes. A login or a new device registration is different from a payment.</li>
+        <li>Check the amount and recipient when shown. Stop if either is unexpected.</li>
+        <li>Keep the code to yourself. A person claiming to be support has no reason to ask you to send it.</li>
+      </KeyFacts>
+      <h2 id="phishing">What if someone sends a payment link?</h2>
+      <p>A message saying your card has been blocked can be designed to rush you. Close the message. Open the bank app yourself or call the number printed on your card. Use that channel to check whether the warning is real.</p>
+      <p>If you already shared a code or entered details on a suspicious page, contact your bank immediately. Explain what happened and ask how to secure the card. Check your recent transactions with the bank.</p>
+      <h2 id="belgi">What should you check before confirming?</h2>
+      <p>Compare the merchant, amount in UZS and order description. A padlock alone cannot tell you who runs a site. If the checkout asks you to forward a code or install an unfamiliar app, stop.</p>
+      <Sources label="Sources" items={[
+        { href: "https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams", label: "FTC", note: "Recognizing phishing messages" },
+        { href: "https://consumer.ftc.gov/consumer-alerts/2024/03/whats-verification-code-why-would-someone-ask-me-it", label: "FTC Consumer Advice", note: "Verification codes" },
+      ]} />
+    </>
+  );
+}
+
 export const post: AeoPost = {
   slug: SLUG,
   category: "Xavfsizlik",
   type: "info",
   datePublished: "2026-07-05",
-  dateModified: "2026-07-05",
+  dateModified: "2026-12-19",
   keywords: [
     "onlayn tolov xavfsizligi",
     "karta xavfsizligi",
@@ -257,6 +300,25 @@ export const post: AeoPost = {
           question: "Как определить надёжную страницу оплаты?",
           answer: "По протоколу HTTPS, чёткому названию компании и запросу только стандартных полей (карта, срок, CVV, OTP).",
         },
+      ],
+    },
+    en: {
+      title: "Online card payments in Uzbekistan — what to keep private",
+      excerpt: "A checkout page can ask for card details. A chat message asking you to forward a bank code is a reason to stop.",
+      metaTitle: "Online card payments in Uzbekistan — what to keep private",
+      metaDescription: "Check the seller, amount and bank confirmation before an online payment in Uzbekistan. Learn what to do if someone asks for a code or sends a suspicious link.",
+      answerTitle: "Short answer",
+      Answer: EnAnswer,
+      Body: EnBody,
+      ctaHeading: "Check the original order",
+      ctaBody: "Compare the order amount with the confirmation shown by your bank.",
+      faq: [
+        { question: "Should I send a code to support?", answer: "No. Keep all login and payment verification codes private." },
+        { question: "What if the text mentions a new device?", answer: "If you only intended to pay, stop. Check the request directly with your bank." },
+        { question: "Does a secure connection prove the seller is genuine?", answer: "No. Check the address and open the service independently if you are unsure." },
+        { question: "Should I share a photo of my card?", answer: "No. Use the order number to identify a purchase when contacting a seller." },
+        { question: "How can I check a call from my bank?", answer: "End the call and contact the bank using a number you already trust, such as the one on your card." },
+        { question: "What if I already disclosed my details?", answer: "Contact your bank immediately and ask it to secure the account and review any unfamiliar activity." },
       ],
     },
   },

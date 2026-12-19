@@ -446,7 +446,7 @@ function EnBody() {
       <p>If the interface is updated, check what changed on <a href={"https://www.bigo.tv/blog"} target="_blank" rel="noopener noreferrer">BIGO’s official blog</a> or in the app’s help section.</p>
       <h3>If you run out of diamonds</h3>
       <p>You can buy diamonds for your own BIGO ID and pay in Uzbek so‘m: <a href={"https://www.gempay.uz/oyinlar/bigo-live"} target="_blank" rel="noopener noreferrer">see BIGO Diamond packages</a>. The bot shows the nickname linked to the ID, so compare it with yours before you pay. Package sizes and prices are shown in the bot, and diamonds usually arrive in about 3 minutes. You can pay with UzCard, HUMO, Click, Uzum Bank or your GemPay bot balance.</p>
-      <p>For more on the purchase itself, read <Link href="/blog/bigo-live-olmos-sotib-olish">how to buy BIGO LIVE diamonds</Link>. For other apps and games, see our <Link href="/blog/oyin-hisobini-toldirish">game top-up guide</Link>.</p>
+      <p>For more on the purchase itself, read <Link href="/blog/oyin-hisobini-toldirish#bigo">the BIGO Live ID and top-up guide</Link>. For other apps and games, see our <Link href="/blog/oyin-hisobini-toldirish">game top-up guide</Link>.</p>
     </>
   );
 }

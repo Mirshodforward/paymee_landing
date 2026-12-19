@@ -783,7 +783,7 @@ function EnBody() {
         <b>Break-even price:</b> divide everything you spent on the gift (purchase and upgrade) by 0.8. For example, if you
         spent 1,000 Stars, the price has to be at least 1,250 Stars to avoid a loss — but a buyer at that price is not
         guaranteed. More — <Link href="/blog/telegram-gift-sotish">selling a Telegram gift</Link>; if it does not sell —{" "}
-        <Link href="/blog/telegram-gift-sotilmayapti">the gift is not selling</Link>; what a collectible is —{" "}
+        <Link href="/blog/nft-gift-xarid-taklifi-kelmayapti">why a collectible gift gets no offers</Link>; what a collectible is —{" "}
         <Link href="/blog/telegram-nft-gift-nima">a Telegram NFT gift</Link>.
       </p>
 

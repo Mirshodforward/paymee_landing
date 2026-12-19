@@ -436,15 +436,15 @@ function EnBody() {
       />
       <p>
         So Premium through StarsPaymee has nothing to “cancel” — the term simply ends on its day. If you need
-        to switch off a store subscription —{" "}
-        <Link href="/blog/telegram-premium-avtotolovni-ochirish">the guide to turning off auto-payment</Link>.
+        to switch off a store subscription, follow{" "}
+        <a href="https://telegram.org/faq_premium#q-how-can-i-cancel-my-subscription" target="_blank" rel="noopener noreferrer">Telegram’s cancellation instructions</a>.
       </p>
 
       <h2 id="tugasa">What happens when the term ends</h2>
       <p>
         Your account, chats and files sent earlier stay; only the Premium perks — large files, extended
-        limits, premium emoji — stop. Exactly what changes and what does not —{" "}
-        <Link href="/blog/telegram-premium-tugasa-nima-boladi">in a separate article, with a table</Link>.
+        limits, premium emoji — stop. For more detail, see{" "}
+        <a href="https://telegram.org/faq_premium#q-what-happens-if-i-cancel-my-subscription" target="_blank" rel="noopener noreferrer">Telegram’s explanation of what happens after cancellation</a>.
       </p>
 
       <h2 id="qachon">When to extend</h2>

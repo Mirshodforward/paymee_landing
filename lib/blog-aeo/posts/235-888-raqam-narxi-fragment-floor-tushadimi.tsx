@@ -363,7 +363,7 @@ function EnBody() {
         <li><b>No known way back.</b> We found no official information on how to recover a stolen number or file a complaint. Don’t count on getting your money back.</li>
         <li><b>Pressure.</b> A tone like “buy now or it’ll be too late” is a signal to stop and think. It’s much like the <Link href="/blog/plush-pepe-kit-xaridi-narx-oshadimi">posts about Plush Pepe prices</Link>: a post doesn’t guarantee a price.</li>
       </ul>
-      <p>If what you really need is a second account or a number that receives SMS, +888 is the wrong choice because it can’t receive regular SMS. For that, see the <Link href="/blog/telegram-raqam-sotib-olish">guide to virtual numbers</Link>. Prices and terms are shown in the bot.</p>
+      <p>If what you really need is a second account or a number that receives SMS, +888 is the wrong choice because it can’t receive regular SMS. Before registering a number, read our <Link href="/blog/auksiondan-olingan-raqamda-telegram-akkaunt">guide to setting up a second Telegram account</Link>. Check that the number can receive a code first.</p>
       <h2 id="har-bir-vaziyatda-nima-qilish">What should I do in each situation?</h2>
       <p>This table doesn’t guarantee any price. It only suggests sensible moves, and the decision is yours.</p>
       <CompareTable

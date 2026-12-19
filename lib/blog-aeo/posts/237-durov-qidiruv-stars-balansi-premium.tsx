@@ -409,7 +409,7 @@ function EnBody() {
       <h2 id="premium-faol-bolsa-uzaytirishni-kechiktirish">Should you delay renewing an active Premium?</h2>
       <p>The news is no reason to cancel an active subscription or to rush a renewal.</p>
       <p>Keep StarsPaymee’s rule in mind: the bot won’t open a new Premium order for an account that already has an active subscription, and the new term isn’t added on top of the current one. So first find out when your subscription ends. <Link href="/blog/telegram-premium-tugash-sanasini-tekshirish">How to check when Premium expires</Link> shows you where to look. Put the date in your calendar and set a reminder.</p>
-      <p><Link href="/blog/telegram-premium-tugasa-nima-boladi">What happens when Premium expires</Link> explains which features switch off and which stay. That tells you ahead of time which features you can manage without for a day or two.</p>
+      <p><Link href="/blog/telegram-premium-tugash-sanasini-tekshirish#tugasa">what changes when Premium expires</Link> explains which features switch off and which stay. That tells you ahead of time which features you can manage without for a day or two.</p>
       <p>When it’s time to choose a term, prices are:</p>
       <CompareTable
         headers={["Term", "Price"]}

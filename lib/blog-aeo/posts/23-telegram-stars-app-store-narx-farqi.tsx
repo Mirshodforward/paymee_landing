@@ -38,6 +38,7 @@ function UzBody() {
         holat.
       </p>
 
+      <h2 id="taqqos">Platformalar bo‘yicha taqqoslash</h2>
       <CompareTable
         headers={["Yo‘l", "Komissiya", "O‘zbekiston kartasi", "Odatiy narx darajasi"]}
         rows={[
@@ -136,6 +137,7 @@ function RuBody() {
         задаёт для App Store цену выше, чем для других способов. В Google Play ситуация похожая.
       </p>
 
+      <h2 id="taqqos">Сравнение по платформам</h2>
       <CompareTable
         headers={["Способ", "Комиссия", "Карта Узбекистана", "Обычный уровень цены"]}
         rows={[

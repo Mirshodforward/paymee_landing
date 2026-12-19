@@ -372,7 +372,7 @@ function EnBody() {
           ["Device", "Creation instructions only cover iOS and Android", "The Telegram app on your phone"],
         ]}
       />
-      <p>This article doesn’t give an exact number of boosts. Your channel settings show the current requirement, so check it there. To learn how levels unlock, see <Link href="/blog/telegram-boost-darajalari">Telegram boost levels</Link>. For how the system works, read <Link href="/blog/telegram-kanal-boost-nima">what a channel boost is</Link>.</p>
+      <p>This article doesn’t give an exact number of boosts. Your channel settings show the current requirement, so check it there. To learn how levels unlock, see <Link href="/blog/telegram-boost-darajalari">Telegram boost levels</Link>. For how the system works, read <Link href="/blog/telegram-kanal-rivojlantirish#boost">how boosts fit into channel growth</Link>.</p>
       <p>A practical tip on rights: if an SMM specialist posts your stories, the channel owner should grant only the permissions they actually need. Posting a story doesn’t require the right to delete the channel or add new admins.</p>
       <h2 id="kompyuterda-tayyorlangan-banner-yoki-videoni">Posting a banner or video made on your computer as a channel story</h2>
       <p>Example: a flower shop owner in Tashkent has made a holiday sale banner. She runs the channel from her computer but posts stories from her phone:</p>
@@ -421,8 +421,8 @@ function EnBody() {
       <ul>
         <li><b>Ask your subscribers.</b> Invite them to boost the channel and say why, for example: “we want to show new products in stories”.</li>
         <li><b>Team up with friendly pages.</b> Admins of channels on similar topics can boost each other.</li>
-        <li><b>Rent boosts.</b> The StarsPaymee bot offers channel boost rentals. Prices and periods are shown in <a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a>. For details, see <Link href="/blog/telegram-kanalga-boost-sotib-olish">buying boosts for a channel</Link>. Rentals are temporary. When the period ends, the boost count drops, and story access depends on that count.</li>
-        <li><b>Watch your level.</b> For how boost levels relate to channel rating, see <Link href="/blog/telegram-kanal-reytingi">channel rating and levels</Link>.</li>
+        <li><b>Rent boosts.</b> The StarsPaymee bot offers channel boost rentals. Prices and periods are shown in <a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a>. For details, see <Link href="/#boost-market">the Boost Market</Link>. Rentals are temporary. When the period ends, the boost count drops, and story access depends on that count.</li>
+        <li><b>Watch your level.</b> Before renting, read <Link href="/blog/telegram-boost-darajalari#nechta">where to check the next level’s requirements</Link>.</li>
       </ul>
       <p>None of these options guarantees that stories will unlock. First check how many boosts your channel settings require, then decide how to make up the difference.</p>
       <h2 id="jamoa-adminiga-premium-kerak-bolsa">How to get Premium for a team admin from your computer</h2>
@@ -434,7 +434,7 @@ function EnBody() {
         <Step title={"Pay in soums"}>use Click, Payme, Uzum, Paynet, a UzCard/HUMO card transfer or your bot balance. Premium costs the same with every method. You don’t need an international card or a VPN.</Step>
         <Step title={"Check that it’s active"}>Premium arrives through Telegram’s gift mechanism, and orders usually go through within a few seconds.</Step>
       </Steps>
-      <p>One exception: the bot won’t open a new Premium order for an account that already has an active Premium subscription. Extra time isn’t added on top of an active subscription. Plans are on the <Link href="/premium">/premium</Link> page, and the steps for buying from a computer are in <Link href="/blog/telegram-premium-kompyuterdan-sotib-olish">buying Premium from a computer</Link>. If you have questions, message <a href={"https://t.me/StarsPaymeeSupport"} target="_blank" rel="noopener noreferrer">@StarsPaymeeSupport</a>. StarsPaymee is an independent service, not part of Telegram.</p>
+      <p>One exception: the bot won’t open a new Premium order for an account that already has an active Premium subscription. Extra time isn’t added on top of an active subscription. Plans are on the <Link href="/premium">/premium</Link> page, and the steps for buying from a computer are in <Link href="/blog/telegram-premium-eng-oson-usul#bosqichlar">the Premium ordering guide</Link>. If you have questions, message <a href={"https://t.me/StarsPaymeeSupport"} target="_blank" rel="noopener noreferrer">@StarsPaymeeSupport</a>. StarsPaymee is an independent service, not part of Telegram.</p>
       <Sources
         label={"Sources"}
         items={[

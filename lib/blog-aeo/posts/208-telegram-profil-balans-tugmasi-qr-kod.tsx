@@ -397,7 +397,7 @@ function EnBody() {
       </ul>
       <p>Once a gift is on the blockchain, the owner keeps control of it, even if they lose access to their Telegram account or delete it. A gift in a TON wallet can be connected to outside services, such as auction sites. Even when the gift is displayed on a Telegram profile, ownership stays with the TON wallet.</p>
       <p>Upgrading a regular gift to a collectible costs a small amount of Stars, which covers blockchain fees (<a href={"https://telegram.org/blog/collectible-gifts-and-more"} target="_blank" rel="noopener noreferrer">telegram.org</a>). The exact cost of withdrawal and the waiting time are not confirmed in this article.</p>
-      <p>On showing gifts on your profile: <Link href="/blog/telegram-sovgani-profilga-qoyish">putting a gift on your profile</Link>. If you want a ready-made collectible gift, they’re sold in UZS in the bot’s NFT Market: <Link href="/gifts">Telegram gifts</Link>. Note that StarsPaymee does not buy Stars or gifts from users.</p>
+      <p>On showing gifts on your profile: <a href="https://telegram.org/blog/star-messages-gateway-2-0-and-more#pin-gifts-on-your-profile" target="_blank" rel="noopener noreferrer">how to pin gifts to a profile</a>. If you want a ready-made collectible gift, they’re sold in UZS in the bot’s NFT Market: <Link href="/gifts">Telegram gifts</Link>. Note that StarsPaymee does not buy Stars or gifts from users.</p>
       <h2 id="yangi-tugma-bahonasida-qilinadigan-aldovlar">Scams riding on the new button: which messages not to answer</h2>
       <p>After every beta rumor, scammers turn the topic into bait. Don’t respond to offers like these:</p>
       <ul>

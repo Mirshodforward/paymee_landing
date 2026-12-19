@@ -370,7 +370,7 @@ function EnBody() {
         <li><b>Bots in groups and channels</b> — bots added to places where you’re an admin, with no clear purpose.</li>
       </ul>
       <p>The general routine is simple. Open the suspicious bot’s chat, stop it and block it. Then, if it was granted any permission in Settings, revoke it. If you entered a login code or password in any window, blocking the bot isn’t enough: you also need to close sessions and change your password.</p>
-      <p>If windows like “Pay for Premium” or “Pay for SMS” appear when you log in, read <Link href="/blog/telegramga-kirishda-premium-sms-tolov">the separate article</Link>. If the strange message arrived as a gift link, the guide on <Link href="/blog/telegram-gift-havolasini-tekshirish">checking a gift link</Link> will help.</p>
+      <p>If windows like “Pay for Premium” or “Pay for SMS” appear when you log in, read <a href="https://core.telegram.org/constructor/auth.sentCodePaymentRequired" target="_blank" rel="noopener noreferrer">Telegram’s explanation of SMS verification charges</a>. If the strange message arrived as a gift link, the guide on <Link href="/blog/telegram-gift-havolasini-tekshirish">checking a gift link</Link> will help.</p>
       <h2 id="havolani-ochganimning-ozi-xabar-yuborilishiga">Could simply opening a link have triggered the messages?</h2>
       <p>Many people trace the problem back to the moment they opened a single link. But Telegram has not officially confirmed that just opening a link automatically sends messages in your name. It hasn’t denied it either. It is also not confirmed in this article that Telegram announced this as a new feature or piece of news.</p>
       <p>In practice, ask yourself three questions:</p>

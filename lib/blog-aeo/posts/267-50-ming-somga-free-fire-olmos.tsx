@@ -478,7 +478,7 @@ function EnBody() {
         <Step title={"Check the remainder"}>see whether a 100+10 fits in what’s left. If it does, compare that pair with two packs from one step lower, on both total diamonds and price.</Step>
         <Step title={"Write down the result"}>total diamonds, the amount charged to your card and what’s left over. Only then go to payment.</Step>
       </Steps>
-      <p>You’ll find the prices you need here: <a href={"https://www.gempay.uz/oyinlar/free-fire"} target="_blank" rel="noopener noreferrer">See Free Fire diamond packs and prices</a>. You can also open the bot directly: <a href={"https://t.me/Gempayuz_bot?start=g_freefire_global"} target="_blank" rel="noopener noreferrer">@Gempayuz_bot</a>. The full buying process has its own article: <Link href="/blog/free-fire-olmos-sotib-olish">buying Free Fire diamonds</Link>.</p>
+      <p>You’ll find the prices you need here: <a href={"https://www.gempay.uz/oyinlar/free-fire"} target="_blank" rel="noopener noreferrer">See Free Fire diamond packs and prices</a>. You can also open the bot directly: <a href={"https://t.me/Gempayuz_bot?start=g_freefire_global"} target="_blank" rel="noopener noreferrer">@Gempayuz_bot</a>. For the Player ID and order steps, see <Link href="/blog/oyin-hisobini-toldirish#freefire_global">the Free Fire top-up guide</Link>.</p>
       <h2 id="ikki-kichik-paketmi-yoki-bitta">Two small packs or one big one: which is better value?</h2>
       <p>The bonus is the same share in every pack, so only one thing matters: how much a single diamond costs you.</p>
       <Notice label={"Important"}>Price per diamond = pack price ÷ total diamonds</Notice>

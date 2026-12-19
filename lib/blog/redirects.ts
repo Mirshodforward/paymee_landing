@@ -38,7 +38,45 @@ export type BlogRedirect = {
   reason: string;
 };
 
+/** Qidiruvda saqlanib qolgan, ammo hozir 404 qaytaradigan eski manzillar. */
+export const legacyBlogRedirects: BlogRedirect[] = [
+  {
+    from: "telegram-premium-uzcard-2026",
+    to: "telegram-premium-eng-oson-usul",
+    toPath: "/premium",
+    merged: "2026-12-19",
+    reason: "UzCard orqali Premium olish uchun amaldagi tariflar va to‘lov usullari.",
+  },
+  {
+    from: "telegram-premium-1-3-6-oy-taqqoslash",
+    to: "telegram-premium-narxi-ozbekistonda-2026",
+    merged: "2026-12-19",
+    reason: "Muddatlar taqqoslovi narxlar qo‘llanmasida berilgan.",
+  },
+  {
+    from: "telegram-gifts-uzcard-bot",
+    to: "telegram-gifts-qanday-yuboriladi-qollanma",
+    toPath: "/gifts",
+    merged: "2026-12-19",
+    reason: "UzCard orqali sovg‘a xaridi uchun Gifts sahifasi.",
+  },
+  {
+    from: "telegram-premium-narxlari-arzon-qulay-2026",
+    to: "telegram-premium-narxi-ozbekistonda-2026",
+    merged: "2026-12-19",
+    reason: "Barcha amaldagi Premium tariflari va oylik xarajatlar bitta jadvalda.",
+  },
+  {
+    from: "starspaymee-mini-app-may-2026-yangilik",
+    to: "starspaymee-ishonchli-xavfsizmi",
+    toPath: "/about",
+    merged: "2026-12-19",
+    reason: "Eski Mini App yangiligi o‘rnida xizmatning hozirgi tavsifi.",
+  },
+];
+
 export const blogRedirects: BlogRedirect[] = [
+  ...legacyBlogRedirects,
   {
     from: "telegram-premium-sotib-olish",
     to: "telegram-premium-eng-oson-usul",

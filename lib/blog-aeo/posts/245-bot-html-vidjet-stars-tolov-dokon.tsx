@@ -354,7 +354,7 @@ function EnBody() {
         <li><b>After payment is confirmed</b>: the bot delivers the service and uses editMessageWidgetData to show a “paid” status in the widget.</li>
         <li><b>Accounting</b>: rely on the payment message the bot receives, not on the “paid” label in the storefront.</li>
       </ul>
-      <p>For the technical steps of connecting an invoice, see <Link href="/blog/telegram-botga-stars-tolovini-ulash">how to add Stars payments to a bot</Link>. For linking a catalog and an invoice in one flow, see <Link href="/blog/bot-rich-xabar-stars-tolov-katalog">Stars payments in rich messages</Link>.</p>
+      <p>For the technical steps of connecting an invoice, see <a href="https://core.telegram.org/bots/payments-stars" target="_blank" rel="noopener noreferrer">Telegram’s Stars invoice guide</a>. For linking a catalog and an invoice in one flow, see <Link href="/blog/bot-rich-xabar-stars-tolov-katalog">Stars payments in rich messages</Link>.</p>
       <p>Bot rules are a separate question. We covered checks on bots that sell digital services without Stars in our article on the <Link href="/blog/telegram-bot-bloklanishi-stars-qoidasi">“Stars only” rule</Link>. This article can’t confirm whether selling digital goods for TON through a widget follows the rules. Check Telegram’s rules yourself before you launch a setup like that.</p>
       <h2 id="vidjet-ton-hamyon-sorasa-bot">When a widget asks for a TON wallet, what does the bot get?</h2>
       <ul>

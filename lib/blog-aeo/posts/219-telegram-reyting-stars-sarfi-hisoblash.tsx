@@ -352,7 +352,7 @@ function EnBody() {
       <h2 id="balansni-toldirdim-lekin-reyting-qimirlamadi">I topped up my balance, but my rating didn’t move: why?</h2>
       <p>When Telegram announced the rating badge on profiles, it tied it to the total volume of successful transactions made with Stars (<a href={"https://telegram.org/blog/post-search-story-albums-and-more"} target="_blank" rel="noopener noreferrer">Telegram blog</a>). The same announcement names three actions that raise the rating: purchasing gifts, sending Paid Messages and funding Suggested Posts with Stars.</p>
       <p>Topping up your balance is not on that list. Say Dilnoza bought 500 Stars from a bot and hasn’t spent them yet. Based on the official wording, there’s no reason to expect her rating to change. The Stars are simply sitting in her account.</p>
-      <p>That’s why calculations like “if I buy this many Stars, my rating will rise by that much” don’t hold up. Telegram hasn’t published how many points one Star is worth either. For how the system works in general, see <Link href="/blog/telegram-stars-qanday-ishlaydi">our guide to how Stars work</Link>.</p>
+      <p>That’s why calculations like “if I buy this many Stars, my rating will rise by that much” don’t hold up. Telegram hasn’t published how many points one Star is worth either. For how the system works in general, see <Link href="/blog/telegram-yulduz-kerak">what Telegram Stars are for</Link>.</p>
       <h2 id="xaridor-amallari-jadvali-qaysi-biri">Buyer actions table: which ones count?</h2>
       <p>The table compares what a typical person does after buying Stars in UZS with what official sources actually say.</p>
       <CompareTable
@@ -435,7 +435,7 @@ function EnBody() {
         <li>people who send paid messages to strangers;</li>
         <li>active gift traders, since the badge sits right on the profile.</li>
       </ul>
-      <p>If you only chat with friends, the rating isn’t a goal. Spend Stars on things you actually need, not on a number. Ideas are in <Link href="/blog/telegram-stars-nima-uchun-ishlatiladi-usullar">what Telegram Stars are used for</Link>.</p>
+      <p>If you only chat with friends, the rating isn’t a goal. Spend Stars on things you actually need, not on a number. Ideas are in <Link href="/blog/telegram-stars-atamalari-lugati#sarflash-atamalari-star-reaksiya-pullik">ways to spend Stars</Link>.</p>
       <h2 id="starsni-somda-olish-reytingni-xatosiz">Buying Stars in UZS: keeping your rating error-free</h2>
       <Steps>
         <Step title={"Open the bot"}>go to <a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a>.</Step>

@@ -348,7 +348,7 @@ function EnBody() {
         ]}
       />
       <p>The documentation splits gifts into “saved” and “unsaved,” meaning pinned and not pinned to the profile. An unsaved gift stays in your account, but a stranger visiting your profile won’t see it. Automatic display of received gifts on the profile depends on the recipient’s privacy settings.</p>
-      <p>The fourth row has nothing to do with visibility. When the market is slow, offers drop regardless of your profile settings. For more on pricing and restrictions, see <Link href="/blog/telegram-gift-sotilmayapti">Telegram Gift won’t sell</Link>.</p>
+      <p>The fourth row has nothing to do with visibility. When the market is slow, offers drop regardless of your profile settings. For more on pricing and restrictions, see <Link href="/blog/telegram-gift-sotish">how to list a gift for sale</Link>.</p>
       <p>This article could not confirm whether a separate setting exists that shows the owner’s name on the gift page again. If your app version has such an option, you’ll find it in settings. If not, go through the check below.</p>
       <InlineCta text={"Get Telegram Stars, Premium or gifts in som — only a @username is needed, delivered in seconds."} />
       <h2 id="giftim-boshqalarga-korinayotganini-qanday-tekshiraman">How do I check that others can see my gift?</h2>

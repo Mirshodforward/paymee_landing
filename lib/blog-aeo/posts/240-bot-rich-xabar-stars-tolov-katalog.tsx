@@ -348,7 +348,7 @@ function EnBody() {
         <li><b>The rich message is the display</b>: products, prices, samples and terms.</li>
         <li><b>The invoice is the checkout</b>: the Stars payment and its confirmation.</li>
       </ul>
-      <p>Posts on Telegram channels sum up the update as “bots can now send pretty messages.” A bot owner cares less about looks and more about the sales flow. How to connect the invoice on the technical side is covered in <Link href="/blog/telegram-botga-stars-tolovini-ulash">connecting Stars payments to a bot</Link>.</p>
+      <p>Posts on Telegram channels sum up the update as “bots can now send pretty messages.” A bot owner cares less about looks and more about the sales flow. How to connect the invoice on the technical side is covered in <a href="https://core.telegram.org/bots/payments-stars" target="_blank" rel="noopener noreferrer">Telegram’s Stars invoice guide</a>.</p>
       <h2 id="qaysi-rich-blok-katalogning-qaysi">Which rich block fits which part of a catalog?</h2>
       <p>The changelog lists several blocks for rich messages. It also adds a RichBlockTableCell class for table cells and a RichBlockCaption class for captions. A bot that sells digital products might use them roughly like this:</p>
       <CompareTable

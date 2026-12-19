@@ -7,12 +7,14 @@ import { GEMPAY_URL } from "@/lib/site";
 
 const SLUG = "oyin-hisobini-toldirish";
 
-/** Jadval — to‘qqizta o‘yin uchun bir xil ustunlar, ikkala tilda. */
-function GamesTable({ locale }: { locale: "uz" | "ru" }) {
+/** Jadval — to‘qqizta o‘yin uchun bir xil ustunlar, uch tilda. */
+function GamesTable({ locale }: { locale: "uz" | "ru" | "en" }) {
   const head =
     locale === "ru"
       ? ["Игра", "Что покупаете", "Что нужно ввести", "Доставка"]
-      : ["O‘yin", "Nima olinadi", "Nima so‘raladi", "Yetkazish"];
+      : locale === "en"
+        ? ["Game", "Currency", "Required details", "Estimated delivery"]
+        : ["O‘yin", "Nima olinadi", "Nima so‘raladi", "Yetkazish"];
 
   return (
     <div style={{ overflowX: "auto" }}>
@@ -26,17 +28,17 @@ function GamesTable({ locale }: { locale: "uz" | "ru" }) {
         </thead>
         <tbody>
           {GAMES.map((g) => (
-            <tr key={g.code}>
+            <tr key={g.code} id={g.code}>
               <td>
-                {g.blogSlug ? (
+                {g.blogSlug && locale !== "en" ? (
                   <Link href={`/blog/${g.blogSlug}`}>{g.title}</Link>
                 ) : (
                   g.title
                 )}
               </td>
-              <td>{g.unit}</td>
-              <td>{g.idLabel}</td>
-              <td>{locale === "ru" ? g.eta.ru : g.eta.uz}</td>
+              <td>{locale === "en" && g.unit === "Olmos" ? "Diamonds" : g.unit}</td>
+              <td>{locale === "en" ? g.idLabel.replace("platforma", "platform") : g.idLabel}</td>
+              <td>{g.eta[locale]}</td>
             </tr>
           ))}
         </tbody>
@@ -399,12 +401,61 @@ const ruFaq = [
   },
 ];
 
+const enSteps = [
+  { name: "Choose the game", text: "Select the version and region that match your game account." },
+  { name: "Check the player", text: "Enter the player ID and any required server or platform. Check the nickname if shown." },
+  { name: "Compare packages", text: "Confirm the exact number of units and the total in UZS." },
+  { name: "Review payment", text: "Choose an available payment method, confirm once and keep the order number." },
+];
+
+function EnAnswer() {
+  return (
+    <p>
+      To top up a game account in Uzbekistan, choose the game and the correct edition, copy the player ID from the profile and check the recipient. Some games also ask for a server or platform. Choose the package after the details match and review the final amount in UZS.
+    </p>
+  );
+}
+
+function EnBody() {
+  return (
+    <>
+      <h2 id="muammo">How does a local top-up work?</h2>
+      <p>A player ID tells the service where to deliver the currency. The payment method determines how you pay for the order. These are separate details. If you’re buying for someone else, check their game profile together before you pay.</p>
+      <KeyFacts label="Before you start">
+        <li>Check the exact game, edition and region shown in the store.</li>
+        <li>Copy the ID from the game itself. Your public display name may change.</li>
+        <li>Check the package total in Uzbek so‘m and the available payment methods at checkout.</li>
+      </KeyFacts>
+      <h2 id="oyinlar">Which ID does each game use?</h2>
+      <GamesTable locale="en" />
+      <p>Delivery times are estimates. Check the <a href={GEMPAY_URL + "en"} target="_blank" rel="noopener noreferrer">GemPay catalog</a> for current availability. Steam uses a separate <Link href="/blog/steam-login-nima">Steam login</Link>.</p>
+      <h2 id="qadamlar">How do I check a top-up in four steps?</h2>
+      <Steps>
+        {enSteps.map(({ name, text }) => <Step title={name} key={name}>{text}</Step>)}
+      </Steps>
+      <p>For example, if Mobile Legends shows two numbers, check both your user ID and the server number in parentheses. For Call of Duty Mobile, <Link href="/blog/codm-garena-yoki-global-versiyani-aniqlash">check the game edition</Link> before choosing CP.</p>
+      <h2 id="narx">What does the package price include?</h2>
+      <p>Compare the number of units you will actually receive with the final amount shown. Package sizes and bonuses can change. For a specific example, see the <Link href="/blog/pubg-325-uc-yoki-660-uc">comparison of PUBG Mobile UC packages</Link>.</p>
+      <h2 id="xavfsizlik">How do I protect the account?</h2>
+      <InfoGrid>
+        <InfoCard title="Game password">Keep it private. A player ID top-up uses the details in the table.</InfoCard>
+        <InfoCard title="Verification code">Never forward a login or banking code to another person.</InfoCard>
+        <InfoCard title="Recipient">If the store shows a nickname you don’t recognize, recheck the ID, region and server.</InfoCard>
+        <InfoCard title="Receipt">Keep the order number. If delivery is delayed, contact the seller before repeating the payment.</InfoCard>
+      </InfoGrid>
+      <p>Read the guide to <Link href="/blog/onlayn-tolovda-karta-xavfsizligi">online card safety</Link> before confirming a new payment.</p>
+      <h2 id="telegram">Can Telegram Stars replace game currency?</h2>
+      <p>UC, diamonds and CP belong to their respective games. Telegram Stars pay for digital items inside Telegram. Check which balance you want to change before selecting a product.</p>
+    </>
+  );
+}
+
 export const post: AeoPost = {
   slug: SLUG,
   category: "O‘yinlar",
   type: "howto",
   datePublished: "2026-08-23",
-  dateModified: "2026-08-23",
+  dateModified: "2026-12-19",
   keywords: [
     "o‘yin hisobini to‘ldirish",
     "oyin toldirish uzbekistan",
@@ -462,6 +513,26 @@ export const post: AeoPost = {
       ctaBody:
         "Откройте раздел GamPay в @StarsPaymee_bot, выберите игру, введите Player ID и оплатите в сумах.",
       faq: ruFaq,
+    },
+    en: {
+      title: "Game top-ups in Uzbekistan — Player IDs for 9 games",
+      excerpt: "Where to find the player or server ID, how to check the recipient and what to compare before paying for a game package in UZS.",
+      metaTitle: "Game top-ups in Uzbekistan — Player IDs for 9 games",
+      metaDescription: "Compare ID requirements for PUBG Mobile, MLBB, Free Fire and other game top-ups in Uzbekistan. Check the account, package and total in UZS before paying.",
+      answerTitle: "Short answer",
+      Answer: EnAnswer,
+      howToSteps: enSteps,
+      Body: EnBody,
+      ctaHeading: "Check the recipient before paying",
+      ctaBody: "Keep the player ID and server details handy when you open the catalog.",
+      faq: [
+        { question: "Where is my player ID?", answer: "Open the game profile and look for a numeric player or user ID near the nickname." },
+        { question: "What do I need for Mobile Legends?", answer: "Check the user ID together with the server ID shown in parentheses." },
+        { question: "Can I use the same package for different editions?", answer: "Check the edition listed on the product page. A package for one edition may not work in another." },
+        { question: "Can I buy for a friend?", answer: "Check the player ID and server with the recipient. You do not need their password." },
+        { question: "How do I check payment options?", answer: "Open the specific package and review the options and the final amount in UZS before paying." },
+        { question: "What if delivery takes longer than expected?", answer: "Save the order ID, check the recorded recipient and contact the seller before placing a second order." },
+      ],
     },
   },
 };

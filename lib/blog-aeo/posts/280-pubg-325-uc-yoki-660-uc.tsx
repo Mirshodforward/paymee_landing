@@ -439,7 +439,7 @@ function EnBody() {
         <Step title={"Check your balance"}>UC usually arrives in about 2 minutes. If you chose two 325 packs, start the second order only after that.</Step>
       </Steps>
       <p>GemPay is an independent service and works only with the global version: PUBG Mobile KR and BGMI accounts are not supported. You won’t be asked for a password, SMS code or account login details.</p>
-      <p>There’s also general information in our <Link href="/blog/pubg-mobile-uc-sotib-olish">article on buying PUBG Mobile UC</Link>. For the GemPay bot, follow the steps and payment methods listed above.</p>
+      <p>There’s also general information in the <Link href="/blog/oyin-hisobini-toldirish#pubgm">PUBG Mobile UC and Player ID guide</Link>. For the GemPay bot, follow the steps and payment methods listed above.</p>
       <h2 id="arzon-uc-taklifini-100-uc">How can you check a “cheap UC” offer using the cost per 100 UC?</h2>
       <p>Ads for “cheap UC” state the amount in different ways: some include the bonus, others list it separately. Before comparing, put every offer into the same format.</p>
       <ul>

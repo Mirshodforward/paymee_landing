@@ -377,7 +377,7 @@ function EnBody() {
         <li>whether the app is asking for a seed phrase or password. If it is, close it immediately.</li>
       </ul>
       <h3>Channel earnings</h3>
-      <p>Channel owners can collect Stars from Star reactions or paid posts. We have not checked the rules for withdrawing them or converting them into anything else. The general mechanics are explained in <Link href="/blog/telegram-stars-qanday-ishlaydi">how Telegram Stars work</Link>.</p>
+      <p>Channel owners can collect Stars from Star reactions or paid posts. We have not checked the rules for withdrawing them or converting them into anything else. The general mechanics are explained in <Link href="/blog/telegram-yulduz-kerak">what Telegram Stars are for</Link>.</p>
       <h2 id="ikki-balansni-adashtirish-qanday-xatolarga">What mistakes come from mixing up the two balances?</h2>
       <ul>
         <li><b>Looking for Stars in the wallet.</b> Before you worry that your Stars “didn’t arrive”, check the right place. Stars only appear in Telegram’s Stars section.</li>

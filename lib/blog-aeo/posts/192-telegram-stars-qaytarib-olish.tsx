@@ -590,8 +590,7 @@ function EnBody() {
       <p>
         In a chat with paid messages enabled, the recipient receives 85% of the Stars sent. Under clause 6.5 of the
         terms the recipient <b>may</b>, if they wish, refund the full amount paid for the messages — Telegram does not
-        oblige them, and there is no automatic refund. Why Telegram asks for Stars to send a message and how to set it
-        up — <Link href="/blog/telegram-xabar-yuborish-stars">in a separate article</Link>.
+        oblige them, and there is no automatic refund. For details on who can charge for messages, see <a href="https://telegram.org/blog/star-messages-gateway-2-0-and-more#how-to-enable-star-messages" target="_blank" rel="noopener noreferrer">Telegram’s Star Messages guide</a>.
       </p>
 
       <h2 id="sovga">Case 4. Gift auctions and purchase offers</h2>
@@ -613,7 +612,7 @@ function EnBody() {
         </InfoCard>
         <InfoCard emoji="🧾" title="Buying a collectible gift">
           A gift bought on a market or from another owner is a final deal. On selling problems —{" "}
-          <Link href="/blog/telegram-gift-sotilmayapti">the gift is not selling</Link>.
+          <Link href="/blog/nft-gift-xarid-taklifi-kelmayapti">why a collectible gift gets no offers</Link>.
         </InfoCard>
       </InfoGrid>
 
@@ -623,7 +622,7 @@ function EnBody() {
         period is not refunded, and cancelling only stops the next renewal. Channel and bot subscriptions are listed
         under Settings → “My Stars”, where they are cancelled; how a paid channel works —{" "}
         <Link href="/blog/telegram-pullik-kanal-stars-obuna">a paid channel with a Stars subscription</Link>. On the
-        Telegram Premium subscription — <Link href="/blog/telegram-premium-avtotolovni-ochirish">turning off auto-renewal</Link>.
+        Telegram Premium subscription — <a href="https://telegram.org/faq_premium#q-how-can-i-cancel-my-subscription" target="_blank" rel="noopener noreferrer">Telegram’s cancellation instructions</a>.
       </p>
 
       <h2 id="dokon">Refunds through Apple or Google — why it is risky</h2>
@@ -675,8 +674,8 @@ function EnBody() {
         <li>Digital goods and services are sold for Stars (XTR) only.</li>
       </KeyFacts>
       <p>
-        Connecting payments and the refund code —{" "}
-        <Link href="/blog/telegram-botga-stars-tolovini-ulash">adding Stars payments to a bot</Link>.
+        For bot developers, see{" "}
+        <Link href="/blog/bot-stars-tolovidan-keyin-yetkazish-qaytarish">handling bot payments and refunds</Link>.
       </p>
 
       <Sources

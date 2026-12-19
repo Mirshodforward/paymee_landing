@@ -505,8 +505,8 @@ function EnBody() {
       <p>
         Managing an auto-renewing subscription and placing a new order at StarsPaymee are two different processes.
         According to the Telegram FAQ a subscription is managed through the provider it was bought from, and cancelling
-        auto-renewal does not end the current paid period — access stays until it ends. How to turn it off —{" "}
-        <Link href="/blog/telegram-premium-avtotolovni-ochirish">turning off auto-renewal</Link>; gifting to someone
+        auto-renewal does not end the current paid period — access stays until it ends. For app store subscriptions, see{" "}
+        <a href="https://telegram.org/faq_premium#q-how-can-i-cancel-my-subscription" target="_blank" rel="noopener noreferrer">Telegram’s cancellation instructions</a>; gifting to someone
         else — <Link href="/blog/premium-bor-odamga-premium-sovga">Premium for someone who already has it</Link>.
       </p>
 
@@ -530,7 +530,7 @@ function EnBody() {
       <p>
         All the ways to find the date, and the badge —{" "}
         <Link href="/blog/telegram-premium-tugash-sanasini-tekshirish">when Premium ends</Link>. On your data staying
-        safe after expiry — <Link href="/blog/telegram-premium-tugasa-nima-boladi">what happens when Premium ends</Link>.
+        safe after expiry — <Link href="/blog/telegram-premium-tugash-sanasini-tekshirish#tugasa">what changes when Premium expires</Link>.
       </p>
 
       <h2 id="muddat">How many months to buy after it ends</h2>

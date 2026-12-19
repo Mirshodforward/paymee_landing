@@ -705,7 +705,7 @@ function EnBody() {
       </KeyFacts>
       <p>
         More — <Link href="/blog/telegram-pullik-kanal-stars-obuna#daromad">the “Income” section of the paid-channel article</Link>;
-        cashing out Stars in general — <Link href="/blog/telegram-stars-daromad-qilish-mumkinmi">earning with Telegram Stars</Link>;
+        channel revenue — <Link href="/blog/telegram-kanal-stars-monetizatsiya">how channels earn Stars</Link>;
         what Gram is — <Link href="/blog/toncoin-endi-gram">Toncoin is now Gram</Link>; two-step verification —{" "}
         <Link href="/blog/telegram-akkauntni-ogirlashdan-himoya-2fa">the 2FA guide</Link>.
       </p>

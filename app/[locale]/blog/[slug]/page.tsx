@@ -77,7 +77,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const post = getPostBySlug(slug);
   if (!post) return { title: "404" };
 
-  const ui = localizeBlogPost(post);
+  const ui = localizeBlogPost(post, locale);
   const siteUrl = getSiteUrl();
 
   return {
@@ -124,7 +124,7 @@ export default async function BlogArticlePage({ params }: Props) {
   const post = getPostBySlug(slug);
   if (!post) notFound();
 
-  const copy = localizeBlogPost(post);
+  const copy = localizeBlogPost(post, locale);
   const base = getSiteUrl();
   const url = `${base}/${locale}/blog/${post.slug}`;
   const telegramBotUrl = botDeepLink({ page: "blog", placement: "article" });
@@ -138,7 +138,7 @@ export default async function BlogArticlePage({ params }: Props) {
     headline: copy.title,
     description: copy.excerpt,
     datePublished: post.datePublished,
-    dateModified: post.datePublished,
+    dateModified: copy.dateModified,
     inLanguage: locale,
     author: { "@type": "Organization", name: siteConfig.name, url: base },
     publisher: { "@type": "Organization", name: siteConfig.name, url: base },

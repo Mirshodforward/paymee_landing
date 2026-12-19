@@ -361,7 +361,7 @@ function EnBody() {
         <Step title={"Check the date and Premium requirement"}>see whether the gift is locked until a date. If it’s Premium-only, make sure your subscription is active.</Step>
         <Step title={"Pick a route based on the result"}>if the gift isn’t on the list, look for a collectible copy or choose an alternative.</Step>
       </Steps>
-      <p>Other causes of the error, and how to tell them apart: <Link href="/blog/telegram-gift-yuborilmayapti">Telegram gift not sending</Link>.</p>
+      <p>Other causes of the error, and how to tell them apart: <Link href="/blog/telegram-gifts-qanday-yuboriladi-qollanma#xatolar">common gift delivery problems</Link>.</p>
       <h2 id="eski-dizaynni-maxsus-yol-bilan">How do sellers of “special access” old designs scam people?</h2>
       <p>The most common pitch is a promise to get you something the official store no longer sells through a “private channel,” “insider access” or “an admin I know.” Buyers who really want an old design tend to rush, and scammers count on that. Stop if you see any of these signs:</p>
       <ul>

@@ -375,7 +375,7 @@ function EnBody() {
         <li>you play both on your phone and in an emulator on your computer.</li>
       </ul>
       <p>In the Garena SG/MY version, the Player ID is tied to the account. If you sign in with the same account (Garena, Facebook or Google) on your phone and your computer, both the ID and the CP balance will be the same. In other words, a new phone doesn’t change your account’s version.</p>
-      <p>Other games have similar limits. Our guides to <Link href="/blog/pubg-mobile-uc-sotib-olish">buying PUBG Mobile UC</Link> and <Link href="/blog/mobile-legends-olmos-sotib-olish">Mobile Legends diamonds</Link> also mention version or server requirements. The general rules are collected in our article on <Link href="/blog/oyin-hisobini-toldirish">topping up game accounts</Link>.</p>
+      <p>Other games have similar limits. Our guides to <Link href="/blog/oyin-hisobini-toldirish#pubgm">PUBG Mobile UC and Player ID guide</Link> and <Link href="/blog/oyin-hisobini-toldirish#mlbb_global">the Mobile Legends ID and server guide</Link> also mention version or server requirements. The general rules are collected in our article on <Link href="/blog/oyin-hisobini-toldirish">topping up game accounts</Link>.</p>
       <p>Instead of guessing, go through the three checks below in order.</p>
       <InlineCta text={"Get Telegram Stars, Premium or gifts in som — only a @username is needed, delivered in seconds."} />
       <h2 id="1-belgi-ilova-dokonida-nashriyotchini">Check 1: how do you find the publisher in the app store?</h2>
@@ -419,7 +419,7 @@ function EnBody() {
       </Steps>
       <p>At no point will you be asked for a password, an SMS code or your Garena, Google or Facebook login details. If someone asks for them, end the conversation.</p>
       <p>The packs listed on GemPay’s page are 114, 230, 460, 690, 1 150, 2 300 CP and up (as of 2026-12-10; the provider updates the list from time to time, and the larger packs include bonus CP). Bonus CP doesn’t appear on a separate line; it’s simply added to your total balance. Some bonuses are available only during a promotion or on your first purchase. The price in som is shown in the bot, so check it there before you pay.</p>
-      <p>For the full purchase process, see our <Link href="/blog/call-of-duty-mobile-cp-sotib-olish">guide to buying CP</Link> on Starstg.uz and GemPay’s <a href={"https://www.gempay.uz/blog/call-of-duty-mobile-cp-sotib-olish"} target="_blank" rel="noopener noreferrer">step-by-step instructions</a>.</p>
+      <p>For the required ID, see our <Link href="/blog/oyin-hisobini-toldirish#codm_sgmy">Call of Duty Mobile top-up guide</Link> on Starstg.uz. For the order process, follow GemPay’s <a href={"https://www.gempay.uz/blog/call-of-duty-mobile-cp-sotib-olish"} target="_blank" rel="noopener noreferrer">step-by-step instructions</a>.</p>
       <p>If you’ve confirmed that your account is Garena SG/MY: <a href={"https://www.gempay.uz/oyinlar/call-of-duty-mobile"} target="_blank" rel="noopener noreferrer">see CODM CP packs and prices</a>.</p>
       <h2 id="uch-belgi-bir-jadvalda-natijaga">All three checks in one table: what should you do next?</h2>
       <CompareTable

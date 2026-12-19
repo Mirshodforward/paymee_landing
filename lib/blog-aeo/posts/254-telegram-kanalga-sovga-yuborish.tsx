@@ -508,7 +508,7 @@ function EnBody() {
           ["Gift collections", "A separate feature described in the API. This article doesn’t confirm where it is in the app", "Group several collectible gifts together"],
         ]}
       />
-      <p>To keep track of new gifts, an admin opens the Gifts tab on the channel profile and turns on notifications there. To learn how to pin a gift to the top of a profile, see <Link href="/blog/telegram-sovgani-profilga-qoyish">putting a gift on your profile</Link>.</p>
+      <p>To keep track of new gifts, an admin opens the Gifts tab on the channel profile and turns on notifications there. Telegram also explains <a href="https://telegram.org/blog/star-messages-gateway-2-0-and-more#pin-gifts-on-your-profile" target="_blank" rel="noopener noreferrer">how to pin gifts to a profile</a>.</p>
       <h3>Who manages the gifts</h3>
       <p>The API documentation says only admins with the right to post messages (post_messages) can use the methods for managing channel gifts. Only those admins see the total number of gifts the channel has received. Everyone else sees only the number of gifts displayed on the profile.</p>
       <p>In practice, this means the right to post goes together with the ability to manage gifts. Before you give it to a new admin, ask yourself whether you trust them with the channel’s gifts.</p>

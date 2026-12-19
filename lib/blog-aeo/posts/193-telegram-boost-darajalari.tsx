@@ -540,7 +540,7 @@ function EnBody() {
         <InfoCard emoji="🏪" title="4. Boost rental (StarsPaymee)">
           The fast, temporary route: 1–100 boosts for 1–30 days in the Boost Market, paid in som. When the term ends
           the boosts are returned and the level drops accordingly. Details —{" "}
-          <Link href="/blog/telegram-kanalga-boost-sotib-olish">buying boosts for a channel</Link>.
+          <a href="#starspaymee">boost rental terms</a>.
         </InfoCard>
       </InfoGrid>
 
@@ -625,14 +625,13 @@ function EnBody() {
           <b>Cannot — a giveaway:</b> a Premium giveaway and its {GIVEAWAY_BOOSTS} boosts are paid only inside Telegram.
         </li>
         <li>
-          <b>Can — boost rental:</b> 1–100 boosts for 1–30 days in the Boost Market, in som; prices —{" "}
-          <Link href="/blog/telegram-boost-narxlari">boost prices</Link>.
+          <b>Can — boost rental:</b> 1–100 boosts for 1–30 days in the Boost Market, in som. See{" "}
+          <Link href="/#boost-market">Boost Market rates</Link>.
         </li>
       </KeyFacts>
       <InlineCta text="Need Premium for a subscriber or your team? In som, by username — 3, 6 or 12 months." product={{ kind: "premium", months: 3 }} />
       <p>
-        What a boost is from the start — <Link href="/blog/telegram-kanal-boost-nima">what a Telegram channel boost is</Link>;
-        raising a channel’s rating overall — <Link href="/blog/telegram-kanal-reytingi">channel rating and level</Link>.
+        Review <a href="#nima">how boosts work</a> or read about <Link href="/blog/telegram-kanal-rivojlantirish">how to grow a channel</Link>.
       </p>
 
       <Sources

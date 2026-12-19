@@ -1,4 +1,5 @@
-import { blogPosts, type BlogCategory } from "@/lib/blog-posts";
+import { localizeBlogPost } from "@/lib/blog-i18n";
+import { blogPosts, getPostBySlug, type BlogCategory } from "@/lib/blog-posts";
 import { aeoPosts, getAeoPostBySlug } from "@/lib/blog-aeo";
 import { telegramGrowthSeriesSlugs } from "@/lib/blog-aeo/growth-series";
 import { nftGiftSeriesSlugs } from "@/lib/blog-aeo/nft-gift-series";
@@ -28,12 +29,8 @@ function uiLoc(locale: string): AeoUiLocale {
 /**
  * Maqolaning shu til uchun HAQIQIY tarjimasi bormi.
  *
- * AEO maqolalarda `locales.en` ixtiyoriy — bo‘lmasa `resolveAeoContent`
- * jimgina o‘zbekchaga qaytadi. Eski «flat» maqolalar esa umuman tarjima
- * qilinmagan: `localizeBlogPost` uchala til uchun ham bitta matn qaytaradi.
- * Ikkala holatda ham natija — boshqa til nomi ostidagi o‘zbekcha nusxa, ya’ni
- * qidiruv tizimlari uchun dublikat. Shuning uchun bunday sahifalar ro‘yxatlarga
- * ham, sitemapga ham tushmaydi va `noindex` oladi.
+ * AEO va eski maqolalarda faqat mavjud tarjimalarni e’lon qilamiz.
+ * Zaxira o‘zbekcha nusxalar noindex bo‘lib, sitemapga kirmaydi.
  */
 export function hasTranslation(slug: string, locale: string): boolean {
   // Birlashtirilgan maqola URL’i 308 bilan boshqa sahifaga ketadi — uni
@@ -41,7 +38,9 @@ export function hasTranslation(slug: string, locale: string): boolean {
   if (isRedirectedBlogSlug(slug)) return false;
   const aeo = getAeoPostBySlug(slug);
   if (aeo) return Boolean(aeo.locales[uiLoc(locale)]);
-  return uiLoc(locale) === "uz";
+  const flat = getPostBySlug(slug);
+  const ui = uiLoc(locale);
+  return Boolean(flat && (ui === "uz" || flat.translations?.[ui]));
 }
 
 function byDateDesc(a: { datePublished: string }, b: { datePublished: string }): number {
@@ -53,17 +52,20 @@ export function getBlogSummaries(locale: string): BlogSummary[] {
   const ui = uiLoc(locale);
   // Tarjimasi yo‘q maqolalar shu til ro‘yxatida ko‘rinmaydi.
   // Birlashtirilgan (yo‘naltirilgan) maqolalar esa hech bir tilda ko‘rinmaydi.
-  const flat: BlogSummary[] = (ui === "uz" ? blogPosts : [])
-    .filter((p) => !isRedirectedBlogSlug(p.slug))
-    .map((p) => ({
-      slug: p.slug,
-      title: p.title,
-      excerpt: p.excerpt,
-      category: p.category,
-      datePublished: p.datePublished,
-      dateModified: p.datePublished,
-      source: "flat" as const,
-    }));
+  const flat: BlogSummary[] = blogPosts
+    .filter((p) => hasTranslation(p.slug, ui))
+    .map((p) => {
+      const c = localizeBlogPost(p, ui);
+      return {
+        slug: p.slug,
+        title: c.title,
+        excerpt: c.excerpt,
+        category: p.category,
+        datePublished: p.datePublished,
+        dateModified: c.dateModified,
+        source: "flat" as const,
+      };
+    });
   const aeo: BlogSummary[] = aeoPosts
     .filter((p) => Boolean(p.locales[ui]) && !isRedirectedBlogSlug(p.slug))
     .map((p) => {
@@ -166,7 +168,9 @@ export type BlogSlugInfo = { slug: string; datePublished: string; dateModified: 
 
 /** Sitemap uchun: shu tilda haqiqiy tarkibi bor maqolalar. */
 export function blogSlugInfosForLocale(locale: string): BlogSlugInfo[] {
-  return allBlogSlugInfos().filter((p) => hasTranslation(p.slug, locale));
+  return getBlogSummaries(locale).map(({ slug, datePublished, dateModified }) => ({
+    slug, datePublished, dateModified,
+  }));
 }
 
 /** Sitemap va static params uchun barcha bloglarning slug + sana ma’lumoti (AEO ustun). */

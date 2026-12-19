@@ -514,7 +514,7 @@ export default async function HomePage({ params }: PageProps) {
           days30={t("boostDays30")}
           ctaBot={t("boostCtaBot")}
           ctaBlog={t("boostCtaBlog")}
-          blogHref="/blog/telegram-kanalga-boost-sotib-olish"
+          blogHref={locale === "en" ? "/blog/telegram-boost-darajalari" : "/blog/telegram-kanalga-boost-sotib-olish"}
           botUrl={link("card")}
           newBadge={t("boostNewBadge")}
           bullets={boostBullets}

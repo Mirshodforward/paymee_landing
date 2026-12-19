@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { Link } from "@/i18n/navigation";
 import { TelegramIcon } from "@/components/v2/icons";
 import { botDeepLink, type DeepLinkProduct } from "@/lib/telegram-deeplink";
 import type { FaqItem } from "@/lib/blog-aeo/types";
@@ -154,9 +155,13 @@ export function Sources({ label, items }: { label: string; items: SourceItem[] }
       <ul>
         {items.map((s, i) => (
           <li key={i}>
-            <a href={s.href} target="_blank" rel="noopener noreferrer">
-              {s.label}
-            </a>
+            {/^\/(?!\/|(?:uz|ru|en)(?:\/|$))/.test(s.href) ? (
+              <Link href={s.href}>{s.label}</Link>
+            ) : (
+              <a href={s.href} target="_blank" rel="noopener noreferrer">
+                {s.label}
+              </a>
+            )}
             {s.note ? ` — ${s.note}` : ""}
           </li>
         ))}

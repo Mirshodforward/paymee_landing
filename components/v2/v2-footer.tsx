@@ -1,3 +1,4 @@
+import { LegalLinks } from "@/components/layout/legal-links";
 import { Link } from "@/i18n/navigation";
 import { StarIcon } from "@/components/v2/icons";
 
@@ -38,6 +39,7 @@ export function V2Footer({
             </span>
           </Link>
           <p className="foot-muted mt-4 max-w-sm">{labels.tagline}</p>
+          <LegalLinks className={linkCls} />
         </div>
 
         <nav aria-label={labels.sections}>

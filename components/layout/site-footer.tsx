@@ -1,3 +1,4 @@
+import { LegalLinks } from "@/components/layout/legal-links";
 import { Link } from "@/i18n/navigation";
 import { getTranslations } from "next-intl/server";
 import { getTelegramSupportUrl, siteConfig } from "@/lib/site";
@@ -49,6 +50,7 @@ export async function SiteFooter({ page = "home" }: { page?: DeepLinkPage } = {}
               {lg("nav.business")}
             </Link>
           </nav>
+          <LegalLinks className={footerLink} />
         </div>
         <address id="aloqa" className="not-italic">
           <p className="text-xs uppercase tracking-wider text-slate-500">{f("miniAppHeading")}</p>

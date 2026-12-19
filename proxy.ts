@@ -19,7 +19,7 @@ function hasLocalePrefix(pathname: string): boolean {
  * «doimiy» — signal to'liq o'tadi. `app/page.tsx` dagi `permanentRedirect`
  * bu yerdan keyin turgani uchun hech qachon ishlamasdi.
  *
- * Prefiksli yo'llar next-intl'ga o'tadi (til konteksti, alternate havolalar).
+ * Prefiksli yo'llar next-intl'ga o'tadi (til konteksti).
  */
 export default function proxy(req: NextRequest) {
   const { pathname } = req.nextUrl;

@@ -1,6 +1,14 @@
 export type BlogCategory = "Stars" | "Premium" | "Gifts" | "Biznes" | "Steam" | "O‘yinlar" | "Telegram" | "Xavfsizlik";
 
+export type BlogTranslation = {
+  title: string;
+  excerpt: string;
+  paragraphs: string[];
+  dateModified: string;
+};
+
 export interface BlogPost {
+  translations?: Partial<Record<"ru" | "en", BlogTranslation>>;
   slug: string;
   title: string;
   excerpt: string;
@@ -43,6 +51,30 @@ export const blogPosts: BlogPost[] = ([
   },
   {
     slug: "telegram-sms-kod-kelmayotganda",
+    translations: {
+      ru: {
+        title: "Не приходит код Telegram по СМС. Где его искать?",
+        excerpt: "Проверьте номер, способ доставки и уже открытые сеансы Telegram. Код для входа может появиться в приложении на другом устройстве.",
+        dateModified: "2026-12-19",
+        paragraphs: [
+          "Проверьте номер на экране входа, включая код страны. Если в телефоне две SIM-карты, убедитесь, что нужная SIM активна и принимает сообщения.",
+          "Посмотрите, куда Telegram отправил код. Если вы уже вошли в аккаунт на компьютере или другом телефоне, откройте там служебный чат Telegram. Код мог прийти в приложение.",
+          "Если на экране указано СМС, дождитесь окончания таймера и воспользуйтесь доступным способом повторной отправки. Если не приходят и другие сообщения, обратитесь к оператору связи.",
+          "Вводите код только в приложении, где сами начали вход. Никому его не пересылайте. Если войти по-прежнему не получается, воспользуйтесь формой поддержки на telegram.org/support.",
+        ],
+      },
+      en: {
+        title: "Telegram login code missing? Where to check before retrying",
+        excerpt: "Check the phone number, the delivery method and your other signed-in devices. Telegram may send the code to an existing session instead of an SMS.",
+        dateModified: "2026-12-19",
+        paragraphs: [
+          "Check the number on the sign-in screen, including the country code. If your phone has two SIM cards, make sure the right one is active and can receive texts.",
+          "Read the delivery message on the sign-in screen. If you already use Telegram on another phone or computer, open the verified Telegram service chat there. Your login code may be waiting in that chat.",
+          "If the screen says the code was sent by SMS, wait for the timer and use the retry option when it appears. If other text messages are missing too, ask your mobile carrier to check the line.",
+          "Only enter the code where you started the login. Never forward it to anyone. If you still cannot sign in, use Telegram’s support form at telegram.org/support.",
+        ],
+      },
+    },
     category: "Telegram",
     datePublished: "2026-04-11",
     title: "Telegram SMS kodi koʻrinmayapti: yoʻnalish va tuzatish yoʻllari",

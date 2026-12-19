@@ -691,7 +691,7 @@ function EnBody() {
         <b>How much UC do 32 Stars buy?</b> 32 Stars credit 5,120 som. Which UC pack that covers is
         shown in the current prices — the star count itself does not map to a fixed amount of UC. More
         on the Player ID and the ordering steps:{" "}
-        <Link href="/blog/pubg-mobile-uc-sotib-olish">the PUBG Mobile UC guide</Link>.
+        <Link href="/blog/oyin-hisobini-toldirish#pubgm">PUBG Mobile UC and Player ID guide</Link>.
       </p>
 
       <h2 id="hisob">How many stars you need for Premium or UC</h2>
@@ -726,8 +726,8 @@ function EnBody() {
           { href: "/en/premium", label: "Telegram Premium prices", note: "every plan" },
           { href: "/en/stars", label: "Telegram Stars prices", note: "packs and payment methods" },
           {
-            href: "/en/blog/pubg-mobile-uc-sotib-olish",
-            label: "Buying PUBG Mobile UC",
+            href: "/en/blog/oyin-hisobini-toldirish#pubgm",
+            label: "Game top-ups — PUBG Mobile UC",
             note: "Player ID and the ordering steps",
           },
         ]}

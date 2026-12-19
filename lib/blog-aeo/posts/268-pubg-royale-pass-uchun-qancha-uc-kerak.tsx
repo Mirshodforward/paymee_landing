@@ -388,7 +388,7 @@ function EnBody() {
       </Steps>
       <p>Nobody will ask for your password, SMS code or account login. The price is shown in the bot, so check the pack and amount once more before you pay.</p>
       <p><a href={"https://www.gempay.uz/oyinlar/pubg-mobile"} target="_blank" rel="noopener noreferrer">See PUBG Mobile UC packs and prices</a></p>
-      <p>The full buying process and common first-order questions are covered in <Link href="/blog/pubg-mobile-uc-sotib-olish">Buying PUBG Mobile UC</Link>.</p>
+      <p>The full buying process and common first-order questions are covered in <Link href="/blog/oyin-hisobini-toldirish#pubgm">PUBG Mobile UC and Player ID guide</Link>.</p>
       <h2 id="royale-passni-ucsiz-togridan-togri">Can I buy Royale Pass directly, without UC?</h2>
       <p>The GemPay bot lists Royale Pass and WOW Coins as separate products. They aren’t UC. The current list and prices are in the bot.</p>
       <p>Which route is better depends on your situation:</p>

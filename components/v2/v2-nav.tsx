@@ -51,7 +51,6 @@ export function V2Nav({
   activeApk?: boolean;
 }) {
   const [open, setOpen] = useState(false);
-  const [mounted, setMounted] = useState(false);
   /** Ochiq mahsulot menyusi (`NavMenu.id`) — hover, fokus yoki bosishdan. */
   const [openMenu, setOpenMenu] = useState<string | null>(null);
   const pathname = usePathname();
@@ -61,8 +60,11 @@ export function V2Nav({
   const t = useTranslations("v2");
   const panelId = useId().replace(/:/g, "");
 
-  useEffect(() => setMounted(true), []);
-  useEffect(() => setOpen(false), [pathname]);
+  const [previousPath, setPreviousPath] = useState(pathname);
+  if (previousPath !== pathname) {
+    setPreviousPath(pathname);
+    setOpen(false);
+  }
 
   /**
    * Drawer `.v2` ildizi ichiga portal qilinadi — `document.body`ga emas.
@@ -70,7 +72,7 @@ export function V2Nav({
    * (`--line2`, `--grad`, `--disp` …) `.v2` ostida scoped: body’ga portal
    * qilinganda ular mos kelmay, menyu umuman uslubsiz chiqib ketardi.
    */
-  const portalTarget = mounted
+  const portalTarget = open
     ? document.querySelector<HTMLElement>(".v2") ?? document.body
     : null;
 
@@ -102,8 +104,8 @@ export function V2Nav({
     return () => document.removeEventListener("keydown", onKey);
   }, [openMenu]);
 
-  /** Bo'limga havola: bosh sahifada `#x`, ichki sahifalarda `/#x`. */
-  const hashHref = (h: string) => (variant === "home" ? h : `/${h}`);
+  /** Bo'limga havola: bosh sahifada `#x`, ichki sahifalarda `/{locale}#x`. */
+  const hashHref = (h: string) => (variant === "home" ? h : `/${locale}${h}`);
 
   /**
    * Mahsulot menyusi (Stars / Premium / NFT). Hover, fokus va bosishda

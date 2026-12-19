@@ -196,7 +196,7 @@ export default async function InstagramPage({ params }: Props) {
     <div className="v2 ig ig-campaign">
       <header className="ig-header">
         <div className="ig-top">
-          <span className="ig-brand">
+          <Link href="/" className="ig-brand">
             <Image
               src="/insta/brand-mark.webp"
               alt=""
@@ -206,7 +206,7 @@ export default async function InstagramPage({ params }: Props) {
               className="ig-brand-mark"
             />
             <span className="ig-brand-name">StarsPaymee</span>
-          </span>
+          </Link>
           <a className="ig-header-link" href={link("nav")} data-cta="ig-nav">
             <TelegramIcon className="ig-header-tg" aria-hidden="true" />
             <span>{t("headerBot")}</span>
@@ -342,6 +342,7 @@ export default async function InstagramPage({ params }: Props) {
           <div className="ig-foot-meta">
             <span>© {new Date().getFullYear()} StarsPaymee</span>
             <div className="ig-foot-links">
+              <Link href="/aloqa">{tv2("footerContact")}</Link>
               <Link href="/oferta">{tv2("footerOffer")}</Link>
               <Link href="/maxfiylik">{tv2("footerPrivacy")}</Link>
             </div>

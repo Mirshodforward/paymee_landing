@@ -432,7 +432,7 @@ function EnBody() {
         <Step title={"Check your wallet"}>diamonds usually arrive in about 3 minutes. You’ll see them in <b>Me → Wallet</b>.</Step>
       </Steps>
       <p><a href={"https://www.gempay.uz/oyinlar/bigo-live"} target="_blank" rel="noopener noreferrer">See BIGO Diamond packages</a>. The bot shows the price, so check it there before you pay.</p>
-      <p>The full step-by-step purchase is covered in a separate article: <Link href="/blog/bigo-live-olmos-sotib-olish">buying BIGO LIVE diamonds</Link>. The FAQ on the GemPay page also has short answers about topping up a host’s ID.</p>
+      <p>For the ID and order steps, see <Link href="/blog/oyin-hisobini-toldirish#bigo">the BIGO Live ID and top-up guide</Link>. The FAQ on the GemPay page also has short answers about topping up a host’s ID.</p>
       <h2 id="olmos-tushgach-efirga-sovgani-qanday">Your diamonds have arrived: how do you send the gift on stream?</h2>
       <p>Once the diamonds are in your wallet, everything else happens inside the BIGO app. In general:</p>
       <Steps>

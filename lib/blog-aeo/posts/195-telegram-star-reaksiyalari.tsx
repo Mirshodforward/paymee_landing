@@ -654,7 +654,7 @@ function EnBody() {
       <p>
         For channel owners: StarsPaymee does not buy Stars from a channel balance or convert them into som — withdrawal
         goes only through Telegram’s official route (Fragment). What else Stars are spent on —{" "}
-        <Link href="/blog/telegram-stars-nima-uchun-ishlatiladi-usullar">ways to use Stars</Link>.
+        <Link href="/blog/telegram-stars-atamalari-lugati#sarflash-atamalari-star-reaksiya-pullik">ways to spend Stars</Link>.
       </p>
 
       <Sources

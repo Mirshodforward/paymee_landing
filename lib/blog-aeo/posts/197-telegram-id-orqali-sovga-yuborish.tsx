@@ -848,8 +848,8 @@ function EnBody() {
         </li>
       </KeyFacts>
       <p>
-        Limits on the recipient’s side and other causes are covered in{" "}
-        <Link href="/blog/telegram-gift-yuborilmayapti">“gift will not send”</Link>. The full routine for sending by
+        For other sending errors, see{" "}
+        <Link href="/blog/telegram-gifts-qanday-yuboriladi-qollanma#xatolar">common gift delivery problems</Link>. The full routine for sending by
         username is in <Link href="/blog/telegram-gifts-qanday-yuboriladi-qollanma">the gift-sending guide</Link>.
       </p>
 

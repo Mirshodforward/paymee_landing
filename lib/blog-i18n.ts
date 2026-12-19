@@ -7,15 +7,14 @@ export function resolveUiLocale(locale: string): UiLocale {
   return "uz";
 }
 
-/** Mazmun uchun (keyingi ravishda i18n maydonlari qo‘shilishi mumkin) hozircha bitta nusxa. */
-export function localizeBlogPost(post: BlogPost): {
-  title: string;
-  excerpt: string;
-  paragraphs: string[];
-} {
-  return {
+/** Tarjimasiz eski manzil ochilsa, asl matn noindex bilan saqlanadi. */
+export function localizeBlogPost(post: BlogPost, locale: string) {
+  const ui = resolveUiLocale(locale);
+  const translation = ui === "uz" ? undefined : post.translations?.[ui];
+  return translation ?? {
     title: post.title,
     excerpt: post.excerpt,
     paragraphs: post.paragraphs,
+    dateModified: post.datePublished,
   };
 }

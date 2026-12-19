@@ -407,7 +407,7 @@ function EnBody() {
         <li><b>Correct username</b> — if you’re buying for someone else, ask them to send their username in writing. Don’t copy it from a voice message or a screenshot.</li>
         <li><b>The wallet menu doesn’t matter</b> — whether it appears in Desktop or not has no effect on how Premium works.</li>
       </ul>
-      <p>More on buying from a computer is in <Link href="/blog/telegram-premium-kompyuterdan-sotib-olish">buying Telegram Premium from a computer</Link>, and plans are listed on the <Link href="/premium">Premium page</Link>.</p>
+      <p>More on buying from a computer is in <Link href="/blog/telegram-premium-eng-oson-usul#bosqichlar">the Premium ordering guide</Link>, and plans are listed on the <Link href="/premium">Premium page</Link>.</p>
       <h2 id="xarid-uchun-hamyonda-biror-amal">Do you need to do anything in the wallet to buy?</h2>
       <p>If your goal is Stars or Premium, no. Setting up the wallet, topping it up or confirming anything inside it won’t make your purchase faster or cheaper. Just close the window and return to the bot.</p>
       <Notice label={"Important"}>Wallet features were not tested for this article. Don’t tap buttons you don’t understand, especially ones that send funds or confirm something.</Notice>

@@ -430,7 +430,7 @@ function EnBody() {
         <li>Someone who calls themselves an “admin” and messages you first in private.</li>
       </ul>
       <p>Purchases happen only in @StarsPaymee_bot, and support is only at @StarsPaymeeSupport. Don’t reply to an “admin” who writes to you from anywhere else.</p>
-      <p>If you play other games, see <Link href="/blog/robux-sotib-olish-ozbekistonda">how to buy Robux</Link> for your first Roblox purchase, and <Link href="/blog/free-fire-olmos-sotib-olish">how to buy Free Fire diamonds</Link>.</p>
+      <p>If you play other games, see <Link href="/blog/robux-sotib-olish-ozbekistonda">how to buy Robux</Link> for your first Roblox purchase, and <Link href="/blog/oyin-hisobini-toldirish#freefire_global">the Free Fire top-up guide</Link>.</p>
       <p>If you’ve checked your balance and ID and worked out how much you need: <a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">Gold paketlari va so‘mdagi narxlarni ko‘rish</a>.</p>
       <Sources
         label={"Sources"}

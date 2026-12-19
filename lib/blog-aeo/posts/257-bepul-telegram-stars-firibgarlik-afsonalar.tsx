@@ -348,7 +348,7 @@ function EnBody() {
         <Step title={"You send the code"}>a stranger logs in to your account, and no Stars ever arrive.</Step>
       </Steps>
       <p>The Telegram FAQ says login codes should never be shared with anyone, including other services or apps. Sending the code is the same as handing a stranger the key to your account. If a code arrives that you didn’t request, tap it and choose “Report” to flag it inside Telegram.</p>
-      <p>We cover whether there are legitimate ways to get Stars without paying in <Link href="/blog/telegram-stars-bepul-olish-mumkinmi">can you get Stars for free</Link>.</p>
+      <p>If someone promises you free Stars, read about <Link href="/blog/telegram-stars-xavfsizmi">how to check a Stars offer before paying</Link>.</p>
       <InlineCta text={"Get Telegram Stars, Premium or gifts in som — only a @username is needed, delivered in seconds."} />
       <h2 id="afsona-3-4-starsni-ikki">Myths 3–4: doubling your Stars and “we’ll buy your Stars”</h2>
       <h3>Myth 3: “Send 100 Stars and we’ll return 200”</h3>

@@ -1,6 +1,6 @@
 import createNextIntlPlugin from "next-intl/plugin";
 import type { NextConfig } from "next";
-import { blogRedirects } from "./lib/blog/redirects";
+import { blogRedirects, legacyBlogRedirects } from "./lib/blog/redirects";
 import { routing } from "./i18n/routing";
 import { GEMPAY_URL } from "./lib/site";
 
@@ -46,6 +46,12 @@ const nextConfig: NextConfig = {
         destination: "https://www.starstg.uz/:path*",
         permanent: true,
       },
+      // Til prefiksi bo‘lmasa, eski manzildan o‘zbekcha sahifaga bir qadamda.
+      ...legacyBlogRedirects.map(({ from, to, toPath }) => ({
+        source: `/blog/${encodeURI(from)}`,
+        destination: `/${routing.defaultLocale}${toPath ?? `/blog/${to}`}`,
+        permanent: true,
+      })),
       ...routing.locales.flatMap((locale) =>
         blogRedirects.map(({ from, to, toPath }) => ({
           // ⚠️ Next `source` — path-to-regexp: lotin bo'lmagan belgili slug (masalan ʻ) kodlangan holda

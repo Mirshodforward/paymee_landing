@@ -151,12 +151,52 @@ function RuBody() {
   );
 }
 
+function EnAnswer() {
+  return (
+    <p>
+      If you paid for Telegram Stars and your balance hasn’t changed, check the recipient’s @username, the payment in your banking app and the order status. Reopen Telegram and check the balance on the right account. If the two records disagree, keep the order ID and contact support before paying again.
+    </p>
+  );
+}
+
+function EnBody() {
+  return (
+    <>
+      <h2 id="sabablar">Where can a top-up get delayed?</h2>
+      <KeyFacts label="Four checks">
+        <li><b>Account.</b> If you switch between Telegram accounts, the Stars balance belongs to the account you’re viewing.</li>
+        <li><b>Recipient.</b> A similar-looking @username can refer to a different person. Check the one saved in the order.</li>
+        <li><b>Payment.</b> A pending transaction in your bank app may still be waiting for confirmation.</li>
+        <li><b>Delivery.</b> A completed order can appear before Telegram refreshes the balance on your device.</li>
+      </KeyFacts>
+      <h2 id="qadamlar">What should you do first?</h2>
+      <Steps>
+        <Step title="Refresh Telegram">Close and reopen the app. Check <Link href="/blog/telegram-stars-balansini-tekshirish">your Stars balance and transaction history</Link>.</Step>
+        <Step title="Find the order">Open the original store and look up the order ID, amount and status.</Step>
+        <Step title="Compare the recipient">If you sent a gift, ask the recipient to check their account. A top-up for someone else won’t appear in your own balance.</Step>
+        <Step title="Check the receipt">Compare the amount and time in your bank app with the order. Check whether the payment is pending, completed or reversed.</Step>
+        <Step title="Allow time for an update">If the payment is pending, avoid a second charge while you check the first one.</Step>
+        <Step title="Contact the seller">For a StarsPaymee order, send the order ID and the time of payment to <a href="https://t.me/StarsPaymeeSupport" target="_blank" rel="noopener noreferrer">@StarsPaymeeSupport</a>. Keep passwords, card details and verification codes private.</Step>
+      </Steps>
+      <InlineCta text="Open the bot to find your existing order and copy its ID." />
+      <h2 id="premium">What if Premium hasn’t activated?</h2>
+      <p>Open Telegram settings and check the Premium section for the recipient’s account. Premium is a subscription, so checking your Stars balance won’t tell you whether it is active. Compare the username and term with the order.</p>
+      <h2 id="refund">Who can review a missing purchase?</h2>
+      <p>The seller can trace a missing top-up. If you already spent Stars in a bot and the item never arrived, contact that bot’s developer. See the <Link href="/blog/telegram-stars-qaytarib-olish">Stars refund guide</Link> for the difference between these cases.</p>
+      <Sources label="Sources" items={[
+        { href: "https://telegram.org/tos/stars", label: "Telegram Stars terms", note: "Purchases and refunds" },
+        { href: "https://t.me/StarsPaymeeSupport", label: "StarsPaymee support", note: "Help with an existing order" },
+      ]} />
+    </>
+  );
+}
+
 export const post: AeoPost = {
   slug: SLUG,
   category: "Telegram",
   type: "problem",
   datePublished: "2026-06-12",
-  dateModified: "2026-10-23",
+  dateModified: "2026-12-19",
   keywords: [
     "telegram stars kelmadi",
     "stars kelmadi nima qilish",
@@ -244,6 +284,25 @@ export const post: AeoPost = {
           answer:
             "Обновите статус, проверьте @username и подождите. Поток по username не требует SMS/пароля; при задержке поддержка проверит по ID.",
         },
+      ],
+    },
+    en: {
+      title: "Telegram Stars didn’t arrive? Check these 4 things",
+      excerpt: "You paid, but the balance hasn’t changed. Check the account, receipt and delivery status before placing another order.",
+      metaTitle: "Telegram Stars didn’t arrive? Check these 4 things",
+      metaDescription: "Paid for Telegram Stars but the balance looks wrong? Check the recipient, payment and order status, then send the right details to StarsPaymee support.",
+      answerTitle: "Short answer",
+      Answer: EnAnswer,
+      Body: EnBody,
+      ctaHeading: "Find your order",
+      ctaBody: "Check the original order before starting another payment.",
+      faq: [
+        { question: "Should I buy the same Stars again?", answer: "Check the status first. If you were charged, ask the seller to trace the original order." },
+        { question: "What if I entered a different username?", answer: "Contact support promptly with the order ID. A completed transfer may already have reached that account." },
+        { question: "Does a bank receipt confirm delivery?", answer: "It confirms the payment status. Check the store’s delivery record and the recipient’s Stars history separately." },
+        { question: "What if I paid inside the Telegram app?", answer: "Check the receipt from the payment provider and the account used for the in-app purchase." },
+        { question: "How do I report a StarsPaymee order?", answer: "Send the order ID, amount and time to @StarsPaymeeSupport. Leave out card details and login codes." },
+        { question: "Where should I look for a Premium purchase?", answer: "Open the Premium section in Telegram settings on the recipient’s account." },
       ],
     },
   },

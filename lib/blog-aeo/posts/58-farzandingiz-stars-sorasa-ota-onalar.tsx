@@ -187,12 +187,56 @@ function RuBody() {
   );
 }
 
+function EnAnswer() {
+  return (
+    <p>
+      Ask your child to show you the item, its price in Stars and who will receive it. Find out whether the payment repeats. Decide together how much, if anything, fits the family budget. Keep control of the payment method and check the transaction history together.
+    </p>
+  );
+}
+
+function EnBody() {
+  return (
+    <>
+      <Toc label="On this page" items={[
+        { href: "#nima", label: "What Stars buy" }, { href: "#xavfsiz", label: "Before you decide" },
+        { href: "#nazorat", label: "Spending limits" }, { href: "#suhbat", label: "Questions to ask" },
+      ]} />
+      <h2 id="nima">What are Telegram Stars?</h2>
+      <p>Stars are units used to pay for digital items and services in Telegram. A number on a screen can feel abstract to a child. Show them how much the whole payment would cost in so‘m, including any unused Stars left over.</p>
+      <InfoGrid>
+        <InfoCard emoji="🎁" title="Gifts">A digital gift goes to a specific recipient. Check that name together.</InfoCard>
+        <InfoCard emoji="🎮" title="Mini apps">Ask what the item does and how long it lasts.</InfoCard>
+        <InfoCard emoji="👍" title="Paid reactions">A Star reaction spends part of the balance. Check the amount first.</InfoCard>
+        <InfoCard emoji="⭐" title="Subscriptions">Some subscriptions renew. Look for the next charge and the billing period.</InfoCard>
+      </InfoGrid>
+      <h2 id="xavfsiz">What should a parent check?</h2>
+      <KeyFacts label="Before approving a purchase">
+        <li>Open the item together and read who is selling it.</li>
+        <li>Check whether your child can use the service under its age and account rules.</li>
+        <li>Keep payment details and verification codes private. Leave any payment decision with the parent.</li>
+        <li>Pause if a stranger offers free Stars in exchange for a code or a payment.</li>
+      </KeyFacts>
+      <p>See <Link href="/blog/onlayn-tolovda-karta-xavfsizligi">card safety for online payments</Link> and <Link href="/blog/bepul-telegram-stars-firibgarlik-afsonalar">how to recognize a fake Stars offer</Link>.</p>
+      <h2 id="nazorat">How can we keep track of spending?</h2>
+      <p>Agree on a limit in local currency before looking at bundles. A limit of zero is a valid choice. If you approve a purchase, keep the receipt and review <Link href="/blog/telegram-stars-balansini-tekshirish">the Stars balance and transaction history</Link> together. Check active subscriptions separately.</p>
+      <h2 id="suhbat">What can I ask my child?</h2>
+      <p>Try asking, “What will you get, and would you still want it tomorrow?” If the offer comes from a stranger, ask your child to show you the conversation before replying. Make it easy to tell you about a mistake so you can address it together.</p>
+      <Sources label="Sources" items={[
+        { href: "https://telegram.org/blog/telegram-stars", label: "Telegram Stars", note: "Digital purchases" },
+        { href: "https://telegram.org/tos/stars", label: "Telegram Stars terms", note: "Personal balance and refunds" },
+        { href: "https://telegram.org/blog/superchannels-star-reactions-subscriptions", label: "Telegram", note: "Paid reactions and recurring subscriptions" },
+      ]} />
+    </>
+  );
+}
+
 export const post: AeoPost = {
   slug: SLUG,
   category: "Xavfsizlik",
   type: "info",
   datePublished: "2026-07-05",
-  dateModified: "2026-07-05",
+  dateModified: "2026-12-19",
   keywords: [
     "farzandim stars soraydi",
     "bolalar uchun telegram stars",
@@ -269,6 +313,25 @@ export const post: AeoPost = {
           question: "Кто должен совершать покупку — я или ребёнок?",
           answer: "Для безопасности рекомендуется, чтобы покупку совершал родитель и не передавал данные карты ребёнку.",
         },
+      ],
+    },
+    en: {
+      title: "What to check when your child asks for Telegram Stars",
+      excerpt: "A short guide for parents to the item, its real cost and the difference between a one-time gift and a recurring subscription.",
+      metaTitle: "What to check when your child asks for Telegram Stars",
+      metaDescription: "Your child wants Telegram Stars. Learn what to ask before deciding, how to set a spending limit and where to review purchases together in Telegram.",
+      answerTitle: "Short answer",
+      Answer: EnAnswer,
+      Body: EnBody,
+      ctaHeading: "Review a family order",
+      ctaBody: "If you need to check a StarsPaymee order, have the order number ready.",
+      faq: [
+        { question: "Is a request for Stars the same as a bill?", answer: "No. Ask to see the item and decide whether the purchase is appropriate." },
+        { question: "Can a purchase renew?", answer: "Yes. A channel subscription may charge monthly. Check the renewal date and terms." },
+        { question: "How do I explain the cost?", answer: "Show the total price in so‘m and compare it with the agreed spending limit." },
+        { question: "Should a child send a verification code?", answer: "No. A login or payment code should stay private." },
+        { question: "Where can we check what was spent?", answer: "Review the Stars transaction history on the account used for the purchase." },
+        { question: "What if we regret a purchase?", answer: "Do not assume it can be reversed. Keep the receipt and check the original provider’s terms." },
       ],
     },
   },

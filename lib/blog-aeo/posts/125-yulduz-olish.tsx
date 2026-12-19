@@ -175,7 +175,7 @@ function EnBody() {
       <p>
         More: <Link href="/blog/ozbekistonda-telegram-stars-sotib-olish">the guide to buying Telegram Yulduz</Link>,{" "}
         <Link href="/blog/telegram-stars-narxi">prices</Link> and{" "}
-        <Link href="/blog/telegram-stars-eng-yaxshi-botlar-2026">what makes a purchase safe</Link>.
+        <Link href="/blog/ishonchli-stars-xizmatini-tanlash">how to choose a reliable Stars service</Link>.
       </p>
 
       <Sources

@@ -216,7 +216,7 @@ function EnBody() {
       </p>
 
       <p>
-        See: <Link href="/blog/telegram-stars-eng-yaxshi-botlar-2026">safe-purchase criteria</Link>,{" "}
+        See: <Link href="/blog/onlayn-tolovda-karta-xavfsizligi">how to protect your card</Link>,{" "}
         <Link href="/blog/ishonchli-stars-xizmatini-tanlash">how to choose a service</Link> and{" "}
         <Link href="/blog/starspaymee-ishonchli-xavfsizmi">is the service trustworthy</Link>.
       </p>

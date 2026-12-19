@@ -434,7 +434,7 @@ function EnBody() {
       />
       <p>If it says “pending,” the store hasn’t finished processing the payment. We couldn’t find any official word on how long a pending payment can take. Wait until it’s complete, keep the receipt and don’t buy again.</p>
       <p>If the status is complete and you were charged, but the purchase isn’t in your Telegram history, you have grounds to contact the store.</p>
-      <p>To see why store prices for Stars can differ from prices in so’m, read <Link href="/blog/telegram-stars-app-store-narx-farqi">App Store prices vs prices in so’m</Link>.</p>
+      <p>To see why store prices for Stars can differ from prices in so’m, read <Link href="/blog/telegram-stars-narxi#omillar">what determines the price of Stars</Link>.</p>
       <h2 id="muammoni-qayerga-yozish-kerak-dokon">Who should you contact: the store, the bot or the service?</h2>
       <p>Who to contact depends on how you got your Stars. Contacting the wrong place just wastes your time.</p>
       <CompareTable

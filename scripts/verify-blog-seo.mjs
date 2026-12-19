@@ -98,7 +98,7 @@ const blogsPerLocale = aeoCount + flatCount;
 console.log("SEO verify OK");
 console.log(`  AEO: ${aeoCount}, flat: ${flatCount}, jami: ${blogsPerLocale}`);
 console.log(`  Yangi 3 seriya (30 slug): barchasi post fayllarda topildi`);
-console.log(`  Sitemap: har til uchun ${blogsPerLocale} ta /blog/{slug} + asosiy sahifalar`);
+console.log(`  Sitemap: til bo‘yicha manzillarni builddan keyin scripts/verify-localized-links.mjs tekshiradi`);
 console.log(`  RSS: eng yangi 200 ta (yoki kamroq) — /rss.xml`);
 console.log(`  LLMs: /llms.txt (dinamik, oxirgi 30 + seriyalar)`);
 console.log(`  Robots: GPTBot, ClaudeBot, PerplexityBot, Google-Extended → Allow /`);

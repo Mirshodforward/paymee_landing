@@ -74,14 +74,15 @@ export async function AeoArticle({
     })),
   };
 
+  const steps = c.howToSteps ?? post.howToSteps;
   const howToLd =
-    post.howToSteps && post.howToSteps.length
+    steps?.length
       ? {
           "@context": "https://schema.org",
           "@type": "HowTo",
           name: c.title,
           description: c.metaDescription,
-          step: post.howToSteps.map((s, i) => ({
+          step: steps.map((s, i) => ({
             "@type": "HowToStep",
             position: i + 1,
             name: s.name,

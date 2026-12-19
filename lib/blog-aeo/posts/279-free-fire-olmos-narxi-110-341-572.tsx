@@ -451,7 +451,7 @@ function EnBody() {
       </ul>
       <p>A tip for parents: ask your child only for the UID, confirm with them the nickname the bot shows, and make the payment yourself. That way your card details and bank codes stay with you.</p>
       <p>If the diamonds don’t show up, check the order status and the UID you entered first. Then contact support with your order number. Don’t pay a second time until the issue is resolved. If the order isn’t fulfilled, the money is refunded in full within 3 business days. Diamonds that have already reached an account are non-refundable. GemPay’s guide to <a href={"https://www.gempay.uz/blog/free-fire-olmos-kelmadi-id-topilmadi"} target="_blank" rel="noopener noreferrer">missing diamonds and the “ID not found” error</a> has the full procedure.</p>
-      <p>For the purchase process itself, read <Link href="/blog/free-fire-olmos-sotib-olish">how to buy Free Fire diamonds</Link>. For other titles, see our guide to <Link href="/blog/oyin-hisobini-toldirish">topping up a game account</Link>.</p>
+      <p>For the purchase process itself, read <Link href="/blog/oyin-hisobini-toldirish#freefire_global">the Free Fire top-up guide</Link>. For other titles, see our guide to <Link href="/blog/oyin-hisobini-toldirish">topping up a game account</Link>.</p>
       <p>Today’s price for 110, 341 or 572 diamonds is in <a href={"https://t.me/Gempayuz_bot?start=g_freefire_global"} target="_blank" rel="noopener noreferrer">@Gempayuz_bot</a>: enter your UID, choose a pack and confirm the payment if the total suits you.</p>
     </>
   );

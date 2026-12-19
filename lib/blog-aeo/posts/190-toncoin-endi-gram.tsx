@@ -611,8 +611,8 @@ function EnBody() {
         </InfoCard>
       </InfoGrid>
       <p>
-        Why Telegram builds its payments around Stars and how that ties into the TON ecosystem —{" "}
-        <Link href="/blog/nega-telegram-hammasini-stars-ga-otkazmoqda">in a separate article</Link>. How collectible
+        For the rules on bot payments, see{" "}
+        <Link href="/blog/telegram-bot-bloklanishi-stars-qoidasi#stars-nima-uchun-tanlangan-app">why digital purchases use Stars</Link>. How collectible
         gifts work — <Link href="/blog/telegram-nft-gift-nima">what a Telegram NFT gift is</Link>.
       </p>
 

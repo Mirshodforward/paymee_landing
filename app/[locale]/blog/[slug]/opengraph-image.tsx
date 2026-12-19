@@ -44,7 +44,7 @@ function resolveCover(locale: string, slug: string): { title: string; keywords: 
     return { title: c.title, keywords: aeo.keywords };
   }
   const post = getPostBySlug(slug);
-  if (post) return { title: localizeBlogPost(post).title, keywords: post.seoKeywords ?? [] };
+  if (post) return { title: localizeBlogPost(post, locale).title, keywords: post.seoKeywords ?? [] };
   return notFound();
 }
 

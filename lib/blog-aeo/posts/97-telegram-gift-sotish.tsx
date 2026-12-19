@@ -228,8 +228,8 @@ function EnBody() {
         <li>Use the official market only; “buyers” in direct messages are frequently scammers.</li>
       </ul>
       <p>
-        If the listing does not go through, or nobody buys, the causes are covered in{" "}
-        <Link href="/blog/telegram-gift-sotilmayapti">why a gift is not selling</Link>. See also{" "}
+        If your listing is live but nobody buys, read about{" "}
+        <Link href="/blog/nft-gift-xarid-taklifi-kelmayapti">why a collectible gift gets no offers</Link>. See also{" "}
         <Link href="/blog/telegram-gift-price">what a gift&rsquo;s price depends on</Link>.
       </p>
 
