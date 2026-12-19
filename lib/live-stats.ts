@@ -1,47 +1,21 @@
 import { STATS } from "@/lib/products";
 import { PUBLIC_API_BASE } from "@/lib/site";
 
-/**
- * Landingdagi statistika raqamlarini bot backend'idan olish.
- *
- * NIMA UCHUN: raqamlar `lib/products.ts` dagi `STATS` da qo'lda yozilgan edi.
- * Ular bir marta kiritilib, keyin haqiqatdan ajralib qolardi — sayt «4000
- * foydalanuvchi» deb turardi, bazada esa boshqa son bo'lishi mumkin.
- *
- * QANDAY ISHLAYDI: sahifa server tomonida render qilinganda bu funksiya
- * `/api/public/stats` ni o'qiydi. Natija Next keshida `REVALIDATE_SECONDS`
- * davomida turadi, ya'ni har bir tashrif backendga so'rov yubormaydi.
- *
- * ZAXIRA: backend yetib bormasa, javob buzuq bo'lsa yoki raqam mantiqsiz
- * bo'lsa — `STATS` dagi qiymat ishlatiladi. Ya'ni API o'chib qolsa ham
- * landing eski raqam bilan ishlashda davom etadi, bo'sh joy chiqmaydi.
- */
-
+/** Faqat backend tasdiqlagan hisoblar ko‘rsatiladi. */
 export type LandingStats = {
   yearsInService: number;
   deliverySeconds: number;
-  activeUsers: number;
-  orders: number;
-  /**
-   * Jami yetkazilgan Stars. ZAXIRA QIYMATI YO'Q: backend javob bermasa `null`
-   * va sahifa bu raqamni umuman ko'rsatmaydi — to'qilgan son chiqmasin.
-   */
+  /** Bloklanmagan foydalanuvchilar soni. API faollik davrini o‘lchamaydi. */
+  users: number | null;
+  /** Yakunlangan buyurtmalar. Balans to‘ldirish hisobga kirmaydi. */
+  orders: number | null;
   starsDelivered: number | null;
-  /** Qaysi maydonlar haqiqiy backend'dan kelgani — diagnostika uchun. */
-  live: {
-    yearsInService: boolean;
-    deliverySeconds: boolean;
-    activeUsers: boolean;
-    orders: boolean;
-  };
-  /** Backend raqamlarni qachon yangilagani (ISO). Zaxirada `null`. */
   updatedAt: string | null;
 };
 
 /** Bot backend'ining bazasi. Deploy paytida o'zgarishi mumkin. */
 const API_BASE = (process.env.STATS_API_URL || PUBLIC_API_BASE).replace(/\/+$/, "");
 
-/** Next keshi: 15 daqiqa. Backend o'zi ham 10 daqiqa keshlaydi. */
 // 6 soat (2026-11-14): sahifa ISR muddati shu fetch'ning eng qisqasiga teng bo'ladi — 15 daqiqa
 // Vercel bepul ISR yozish limitini oshirib yubordi.
 const REVALIDATE_SECONDS = 21_600;
@@ -55,41 +29,28 @@ type RawStats = {
   ordersCompleted?: unknown;
   starsDelivered?: unknown;
   avgDeliverySeconds?: unknown;
-  yearsInService?: unknown;
-  since?: unknown;
   updatedAt?: unknown;
 };
 
-/**
- * Raqamni qabul qilish shartlari: butun, musbat va mantiqiy chegarada.
- *
- * `max` chegarasi ataylab bor: baza qayta tiklanayotganda yoki so'rov
- * kutilmagan natija bergan paytda landingda bema'ni raqam chiqmasligi kerak.
- * Shart bajarilmasa — zaxira qiymat ishlatiladi.
- */
+/** API raqam yoki o‘nlik sanoq tizimida butun sonli matn qaytarishi mumkin. */
 function acceptNumber(value: unknown, max: number): number | null {
-  const n = typeof value === "number" ? value : Number(value);
-  if (!Number.isFinite(n)) return null;
-  const rounded = Math.floor(n);
-  if (rounded <= 0 || rounded > max) return null;
-  return rounded;
+  const n = typeof value === "string" && /^\d+$/.test(value) ? Number(value) : value;
+  return typeof n === "number" && Number.isSafeInteger(n) && n > 0 && n <= max ? n : null;
 }
 
 export async function getLandingStats(): Promise<LandingStats> {
   const fallback: LandingStats = {
     yearsInService: STATS.yearsInService,
     deliverySeconds: STATS.deliverySeconds,
-    activeUsers: STATS.activeUsers,
-    orders: STATS.orders,
+    users: null,
+    orders: null,
     starsDelivered: null,
-    live: { yearsInService: false, deliverySeconds: false, activeUsers: false, orders: false },
     updatedAt: null,
   };
 
   let raw: RawStats | null = null;
   try {
     const res = await fetch(`${API_BASE}/api/public/stats`, {
-      // Next keshi — har bir tashrifda emas, 15 daqiqada bir marta o'qiladi.
       next: { revalidate: REVALIDATE_SECONDS },
       signal: AbortSignal.timeout(TIMEOUT_MS),
       headers: { accept: "application/json" },
@@ -102,7 +63,7 @@ export async function getLandingStats(): Promise<LandingStats> {
     return fallback;
   }
 
-  if (!raw || raw.ok === false) return fallback;
+  if (raw?.ok !== true) return fallback;
 
   // Chegaralar: hozirgi qiymatdan ancha yuqori, lekin cheksiz emas.
   const users = acceptNumber(raw.users, 100_000_000);
@@ -119,15 +80,9 @@ export async function getLandingStats(): Promise<LandingStats> {
   return {
     yearsInService: fallback.yearsInService,
     deliverySeconds: seconds ?? fallback.deliverySeconds,
-    activeUsers: users ?? fallback.activeUsers,
-    orders: orders ?? fallback.orders,
+    users,
+    orders,
     starsDelivered: stars,
-    live: {
-      yearsInService: false,
-      deliverySeconds: seconds !== null,
-      activeUsers: users !== null,
-      orders: orders !== null,
-    },
     updatedAt: typeof raw.updatedAt === "string" ? raw.updatedAt : null,
   };
 }

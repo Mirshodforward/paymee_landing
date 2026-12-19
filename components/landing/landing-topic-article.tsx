@@ -1,6 +1,7 @@
 import { ArrowRight, ChevronRight } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
+import { formatStatNumber, getLandingStats } from "@/lib/live-stats";
 import { JsonLd } from "@/components/seo/json-ld";
 import { getSiteUrl, siteConfig } from "@/lib/site";
 import { botDeepLink, type DeepLinkPage } from "@/lib/telegram-deeplink";
@@ -19,6 +20,26 @@ type Props = {
   locale: string;
   topic: LandingTopic;
 };
+
+async function AboutStats({ locale }: { locale: string }) {
+  const [stats, t] = await Promise.all([getLandingStats(), getTranslations({ locale, namespace: "v2" })]);
+  const counts = [
+    { value: stats.users, label: t("statUsersLbl") },
+    { value: stats.orders, label: t("statOrdersLbl") },
+  ];
+  if (counts.every(({ value }) => value === null)) return null;
+
+  return (
+    <dl className="mt-8 flex flex-wrap gap-4">
+      {counts.map(({ value, label }) => value !== null && (
+        <div key={label} className="flex min-w-48 flex-1 flex-col-reverse rounded-2xl border border-slate-200 p-5 dark:border-slate-700">
+          <dt className="mt-1 text-sm text-slate-600 dark:text-slate-400">{label}</dt>
+          <dd className="text-3xl font-bold tabular-nums">{formatStatNumber(value, locale)}+</dd>
+        </div>
+      ))}
+    </dl>
+  );
+}
 
 export async function LandingTopicArticle({ locale, topic }: Props) {
   const t = await getTranslations({ locale, namespace: "landing" });
@@ -119,6 +140,8 @@ export async function LandingTopicArticle({ locale, topic }: Props) {
           {t(`${topic}.h1`)}
         </h1>
         <p className="mt-5 text-lg leading-relaxed text-slate-600 dark:text-slate-400">{t(`${topic}.intro`)}</p>
+
+        {topic === "about" && <AboutStats locale={locale} />}
 
         {bullets.length > 0 ? (
           <ul className="mt-8 list-inside list-disc space-y-3 text-slate-700 dark:text-slate-300">

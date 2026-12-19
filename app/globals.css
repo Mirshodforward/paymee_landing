@@ -1573,7 +1573,8 @@ html:has(.v2)::-webkit-scrollbar-thumb:hover {
   background: rgba(255, 255, 255, 0.02);
   backdrop-filter: blur(6px);
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
 }
 .v2 .stat {
   padding: 38px 24px;
@@ -2356,6 +2357,7 @@ html:not(.v2-js) .v2 .rv {
     padding-top: 130px;
   }
   .v2 .stats-wrap {
+    grid-auto-flow: row;
     grid-template-columns: repeat(2, 1fr);
   }
   .v2 .stat:nth-child(3)::before {

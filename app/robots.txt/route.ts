@@ -1,4 +1,3 @@
-import type { MetadataRoute } from "next";
 import { getSiteUrl } from "@/lib/site";
 
 /**
@@ -27,14 +26,19 @@ const AI_AND_SEARCH_BOTS = [
   "meta-externalagent",
 ];
 
-export default function robots(): MetadataRoute.Robots {
+// Next.js robots.ts o‘zi max-age=0 beradi. Bu yo‘l bir kunlik keshni saqlaydi.
+export const dynamic = "force-static";
+
+export function GET() {
   const base = getSiteUrl();
-  return {
-    rules: [
-      { userAgent: "*", allow: "/" },
-      ...AI_AND_SEARCH_BOTS.map((userAgent) => ({ userAgent, allow: "/" })),
-    ],
-    sitemap: [`${base}/sitemap.xml`],
-    host: base.replace(/^https?:\/\//, ""),
-  };
+  const rules = ["*", ...AI_AND_SEARCH_BOTS]
+    .map((agent) => `User-Agent: ${agent}\nAllow: /\n`)
+    .join("\n");
+  const body = `${rules}\nHost: ${new URL(base).host}\nSitemap: ${base}/sitemap.xml\n`;
+  return new Response(body, {
+    headers: {
+      "Content-Type": "text/plain; charset=utf-8",
+      "Cache-Control": "public, max-age=86400",
+    },
+  });
 }

@@ -91,8 +91,6 @@ export const PREMIUM_LOGIN_PLANS: PremiumLoginPlan[] = [];
 /** Marketing statistikasi (hero / stats band). */
 export const STATS = {
   deliverySeconds: 5,
-  activeUsers: 4000,
-  orders: 100_000,
   yearsInService: 1.5,
 } as const;
 

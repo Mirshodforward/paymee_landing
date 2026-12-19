@@ -97,7 +97,7 @@
       "Click, Payme, Paynet, Uzum, UzCard, HUMO"
     ],
     "statsDelivery": "Auto delivery",
-    "statsUsers": "Active users",
+    "statsUsers": "Users",
     "statsOrders": "Completed orders",
     "statsYears": "In service",
     "statsYearsValue": "1.5+ yr",
@@ -131,7 +131,7 @@
     ],
     "giftsCta": "Gifts",
     "whyTitle": "Why StarsPaymee?",
-    "whyLead": "Over a year of experience, 100,000+ orders and 4,000+ returning users.",
+    "whyLead": "Pay for Telegram Stars, Premium and gifts in UZS. Track your order in Telegram.",
     "processTitle": "Three simple steps",
     "steps": [
       {
@@ -178,7 +178,7 @@
       },
       {
         "question": "Is StarsPaymee trustworthy?",
-        "answer": "StarsPaymee has run for over 1.5 years, with 4,000+ active users in Uzbekistan and 100,000+ completed orders. If an order is not delivered due to a technical issue, you get a full refund."
+        "answer": "Track your order in the bot after payment. If an order is not delivered due to a technical issue, you get a full refund."
       },
       {
         "question": "How fast is the order delivered?",
@@ -259,12 +259,11 @@
     },
     "about": {
       "metaTitle": "About — Telegram Stars & Premium service",
-      "metaDescription": "StarsPaymee — 1+ year, 4,000+ users and 100,000+ orders. A reliable Telegram Stars, Premium and gifts service in Uzbekistan.",
+      "metaDescription": "Learn how to buy Telegram Stars, Premium and gifts in Uzbekistan with StarsPaymee, track an order and contact support.",
       "h1": "About us",
-      "intro": "StarsPaymee is a fast, cheap and reliable service for buying Telegram Stars, Premium and gifts in Uzbekistan. Apple/Google in-app purchase, Fragment and the official @PremiumBot don’t accept Uzbek cards (UzCard/HUMO) — we bridge exactly that gap through local payment systems. You order in @StarsPaymee_bot or the Telegram Mini App: enter a username, pay — and the order is delivered automatically in about 5 seconds. In over 1.5 years we’ve delivered more than 100,000 orders to more than 4,000 users.",
+      "intro": "StarsPaymee lets you buy Telegram Stars, Premium and gifts in Uzbek so‘m. Choose a product in @StarsPaymee_bot or the Mini App, check the recipient’s username and confirm payment. You can track your order in the bot.",
       "bullets": [
         "Over a year of continuous service",
-        "4,000+ active users in Uzbekistan, 100,000+ completed orders",
         "Orders delivered automatically in about 5 seconds",
         "Premium “by username”: no password, SMS code or login — your account stays safe",
         "Stars are credited to your account directly through Telegram",
@@ -387,7 +386,7 @@
         },
         {
           "title": "Why StarsPaymee Business?",
-          "body": "Over a year in service, 100,000+ orders and a high success rate. All products and payments under one key, transparent pricing and 24/7 support.",
+          "body": "Manage products and payments with one API key. See prices upfront and get help any day of the week.",
           "items": [
             "Among the lowest prices on the market",
             "One API — all products and payments",
@@ -517,7 +516,7 @@
     "statSecU": " s",
     "statModeLbl": "System runs automatically",
     "statModeU": "/7",
-    "statUsersLbl": "Active users",
+    "statUsersLbl": "Users",
     "statUsersU": "+",
     "statOrdersLbl": "Completed orders",
     "statOrdersU": "+",
@@ -645,7 +644,7 @@
     "trust1Title": "No login or password asked",
     "trust1Body": "Just your @username is enough — your account stays completely safe.",
     "trust2Title": "Nearly 2 years in service",
-    "trust2Body": "A trusted service with 100,000+ successfully completed orders.",
+    "trust2Body": "Track your order in the bot after payment.",
     "trust3Title": "Auto-bonus guarantee",
     "trust3Body": "If an order is delayed, a bonus is added to your balance automatically.",
     "faqTitle": "Frequently asked questions",

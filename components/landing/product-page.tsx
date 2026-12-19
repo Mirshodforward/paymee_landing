@@ -80,14 +80,16 @@ export async function ProductPage({
   const features = t.raw("features") as Item[];
   const steps = t.raw("steps") as Item[];
   const payMethods = tp.raw("payMethods") as Item[];
-  const trust = t.raw("trust") as Trust[];
+  const trust = (t.raw("trust") as Trust[]).filter(
+    (item) => stats.orders !== null || !item.v.includes("{orders}"),
+  );
   const faq = t.raw("faq") as Faq[];
   const all = getBlogSummaries(locale);
   const guides = guideSlugs
     .map((s) => all.find((g) => g.slug === s))
     .filter((g): g is NonNullable<typeof g> => Boolean(g));
 
-  const ordersText = formatStatNumber(stats.orders, locale);
+  const ordersText = stats.orders === null ? "" : `${formatStatNumber(stats.orders, locale)}+`;
   const prices = offers.map((o) => o.price);
 
   const breadcrumbLd = {
@@ -289,7 +291,7 @@ export async function ProductPage({
           <div className="pp-trust">
             {trust.map((x, i) => (
               <div className="pp-trust-it rv" key={x.t} style={delay(i, 0.06)}>
-                <b>{x.v.replace("{orders}", `${ordersText}+`)}</b>
+                <b>{x.v.replace("{orders}", ordersText)}</b>
                 <strong>{x.t}</strong>
                 <p>{x.d}</p>
               </div>

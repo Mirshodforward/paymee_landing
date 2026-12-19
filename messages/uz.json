@@ -106,7 +106,7 @@
       "Click, Payme, Paynet, Uzum, UzCard, HUMO"
     ],
     "statsDelivery": "Avtomatik yetkazish",
-    "statsUsers": "Faol foydalanuvchi",
+    "statsUsers": "Foydalanuvchilar",
     "statsOrders": "Bajarilgan buyurtma",
     "statsYears": "Xizmatda",
     "statsYearsValue": "1,5+ yil",
@@ -140,7 +140,7 @@
     ],
     "giftsCta": "Sovg‘alar",
     "whyTitle": "Nega StarsPaymee?",
-    "whyLead": "1,5 yildan ortiq tajriba, 100 000 dan ortiq buyurtma va 4000 dan ortiq doimiy foydalanuvchi.",
+    "whyLead": "Telegram Stars, Premium va sovg‘alarni so‘mda to‘lang. Buyurtmani Telegram orqali kuzating.",
     "processTitle": "Uch bosqichda",
     "steps": [
       {
@@ -187,7 +187,7 @@
       },
       {
         "question": "StarsPaymee ishonchlimi?",
-        "answer": "StarsPaymee 1,5 yildan ortiq xizmat ko‘rsatadi, 4000 dan ortiq faol O‘zbekiston foydalanuvchisi va 100 000 dan ortiq bajarilgan buyurtmaga ega. Buyurtma texnik sabab bilan yetkazilmasa — to‘lov to‘liq qaytariladi."
+        "answer": "Buyurtma holatini botda kuzatishingiz mumkin. Buyurtma texnik sabab bilan yetkazilmasa — to‘lov to‘liq qaytariladi."
       },
       {
         "question": "Buyurtma qancha vaqtda yetkaziladi?",
@@ -268,12 +268,11 @@
     },
     "about": {
       "metaTitle": "Biz haqimizda — Telegram Stars va Premium xizmati",
-      "metaDescription": "StarsPaymee — 1,5 yildan ortiq, 4000+ foydalanuvchi va 100 000+ buyurtma. O‘zbekistonda Telegram Stars, Premium va sovg‘alar bo‘yicha ishonchli xizmat.",
+      "metaDescription": "StarsPaymee orqali Telegram Stars, Premium va sovg‘alarni O‘zbekistonda so‘mda xarid qilish, buyurtmalarni kuzatish va yordam olish haqida.",
       "h1": "Biz haqimizda",
-      "intro": "StarsPaymee — O‘zbekistonda Telegram Stars, Premium va sovg‘alar sotib olish uchun tez, arzon va ishonchli xizmat. Apple/Google ilova xaridi, Fragment va rasmiy @PremiumBot O‘zbekiston kartalarini (UzCard/HUMO) qabul qilmaydi — biz aynan shu bo‘shliqni mahalliy to‘lov tizimlari bilan to‘ldiramiz. Buyurtma @StarsPaymee_bot yoki Telegram Mini App orqali beriladi: username yozasiz, to‘laysiz — va buyurtma o‘rtacha 5 soniyada avtomatik yetkaziladi. 1,5 yildan ortiq vaqt davomida 4000 dan ortiq foydalanuvchiga 100 000 dan ortiq buyurtmani yetkazib berdik.",
+      "intro": "StarsPaymee orqali Telegram Stars, Premium va sovg‘alarni so‘mda sotib olishingiz mumkin. @StarsPaymee_bot yoki Mini App’da mahsulotni tanlang, qabul qiluvchining username’ini tekshiring va to‘lovni tasdiqlang. Buyurtma holatini botda ko‘rasiz.",
       "bullets": [
         "1,5 yildan ortiq uzluksiz xizmat",
-        "4000+ faol O‘zbekiston foydalanuvchisi, 100 000+ bajarilgan buyurtma",
         "Buyurtma o‘rtacha 5 soniyada avtomatik yetkaziladi",
         "Premium «username bilan»: parol, SMS-kod yoki login so‘ralmaydi — hisobingiz xavfsiz",
         "Yulduzlar to‘g‘ridan-to‘g‘ri Telegram orqali hisobingizga ulanadi",
@@ -396,7 +395,7 @@
         },
         {
           "title": "Nega StarsPaymee Business?",
-          "body": "1,5 yildan ortiq xizmat, 100 000+ buyurtma va yuqori muvaffaqiyat foizi. Bitta kalit ostida barcha mahsulot va to‘lovlar, aniq narx va 24/7 qo‘llab-quvvatlash.",
+          "body": "Bitta API kaliti orqali mahsulotlar va to‘lovlarni boshqaring. Narxlar oldindan ko‘rsatiladi, yordam xizmati har kuni ishlaydi.",
           "items": [
             "Bozordagi eng arzon narxlardan",
             "Bitta API — barcha mahsulot va to‘lov",
@@ -526,7 +525,7 @@
     "statSecU": " s",
     "statModeLbl": "Tizim avtomatik ishlaydi",
     "statModeU": "/7",
-    "statUsersLbl": "Faol foydalanuvchi",
+    "statUsersLbl": "Foydalanuvchilar",
     "statUsersU": "+",
     "statOrdersLbl": "Bajarilgan buyurtma",
     "statOrdersU": "+",
@@ -654,7 +653,7 @@
     "trust1Title": "Login va parol so‘ralmaydi",
     "trust1Body": "Faqat @username yetarli — hisobingiz to‘liq xavfsiz qoladi.",
     "trust2Title": "1,5 yildan ortiq faoliyatda",
-    "trust2Body": "100 000+ buyurtma muvaffaqiyatli bajarilgan ishonchli servis.",
+    "trust2Body": "Buyurtma holatini botda kuzatishingiz mumkin.",
     "trust3Title": "Avto-bonus kafolati",
     "trust3Body": "Buyurtma kechiksa, bonus hisobingizga avtomatik qo‘shiladi.",
     "faqTitle": "Ko‘p so‘raladigan savollar",

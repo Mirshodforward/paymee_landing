@@ -62,6 +62,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description: c.metaDescription,
       keywords: [siteConfig.name, "Telegram", aeo.category, ...aeo.keywords],
       ...blogAlternatesAndRobots(slug, locale),
+      twitter: {
+        card: "summary_large_image",
+        title: `${c.title} — ${siteConfig.name}`,
+        description: c.metaDescription,
+      },
       openGraph: {
         type: "article",
         publishedTime: aeo.datePublished,
@@ -96,6 +101,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       ...(post.seoKeywords ?? []),
     ],
     ...blogAlternatesAndRobots(slug, locale),
+    twitter: {
+      card: "summary_large_image",
+      title: `${ui.title} — ${siteConfig.name}`,
+      description: ui.excerpt,
+    },
     openGraph: {
       type: "article",
       publishedTime: post.datePublished,

@@ -7,10 +7,9 @@ const SLUG = "starspaymee-ishonchli-xavfsizmi";
 function UzAnswer() {
   return (
     <p>
-      Ha, StarsPaymee orqali Telegram Stars va Premium olish xavfsiz: xizmat <strong>parol, SMS-kod yoki 2FA
-      so‘ramaydi</strong> — username flow’da faqat @username yetarli. Yulduz va Premium to‘g‘ridan-to‘g‘ri Telegram
-      tomonidan akkauntga ulanadi. Xizmat 1,5 yildan ortiq ishlaydi, 4000+ foydalanuvchi va 100 000+ buyurtma bilan,
-      texnik nosozlikda to‘lov qaytariladi.
+      StarsPaymee’da Telegram Stars yoki Premium’ni @username orqali olish uchun
+      <strong> parol, SMS-kod yoki ikki bosqichli himoya paroli kerak emas</strong>.
+      To‘lashdan oldin bot nomi va qabul qiluvchining @username’ini tekshiring.
     </p>
   );
 }
@@ -31,10 +30,7 @@ function UzBody() {
           <b>1+ yil</b> uzluksiz xizmat
         </li>
         <li>
-          <b>4000+</b> faol foydalanuvchi
-        </li>
-        <li>
-          <b>100 000+</b> muvaffaqiyatli buyurtma
+          <Link href="/about">StarsPaymee foydalanuvchilari va bajarilgan buyurtmalar soni</Link>
         </li>
         <li>
           <b>~5 soniya</b> avtomatik yetkazib berish
@@ -104,10 +100,9 @@ function UzBody() {
 function RuAnswer() {
   return (
     <p>
-      Да, покупать Telegram Stars и Premium через StarsPaymee безопасно: сервис <strong>не спрашивает пароль, SMS-код
-      или 2FA</strong> — в потоке по username достаточно @username. Звёзды и Premium зачисляются напрямую самим
-      Telegram. Сервис работает более 1,5 лет, 4000+ пользователей и 100 000+ заказов, при техническом сбое оплата
-      возвращается.
+      При покупке Telegram Stars или Premium по @username в StarsPaymee
+      <strong> не нужны пароль, код из СМС или пароль двухэтапной проверки</strong>.
+      Перед оплатой проверьте имя бота и @username получателя.
     </p>
   );
 }
@@ -128,10 +123,7 @@ function RuBody() {
           <b>1+ год</b> непрерывной работы
         </li>
         <li>
-          <b>4000+</b> активных пользователей
-        </li>
-        <li>
-          <b>100 000+</b> успешных заказов
+          <Link href="/about">Число пользователей и выполненных заказов StarsPaymee</Link>
         </li>
         <li>
           <b>~5 секунд</b> автоматическая доставка
@@ -200,10 +192,9 @@ function RuBody() {
 function EnAnswer() {
   return (
     <p>
-      Yes — buying Telegram Stars and Premium through StarsPaymee is safe: the service{" "}
-      <strong>never asks for a password, an SMS code or 2FA</strong>. In the username flow an @username is all it
-      takes, and the product is credited to that account by Telegram itself. The service has run for over 1.5 years,
-      with 4000+ users and 100,000+ orders, and refunds the payment if a technical fault prevents delivery.
+      To order Telegram Stars or Premium by @username through StarsPaymee, you
+      <strong> don’t need a password, an SMS code or a two-step verification password</strong>.
+      Check the bot name and the recipient’s @username before you pay.
     </p>
   );
 }
@@ -224,10 +215,7 @@ function EnBody() {
           <b>1+ year</b> of continuous operation
         </li>
         <li>
-          <b>4000+</b> active users
-        </li>
-        <li>
-          <b>100,000+</b> completed orders
+          <Link href="/about">StarsPaymee user and completed order counts</Link>
         </li>
         <li>
           <b>~5 seconds</b> automatic delivery
@@ -331,7 +319,7 @@ export const post: AeoPost = {
   category: "Xavfsizlik",
   type: "trust",
   datePublished: "2026-06-24",
-  dateModified: "2026-10-06",
+  dateModified: "2026-12-19",
   keywords: [
     "starspaymee ishonchli",
     "starspaymee xavfsizmi",
@@ -343,10 +331,10 @@ export const post: AeoPost = {
     uz: {
       title: "Nima uchun StarsPaymee orqali Telegram Stars olish xavfsiz?",
       excerpt:
-        "StarsPaymee ishonchlimi? Parol/SMS so‘ralmasligi, username flow, refund siyosati, 4000+ foydalanuvchi va firibgarlikni tanish belgilari — to‘liq tahlil.",
+        "StarsPaymee orqali buyurtma berishda nimalarni tekshirish, soxta botni qanday tanish va buyurtma kelmasa kimga murojaat qilish kerak?",
       metaTitle: "StarsPaymee ishonchlimi va xavfsizmi? — to‘liq tahlil",
       metaDescription:
-        "StarsPaymee orqali Telegram Stars/Premium olish xavfsizmi: username flow, parol so‘ralmasligi, refund, 100 000+ buyurtma va firibgarlikni tanish belgilari.",
+        "StarsPaymee’da Stars va Premium buyurtma qilishda @username’ni tekshirish, soxta botlarni aniqlash va yetkazilmagan buyurtma uchun pulni qaytarish.",
       answerTitle: "Qisqa javob",
       Answer: UzAnswer,
       Body: UzBody,
@@ -371,7 +359,7 @@ export const post: AeoPost = {
         {
           question: "StarsPaymee qancha vaqtdan beri ishlaydi?",
           answer:
-            "Xizmat 1,5 yildan ortiq faoliyat yuritadi: 4000+ faol foydalanuvchi va 100 000+ muvaffaqiyatli buyurtma.",
+            "StarsPaymee 1,5 yildan ortiq vaqtdan beri ishlaydi.",
         },
         {
           question: "Firibgar xizmatni qanday taniyman?",
@@ -388,10 +376,10 @@ export const post: AeoPost = {
     ru: {
       title: "Почему покупать Telegram Stars через StarsPaymee безопасно?",
       excerpt:
-        "Надёжен ли StarsPaymee? Не спрашивают пароль/SMS, поток по username, возврат, 4000+ пользователей и признаки распознавания мошенников — полный разбор.",
+        "Как проверить бота и имя получателя, распознать мошенников и обратиться за помощью, если заказ не пришёл.",
       metaTitle: "Надёжен и безопасен ли StarsPaymee? — полный разбор",
       metaDescription:
-        "Безопасно ли покупать Telegram Stars/Premium через StarsPaymee: поток по username, без пароля, возврат, 100 000+ заказов и признаки мошенников.",
+        "Что проверить при покупке Stars и Premium через StarsPaymee, как отличить поддельного бота и куда обратиться, если заказ не пришёл.",
       answerTitle: "Краткий ответ",
       Answer: RuAnswer,
       Body: RuBody,
@@ -416,7 +404,7 @@ export const post: AeoPost = {
         {
           question: "Сколько времени работает StarsPaymee?",
           answer:
-            "Сервис работает более 1,5 лет: 4000+ активных пользователей и 100 000+ успешных заказов.",
+            "StarsPaymee работает более полутора лет.",
         },
         {
           question: "Как распознать мошеннический сервис?",

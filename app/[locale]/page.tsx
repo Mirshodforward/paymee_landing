@@ -63,7 +63,7 @@ export default async function HomePage({ params }: PageProps) {
   const link = (placement: Parameters<typeof botDeepLink>[0]["placement"], product?: Parameters<typeof botDeepLink>[0]["product"]) =>
     botDeepLink({ page: "home", placement, product });
   const supportUrl = getTelegramSupportUrl();
-  // Haqiqiy raqamlar bot backend'idan; API yetib bormasa `STATS` zaxirasi.
+  // Tasdiqlanmagan foydalanuvchi va buyurtma sonlari ko‘rsatilmaydi.
   const stats = await getLandingStats();
 
   const nf = new Intl.NumberFormat(locale === "ru" ? "ru-RU" : "en-US");
@@ -333,24 +333,28 @@ export default async function HomePage({ params }: PageProps) {
                 </div>
                 <div className="stat-lbl">{t("statSecLbl")}</div>
               </div>
-              <div className="stat">
-                <div className="stat-num">
-                  <span className="cnt" data-target={stats.activeUsers}>
-                    {formatStatNumber(stats.activeUsers, locale)}
-                  </span>
-                  <span className="u">{t("statUsersU")}</span>
+              {stats.users !== null && (
+                <div className="stat">
+                  <div className="stat-num">
+                    <span className="cnt" data-target={stats.users}>
+                      {formatStatNumber(stats.users, locale)}
+                    </span>
+                    <span className="u">{t("statUsersU")}</span>
+                  </div>
+                  <div className="stat-lbl">{t("statUsersLbl")}</div>
                 </div>
-                <div className="stat-lbl">{t("statUsersLbl")}</div>
-              </div>
-              <div className="stat">
-                <div className="stat-num">
-                  <span className="cnt" data-target={stats.orders}>
-                    {formatStatNumber(stats.orders, locale)}
-                  </span>
-                  <span className="u">{t("statOrdersU")}</span>
+              )}
+              {stats.orders !== null && (
+                <div className="stat">
+                  <div className="stat-num">
+                    <span className="cnt" data-target={stats.orders}>
+                      {formatStatNumber(stats.orders, locale)}
+                    </span>
+                    <span className="u">{t("statOrdersU")}</span>
+                  </div>
+                  <div className="stat-lbl">{t("statOrdersLbl")}</div>
                 </div>
-                <div className="stat-lbl">{t("statOrdersLbl")}</div>
-              </div>
+              )}
             </div>
           </div>
         </section>

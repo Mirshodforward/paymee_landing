@@ -85,7 +85,7 @@ for (const { from, to } of redirectPairs) {
   }
 }
 
-for (const rel of ["app/sitemap.ts", "app/robots.ts", "app/rss.xml/route.ts", "app/llms.txt/route.ts"]) {
+for (const rel of ["app/sitemap.ts", "app/robots.txt/route.ts", "app/rss.xml/route.ts", "app/llms.txt/route.ts"]) {
   if (!existsSync(join(root, rel))) errors.push(`missing ${rel}`);
 }
 

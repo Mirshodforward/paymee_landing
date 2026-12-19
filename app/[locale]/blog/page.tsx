@@ -37,6 +37,12 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       canonical: `/${locale}/blog`,
       languages: hreflangAlternates("/blog"),
     },
+    twitter: {
+      card: "summary_large_image",
+      title: `${title} — ${siteConfig.name}`,
+      description: desc,
+      images: ["/opengraph-image"],
+    },
     openGraph: {
       title: `${title} — ${siteConfig.name}`,
       description: desc,

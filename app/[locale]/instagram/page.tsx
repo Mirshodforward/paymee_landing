@@ -180,8 +180,8 @@ export default async function InstagramPage({ params }: Props) {
   // Faqat backend'dan kelgan raqamlar, aniq — zaxira son hech qachon ko'rinmaydi.
   const tiles: LiveStatTile[] = [];
   if (stats.starsDelivered) tiles.push({ id: "stars", value: stats.starsDelivered, label: t("statStars") });
-  if (stats.live.orders) tiles.push({ id: "orders", value: stats.orders, label: t("statOrders") });
-  if (stats.live.activeUsers) tiles.push({ id: "users", value: stats.activeUsers, label: t("statUsers") });
+  if (stats.orders !== null) tiles.push({ id: "orders", value: stats.orders, label: t("statOrders") });
+  if (stats.users !== null) tiles.push({ id: "users", value: stats.users, label: t("statUsers") });
   tiles.push({ id: "years", value: STATS.yearsInService, label: t("statYears") });
 
   // Bo'sh havolali tarmoq ko'rsatilmaydi (lib/site.ts dagi izohga qarang).
