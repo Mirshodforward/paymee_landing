@@ -120,7 +120,7 @@ function UzBody() {
       <p>Hamyon ochish, Gram sotib olish yoki so‘zlarni saqlash shart emas. StarsPaymee boti orqali tartib quyidagicha:</p>
       <Steps>
         <Step title={"Botni oching"}><a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a> yoki uning Mini App’ini.</Step>
-        <Step title={"Mahsulotni tanlang"}>Stars (eng kam buyurtma 50 dona) yoki Premium: 3, 6 yoki 12 oy. 1 oylik tarif ham bor, uning narxini botda ko‘ring.</Step>
+        <Step title={"Mahsulotni tanlang"}>Stars (eng kam buyurtma 50 dona) yoki Premium: 3, 6 yoki 12 oy. 1 oylik tarif hozircha sotuvda yo‘q.</Step>
         <Step title={"@username kiriting"}>o‘zingizniki yoki sovg‘a oluvchiniki. Parol, SMS kod, hamyon yoki zaxira so‘zi so‘ralmaydi.</Step>
         <Step title={"To‘lov usulini tanlang"}>Stars narxi usulga bog‘liq: karta o‘tkazmasi (UzCard/HUMO) yoki bot balansidan dona narxi {som(STARS_PER_UNIT_UZS, "uz")}, Click, Payme, Uzum yoki Paynet orqali {som(STARS_PER_UNIT_GATEWAY_UZS, "uz")}. Premium narxi hamma usulda bir xil: 3 oy {som(premium(3), "uz")}, 6 oy {som(premium(6), "uz")}, 12 oy {som(premium(12), "uz")}.</Step>
         <Step title={"Yetkazilishini tekshiring"}>buyurtma odatda bir necha soniyada (~5 soniya) avtomatik keladi. Muammo bo‘lsa, <a href={"https://t.me/StarsPaymeeSupport"} target="_blank" rel="noopener noreferrer">@StarsPaymeeSupport</a>ga yozing.</Step>
@@ -246,7 +246,7 @@ function RuBody() {
       <p>Открывать кошелёк, покупать Gram и хранить слова не нужно. Через бот StarsPaymee это делается так:</p>
       <Steps>
         <Step title={"Откройте бота"}><a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a> или его Mini App.</Step>
-        <Step title={"Выберите товар"}>Stars (минимальный заказ — 50 штук) или Premium на 3, 6 или 12 месяцев. Есть и тариф на 1 месяц, его цену смотрите в боте.</Step>
+        <Step title={"Выберите товар"}>Stars (минимальный заказ — 50 штук) или Premium на 3, 6 или 12 месяцев. Тариф на 1 месяц пока недоступен.</Step>
         <Step title={"Введите @username"}>свой или того, кому дарите. Пароль, SMS-код, кошелёк и резервные слова не запрашиваются.</Step>
         <Step title={"Выберите способ оплаты"}>цена Stars зависит от способа: при переводе на карту (UzCard/HUMO) или оплате с баланса бота одна звезда стоит {som(STARS_PER_UNIT_UZS, "ru")}, через Click, Payme, Uzum или Paynet — {som(STARS_PER_UNIT_GATEWAY_UZS, "ru")}. Цена Premium одинакова при любом способе: 3 месяца — {som(premium(3), "ru")}, 6 месяцев — {som(premium(6), "ru")}, 12 месяцев — {som(premium(12), "ru")}.</Step>
         <Step title={"Проверьте доставку"}>заказ обычно приходит автоматически за несколько секунд (~5 секунд). Если что-то пошло не так, пишите в <a href={"https://t.me/StarsPaymeeSupport"} target="_blank" rel="noopener noreferrer">@StarsPaymeeSupport</a>.</Step>
@@ -372,7 +372,7 @@ function EnBody() {
       <p>You don’t need to open a wallet, buy Gram or keep any recovery words. With the StarsPaymee bot, it works like this:</p>
       <Steps>
         <Step title={"Open the bot"}><a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a> or its Mini App.</Step>
-        <Step title={"Choose the product"}>Stars (minimum order: 50) or Premium for 3, 6 or 12 months. There’s also a 1-month plan. Check its price in the bot.</Step>
+        <Step title={"Choose the product"}>Stars (minimum order: 50) or Premium for 3, 6 or 12 months. The one-month plan is currently unavailable.</Step>
         <Step title={"Enter the @username"}>yours or the gift recipient’s. You won’t be asked for a password, SMS code, wallet or recovery phrase.</Step>
         <Step title={"Pick a payment method"}>the Stars price depends on how you pay: by card transfer (UzCard/HUMO) or from your bot balance it’s {som(STARS_PER_UNIT_UZS, "en")} per Star, and via Click, Payme, Uzum or Paynet it’s {som(STARS_PER_UNIT_GATEWAY_UZS, "en")}. Premium costs the same with every method: 3 months {som(premium(3), "en")}, 6 months {som(premium(6), "en")}, 12 months {som(premium(12), "en")}.</Step>
         <Step title={"Check that it arrived"}>orders are usually delivered automatically within a few seconds (about 5). If something goes wrong, message <a href={"https://t.me/StarsPaymeeSupport"} target="_blank" rel="noopener noreferrer">@StarsPaymeeSupport</a>.</Step>
@@ -408,7 +408,7 @@ export const post: AeoPost = {
   category: "Xavfsizlik",
   type: "howto",
   datePublished: "2026-11-12",
-  dateModified: "2026-11-12",
+  dateModified: "2026-12-19",
   keywords: ["gram hamyon zaxira so'zlari","gram hamyon tiklash","non-custodial gram hamyon","telegram hamyon kalit so'zlari","seed fraza telegram","telegram hamyon yo'qolsa","сид фраза gram кошелек","восстановить кошелек gram telegram","non-custodial кошелек telegram","секретная фраза кошелька телеграм","мошенники просят сид фразу","telegram hamyon firibgarlik"],
   howToSteps: [
     { name: "Botni tekshiring", text: "oynada qaysi bot so‘rayotgani ko‘rsatiladi. Uning username’ini siz ochgan bot bilan harfma-harf solishtiring: «l» o‘rnida «I», ortiqcha pastki chiziq bo‘lmasin." },

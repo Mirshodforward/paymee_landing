@@ -65,9 +65,7 @@ function PriceTable({ locale }: { locale: "uz" | "ru" | "en" }) {
       rows={PREMIUM_PLANS.map((p) => [
         <strong key="m">{copy.month(p.months)}</strong>,
         `${fmt(p.priceUzs)} ${copy.unit}`,
-        p.months === 1
-          ? `${fmt(p.priceUzs)} ${copy.unit}`
-          : `${copy.about} ${fmt(Math.round(p.priceUzs / p.months))} ${copy.unit}`,
+        `${copy.about} ${fmt(Math.round(p.priceUzs / p.months))} ${copy.unit}`,
       ])}
     />
   );
@@ -79,8 +77,7 @@ function UzAnswer() {
     <p>
       Botni ochasiz, obuna muddatini tanlaysiz, qabul qiluvchining{" "}
       <b>username</b>’ini kiritasiz va to‘laysiz. To‘lov tasdiqlangach mos buyurtma avtomatik
-      bajariladi — bu bosqich <b>4 soniya</b> atrofida. Narxlar: 1 oy{" "}
-      <b>45 000</b>, 12 oy <b>388 000</b> so‘m. Akkaunt paroli yoki xorijiy karta kerak emas.
+      bajariladi. Bu bosqich taxminan <b>4 soniya</b> davom etadi. 3 oy — 159 900 so‘m, 6 oy — 216 000 so‘m, 12 oy — 388 000 so‘m. StarsPaymee’da 1 oylik Premium hozircha sotuvda yo‘q.
     </p>
   );
 }
@@ -109,7 +106,7 @@ function UzBody() {
           To‘lov tasdiqlangach faollashtirish <b>4 soniya</b> atrofida.
         </li>
         <li>
-          To‘rt muddat: <b>1, 3, 6</b> va <b>12</b> oy.
+          Uch muddatdan birini tanlang — 3, 6 yoki 12 oy.
         </li>
         <li>To‘lov so‘mda: Click, Payme, Uzum, Paynet, Uzcard va HUMO — Premium narxi hammasida bir xil.</li>
       </KeyFacts>
@@ -159,14 +156,10 @@ function UzBody() {
       </p>
       <PriceTable locale="uz" />
       <p>
-        Oyiga ko‘rsatilgan summa — umumiy narxning muddatga bo‘lingani, bu bo‘lib to‘lash taklifi
-        emas. Bir martalik xarajati eng kam variant — <b>1 oylik</b>. Oyiga hisoblaganda eng
-        tejamkori — <b>12 oylik</b>.
+        Birinchi to‘lov eng kam bo‘lishi uchun 3 oyni tanlang. Oyiga hisoblaganda 12 oylik tarif eng arzon.
       </p>
       <Notice label="Diqqat">
-        Muddat uzaygani bilan oylik narx <b>har doim</b> arzonlashavermaydi. Hozirgi jadvalda 3
-        oylik tarif oyiga hisoblaganda 1 oylikdan qimmatroq tushadi. Shuning uchun faqat muddatga
-        qarab xulosa qilmang — jadvaldagi uchinchi ustunga qarang.
+        Jadvaldagi oylik narx solishtirish uchun berilgan. Buyurtmada butun muddat uchun to‘laysiz.
       </Notice>
       <p>
         Muddatlar bo‘yicha batafsil taqqoslash:{" "}
@@ -289,12 +282,12 @@ const uzFaq = [
   {
     question: "Arzon Premium olish uchun qaysi paketni tanlash kerak?",
     answer:
-      "Bir martalik xarajati eng kam variant — 1 oylik. Oyiga hisoblaganda eng tejamkori — 12 oylik. 3 oylik tarif hozir oyiga hisoblaganda 1 oylikdan qimmatroq tushadi.",
+      "Birinchi to‘lov eng kam bo‘lishi uchun 3 oyni tanlang. Oyiga hisoblaganda 12 oylik tarif eng arzon.",
   },
   {
     question: "Telegram Premium narxi qancha?",
     answer:
-      "1 oy — 45 000, 3 oy — 159 900, 6 oy — 216 000, 12 oy — 388 000 so‘m. Amaldagi yakuniy narx botda ko‘rsatiladi.",
+      "3 oy — 159 900 so‘m, 6 oy — 216 000 so‘m, 12 oy — 388 000 so‘m.",
   },
   {
     question: "Premium uchun akkaunt paroli kerakmi?",
@@ -319,8 +312,7 @@ function RuAnswer() {
     <p>
       Открываете бота, выбираете срок подписки, указываете <b>username</b> получателя и платите.
       После подтверждения оплаты подходящий заказ выполняется автоматически — этот шаг занимает около{" "}
-      <b>4 секунд</b>. Цены: 1 месяц <b>45 000</b>, 12 месяцев <b>388 000</b> сум. Пароль от аккаунта
-      и зарубежная карта не нужны.
+      <b>4 секунд</b>. 3 месяца — 159 900 сум, 6 месяцев — 216 000 сум, 12 месяцев — 388 000 сум. Подписка на 1 месяц в StarsPaymee пока недоступна.
     </p>
   );
 }
@@ -349,7 +341,7 @@ function RuBody() {
           После подтверждения оплаты активация занимает около <b>4 секунд</b>.
         </li>
         <li>
-          Четыре срока: <b>1, 3, 6</b> и <b>12</b> месяцев.
+          Выберите срок подписки — 3, 6 или 12 месяцев.
         </li>
         <li>Оплата в сумах: Click, Payme, Uzum, Paynet, Uzcard и HUMO — цена Premium везде одинаковая.</li>
       </KeyFacts>
@@ -394,14 +386,10 @@ function RuBody() {
       </p>
       <PriceTable locale="ru" />
       <p>
-        Сумма за месяц — это общая цена, делённая на срок, а не предложение рассрочки. Самая
-        небольшая разовая трата — <b>1 месяц</b>. Самый выгодный в пересчёте на месяц —{" "}
-        <b>12 месяцев</b>.
+        Меньше всего нужно заплатить за 3 месяца. Самая низкая цена в пересчёте на месяц у годовой подписки.
       </p>
       <Notice label="Важно">
-        Более длинный срок <b>не всегда</b> дешевле помесячно. В нынешней таблице 3-месячный тариф
-        в пересчёте на месяц дороже месячного. Поэтому смотрите на третий столбец, а не только на
-        срок.
+        Цена за месяц приведена для сравнения. При оформлении вы платите сразу за весь срок.
       </Notice>
       <p>
         Подробное сравнение по срокам:{" "}
@@ -520,12 +508,12 @@ const ruFaq = [
   {
     question: "Какой пакет выбрать, чтобы вышло дешевле?",
     answer:
-      "Самая небольшая разовая трата — 1 месяц. Самый выгодный в пересчёте на месяц — 12 месяцев. Трёхмесячный тариф сейчас помесячно дороже месячного.",
+      "Меньше всего нужно заплатить за 3 месяца. Самая низкая цена в пересчёте на месяц у годовой подписки.",
   },
   {
     question: "Сколько стоит Telegram Premium?",
     answer:
-      "1 месяц — 45 000, 3 месяца — 159 900, 6 месяцев — 216 000, 12 месяцев — 388 000 сум. Итоговая цена показывается в боте.",
+      "3 месяца — 159 900 сум, 6 месяцев — 216 000 сум, 12 месяцев — 388 000 сум.",
   },
   {
     question: "Нужен ли пароль от аккаунта?",
@@ -550,8 +538,7 @@ function EnAnswer() {
     <p>
       Open the bot, pick a plan length, enter the recipient’s <b>username</b> and pay. Once the
       payment is confirmed the matching order runs automatically, and that step takes about{" "}
-      <b>4 seconds</b>. Prices: 1 month <b>45,000</b>, 12 months <b>388,000</b> som. No account
-      password and no foreign card are needed.
+      <b>4 seconds</b>. 3 months cost 159,900 UZS, 6 months cost 216,000 UZS and 12 months cost 388,000 UZS. StarsPaymee doesn’t currently offer a one-month plan.
     </p>
   );
 }
@@ -580,7 +567,7 @@ function EnBody() {
           After the payment is confirmed, activation takes about <b>4 seconds</b>.
         </li>
         <li>
-          Four lengths: <b>1, 3, 6</b> and <b>12</b> months.
+          Choose a term of 3, 6 or 12 months.
         </li>
         <li>Payment in som: Click, Payme, Uzum, Paynet, Uzcard and HUMO — the Premium price is the same on all of them.</li>
       </KeyFacts>
@@ -625,13 +612,10 @@ function EnBody() {
       </p>
       <PriceTable locale="en" />
       <p>
-        The per-month figure is the total divided by the length, not an instalment offer. The
-        smallest one-off spend is <b>1 month</b>. The best value per month is <b>12 months</b>.
+        The 3-month plan costs the least upfront. The 12-month plan has the lowest cost per month.
       </p>
       <Notice label="Worth noting">
-        A longer plan is <b>not always</b> cheaper per month. In the current table the three-month
-        plan works out dearer per month than the one-month one. Read the third column, not just the
-        length.
+        The monthly cost is shown for comparison. You pay for the full term upfront.
       </Notice>
       <p>
         A fuller comparison by length:{" "}
@@ -750,12 +734,12 @@ const enFaq = [
   {
     question: "Which plan works out cheapest?",
     answer:
-      "The smallest one-off spend is the 1-month plan. The best value per month is 12 months. The three-month plan currently costs more per month than the one-month plan.",
+      "The 3-month plan costs the least upfront. The 12-month plan has the lowest cost per month.",
   },
   {
     question: "How much does Telegram Premium cost?",
     answer:
-      "1 month is 45,000, 3 months 159,900, 6 months 216,000 and 12 months 388,000 som. The final price is shown in the bot.",
+      "3 months cost 159,900 UZS, 6 months cost 216,000 UZS and 12 months cost 388,000 UZS.",
   },
   {
     question: "Is an account password required?",
@@ -779,7 +763,7 @@ export const post: AeoPost = {
   category: "Premium",
   type: "howto",
   datePublished: "2026-09-24",
-  dateModified: "2026-10-06",
+  dateModified: "2026-12-19",
   keywords: [
     "tez premium olish",
     "telegram premium tez olish",
@@ -795,7 +779,7 @@ export const post: AeoPost = {
   ],
   howToSteps: [
     { name: "Botga kiring", text: "@StarsPaymee_bot ni oching va Premium bo‘limini tanlang." },
-    { name: "Paketni tanlang", text: "1, 3, 6 yoki 12 oylik muddatdan keraklisini belgilang." },
+    { name: "Paketni tanlang", text: "3, 6 yoki 12 oylik muddatdan keraklisini belgilang." },
     { name: "Username kiriting", text: "Qabul qiluvchining username’ini yozing va tekshiring." },
     { name: "To‘lang", text: "Click, Payme, Uzum, Paynet yoki karta o‘tkazmasi bilan summani to‘lang." },
     { name: "Holatni tekshiring", text: "Tasdiqni kuting va akkauntda Premium faollashganini ko‘ring." },

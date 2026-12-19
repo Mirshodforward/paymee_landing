@@ -648,33 +648,36 @@ export default async function HomePage({ params }: PageProps) {
               ))}
             </div>
 
-            {/* Login bilan */}
-            <div className="rv" style={{ display: "flex", alignItems: "center", gap: 12, flexWrap: "wrap", margin: "34px 0 18px" }}>
-              <h3 className="h3" style={{ fontFamily: "var(--disp)", fontSize: 19 }}>
-                {t("premiumLoginTitle")}
-              </h3>
-              <span className="btag">{t("premiumLoginBadge")}</span>
-            </div>
-            <div className="rv premium-pack-grid">
-              {PREMIUM_LOGIN_PLANS.map((p, i) => (
-                <a
-                  key={p.months}
-                  className="pcard"
-                  style={{ "--d": `${i * 0.08}s`, alignItems: "flex-start", textAlign: "left", padding: "26px 24px" } as CSSProperties}
-                  href={link("price", { kind: "premium", months: p.months })}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <span style={{ fontSize: 13, fontWeight: 600, textTransform: "uppercase", letterSpacing: ".5px", color: "var(--muted)" }}>
-                    {periodLabel(p.months)}
-                  </span>
-                  <b style={{ fontFamily: "var(--disp)", fontSize: 26, marginTop: 6 }}>{money(p.priceUzs)}</b>
-                  <span className="prod-link" style={{ color: "#22D3EE", marginTop: 16 }}>
-                    {t("premiumCta")} <ArrowIcon />
-                  </span>
-                </a>
-              ))}
-            </div>
+            {PREMIUM_LOGIN_PLANS.length > 0 && (
+              <>
+                <div className="rv" style={{ display: "flex", alignItems: "center", gap: 12, flexWrap: "wrap", margin: "34px 0 18px" }}>
+                  <h3 className="h3" style={{ fontFamily: "var(--disp)", fontSize: 19 }}>
+                    {t("premiumLoginTitle")}
+                  </h3>
+                  <span className="btag">{t("premiumLoginBadge")}</span>
+                </div>
+                <div className="rv premium-pack-grid">
+                  {PREMIUM_LOGIN_PLANS.map((p, i) => (
+                    <a
+                      key={p.months}
+                      className="pcard"
+                      style={{ "--d": `${i * 0.08}s`, alignItems: "flex-start", textAlign: "left", padding: "26px 24px" } as CSSProperties}
+                      href={link("price", { kind: "premium", months: p.months })}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <span style={{ fontSize: 13, fontWeight: 600, textTransform: "uppercase", letterSpacing: ".5px", color: "var(--muted)" }}>
+                        {periodLabel(p.months)}
+                      </span>
+                      <b style={{ fontFamily: "var(--disp)", fontSize: 26, marginTop: 6 }}>{money(p.priceUzs)}</b>
+                      <span className="prod-link" style={{ color: "#22D3EE", marginTop: 16 }}>
+                        {t("premiumCta")} <ArrowIcon />
+                      </span>
+                    </a>
+                  ))}
+                </div>
+              </>
+            )}
           </div>
         </section>
 

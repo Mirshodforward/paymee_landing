@@ -128,7 +128,7 @@ function UzBody() {
           ["Premium, 12 oy", `${som(premium(12), "uz")}`],
         ]}
       />
-      <p>Eng kam Stars buyurtmasi — 50 ta. Premium narxi hamma to‘lov usulida bir xil, 1 oylik tarif narxi botda ko‘rsatiladi. To‘lov so‘mda, Paynet ilovasi yoki terminalida naqd ham bo‘ladi. Xalqaro karta yoki VPN kerak emas. Buyurtma odatda bir necha soniyada avtomatik yetkaziladi. Batafsil: <Link href="/stars">Stars</Link> va <Link href="/premium">Premium</Link> sahifalari. Savol bo‘lsa — <a href={"https://t.me/StarsPaymeeSupport"} target="_blank" rel="noopener noreferrer">@StarsPaymeeSupport</a>.</p>
+      <p>Eng kam Stars buyurtmasi — 50 ta. Premium narxi hamma to‘lov usulida bir xil. 1 oylik tarif hozircha sotuvda yo‘q. To‘lov so‘mda, Paynet ilovasi yoki terminalida naqd ham bo‘ladi. Xalqaro karta yoki VPN kerak emas. Buyurtma odatda bir necha soniyada avtomatik yetkaziladi. Batafsil: <Link href="/stars">Stars</Link> va <Link href="/premium">Premium</Link> sahifalari. Savol bo‘lsa — <a href={"https://t.me/StarsPaymeeSupport"} target="_blank" rel="noopener noreferrer">@StarsPaymeeSupport</a>.</p>
       <h2 id="keyingi-zaiflik-xabarigacha-akkauntni-qanday">Keyingi «zaiflik» xabarigacha akkauntni qanday mustahkamlash mumkin?</h2>
       <p>Bunday ogohlantirishlar vaqti-vaqti bilan qaytadi. Oldindan tayyor turish uchun:</p>
       <ul>
@@ -267,7 +267,7 @@ function RuBody() {
           ["Premium, 12 месяцев", `${som(premium(12), "ru")}`],
         ]}
       />
-      <p>Минимальный заказ Stars — 50 штук. Цена Premium одинакова при любом способе оплаты, цена тарифа на 1 месяц указана в боте. Оплата в сумах, можно и наличными в приложении или терминале Paynet. Международная карта или VPN не нужны. Заказ обычно доставляется автоматически за несколько секунд. Подробнее — на страницах <Link href="/stars">Stars</Link> и <Link href="/premium">Premium</Link>. Если есть вопросы — <a href={"https://t.me/StarsPaymeeSupport"} target="_blank" rel="noopener noreferrer">@StarsPaymeeSupport</a>.</p>
+      <p>Минимальный заказ Stars — 50 штук. Цена Premium одинакова при любом способе оплаты. Тариф на 1 месяц пока недоступен. Оплата в сумах, можно и наличными в приложении или терминале Paynet. Международная карта или VPN не нужны. Заказ обычно доставляется автоматически за несколько секунд. Подробнее — на страницах <Link href="/stars">Stars</Link> и <Link href="/premium">Premium</Link>. Если есть вопросы — <a href={"https://t.me/StarsPaymeeSupport"} target="_blank" rel="noopener noreferrer">@StarsPaymeeSupport</a>.</p>
       <h2 id="keyingi-zaiflik-xabarigacha-akkauntni-qanday">Как укрепить аккаунт до следующей новости об «уязвимости»?</h2>
       <p>Такие предупреждения время от времени возвращаются. Чтобы встретить следующее подготовленным:</p>
       <ul>
@@ -406,7 +406,7 @@ function EnBody() {
           ["Premium, 12 months", `${som(premium(12), "en")}`],
         ]}
       />
-      <p>The minimum Stars order is 50. Premium costs the same with every payment method, and the 1-month plan price is shown in the bot. Payment is in Uzbek som, including cash via the Paynet app or terminal. You don’t need an international card or a VPN. Orders are usually delivered automatically within a few seconds. More on the <Link href="/stars">Stars</Link> and <Link href="/premium">Premium</Link> pages. Questions? Contact <a href={"https://t.me/StarsPaymeeSupport"} target="_blank" rel="noopener noreferrer">@StarsPaymeeSupport</a>.</p>
+      <p>The minimum Stars order is 50. Premium costs the same with every payment method. The one-month plan is currently unavailable. Payment is in Uzbek som, including cash via the Paynet app or terminal. You don’t need an international card or a VPN. Orders are usually delivered automatically within a few seconds. More on the <Link href="/stars">Stars</Link> and <Link href="/premium">Premium</Link> pages. Questions? Contact <a href={"https://t.me/StarsPaymeeSupport"} target="_blank" rel="noopener noreferrer">@StarsPaymeeSupport</a>.</p>
       <h2 id="keyingi-zaiflik-xabarigacha-akkauntni-qanday">How can I harden my account before the next “vulnerability” scare?</h2>
       <p>Warnings like this come back from time to time. To be ready in advance:</p>
       <ul>
@@ -446,7 +446,7 @@ export const post: AeoPost = {
   category: "Xavfsizlik",
   type: "howto",
   datePublished: "2026-11-06",
-  dateModified: "2026-11-06",
+  dateModified: "2026-12-19",
   keywords: ["telegram stiker xatosi","telegram stiker xatosi stars","telegram stiker virus rostmi","telegram yangilash 12.9.4","telegram ochilmayapti stiker","telegram stars akkaunt himoyasi","rlottie xatosi telegram","ошибка стикера telegram","уязвимость стикеров телеграм","телеграм вылетает при открытии","обновить telegram 12.9.4","стикер взлом аккаунта telegram"],
   howToSteps: [
     { name: "Stars balansi", text: "sozlamalardagi Stars bo‘limini oching va oxirgi tranzaksiyalarni ko‘zdan kechiring. Siz qilmagan sarf bormi? Batafsil: Stars balansini tekshirish." },

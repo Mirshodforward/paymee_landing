@@ -105,7 +105,7 @@ function UzBody() {
           ["To‘lov", "TON", "Click, Payme, Uzum, Paynet (ilova yoki terminalda naqd ham), UzCard/HUMO kartaga o‘tkazma yoki bot balansi"],
           ["1 ta Stars narxi", "TON’da; so‘mdagi qiymati kursga qarab o‘zgaradi", `Karta o‘tkazmasi yoki balansdan ${som(STARS_PER_UNIT_UZS, "uz")}, Click/Payme/Uzum/Paynet orqali ${som(STARS_PER_UNIT_GATEWAY_UZS, "uz")}`],
           ["Eng kam buyurtma", "Fragment sahifasida ko‘ring", "50 Stars"],
-          ["Premium", "TON’da", `3 oy ${som(premium(3), "uz")}, 6 oy ${som(premium(6), "uz")}, 12 oy ${som(premium(12), "uz")}, hamma usulda bir xil; 1 oylik narxi botda`],
+          ["Premium", "TON’da", `3 oy ${som(premium(3), "uz")}, 6 oy ${som(premium(6), "uz")}, 12 oy ${som(premium(12), "uz")}, hamma usulda bir xil. 1 oylik tarif hozircha sotuvda yo‘q`],
           ["Qo‘shimcha talab", "Hamyon ilovasi va zaxira so‘zlarini saqlash", "Xalqaro karta, kripto hamyon yoki VPN kerak emas"],
           ["Yetkazish", "Bu maqolada o‘lchanmagan", "Odatda bir necha soniya (~5 soniya), avtomatik"],
         ]}
@@ -254,7 +254,7 @@ function RuBody() {
           ["Оплата", "TON", "Click, Payme, Uzum, Paynet (в приложении или наличными через терминал), перевод на карту UzCard/HUMO или баланс бота"],
           ["Цена 1 Stars", "В TON; в сумах зависит от курса", `Переводом на карту или с баланса — ${som(STARS_PER_UNIT_UZS, "ru")}, через Click/Payme/Uzum/Paynet — ${som(STARS_PER_UNIT_GATEWAY_UZS, "ru")}`],
           ["Минимальный заказ", "Смотрите на странице Fragment", "50 Stars"],
-          ["Premium", "В TON", `3 месяца — ${som(premium(3), "ru")}, 6 месяцев — ${som(premium(6), "ru")}, 12 месяцев — ${som(premium(12), "ru")}, одинаково при любой оплате; цена за 1 месяц — в боте`],
+          ["Premium", "В TON", `3 месяца — ${som(premium(3), "ru")}, 6 месяцев — ${som(premium(6), "ru")}, 12 месяцев — ${som(premium(12), "ru")}, одинаково при любой оплате. Тариф на 1 месяц пока недоступен`],
           ["Дополнительно", "Приложение кошелька и хранение сид-фразы", "Не нужны зарубежная карта, криптокошелёк и VPN"],
           ["Доставка", "В этой статье не замерялась", "Обычно за несколько секунд (~5 секунд), автоматически"],
         ]}
@@ -403,7 +403,7 @@ function EnBody() {
           ["Payment", "TON", "Click, Payme, Uzum, Paynet (in the app, or cash at a terminal), a card transfer to UzCard/HUMO, or bot balance"],
           ["Price of 1 Star", "In TON; the soum value moves with the exchange rate", `${som(STARS_PER_UNIT_UZS, "en")} by card transfer or from balance, ${som(STARS_PER_UNIT_GATEWAY_UZS, "en")} via Click/Payme/Uzum/Paynet`],
           ["Minimum order", "See the Fragment page", "50 Stars"],
-          ["Premium", "In TON", `3 months ${som(premium(3), "en")}, 6 months ${som(premium(6), "en")}, 12 months ${som(premium(12), "en")}, the same with every method; 1-month price in the bot`],
+          ["Premium", "In TON", `3 months ${som(premium(3), "en")}, 6 months ${som(premium(6), "en")}, 12 months ${som(premium(12), "en")}, the same with every method. The one-month plan is currently unavailable`],
           ["Extra requirements", "A wallet app and a safely stored recovery phrase", "No international card, crypto wallet or VPN"],
           ["Delivery", "Not measured in this article", "Usually a few seconds (~5 seconds), automatic"],
         ]}
@@ -478,7 +478,7 @@ export const post: AeoPost = {
   category: "Telegram",
   type: "howto",
   datePublished: "2026-11-19",
-  dateModified: "2026-11-19",
+  dateModified: "2026-12-19",
   keywords: ["gram wallet stars sotib olish","gram wallet premium olish","mytonwallet stars sotib olish","gram wallet nima","fragment ton bilan stars olish","hamyonsiz stars sotib olish","stars so‘mda sotib olish","mytonwallet gram wallet","gram wallet купить звезды","купить telegram stars через mytonwallet","gram wallet что это","купить звезды телеграм без кошелька"],
   howToSteps: [
     { name: "Zaxirani tekshiring", text: "MyTonWallet’ning zaxira so‘zlari qog‘ozda, to‘g‘ri tartibda yozilganiga ishonch hosil qiling." },

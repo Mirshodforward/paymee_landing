@@ -31,6 +31,7 @@
  * sifatida pastki chiziq ishlatiladi.
  */
 
+import { PREMIUM_PLANS } from "@/lib/products";
 import { getTelegramBotUrl } from "@/lib/site";
 
 /** Payloadda bo'sh qismni belgilash uchun. */
@@ -90,8 +91,8 @@ function encodeProduct(product: DeepLinkProduct | undefined): string {
         ? `s${Math.floor(product.amount)}`
         : "ref";
     case "premium":
-      return Number.isFinite(product.months) && product.months > 0
-        ? `p${Math.floor(product.months)}`
+      return PREMIUM_PLANS.some((plan) => plan.months === product.months)
+        ? `p${product.months}`
         : "ref";
     case "gift":
       return product.slug ? `g${sanitize(product.slug)}` : "ref";

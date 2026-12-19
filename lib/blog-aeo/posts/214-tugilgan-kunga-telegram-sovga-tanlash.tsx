@@ -77,7 +77,7 @@ function UzBody() {
       <p>Premium sovg‘asida bir nechta oddiy xato bor. To‘lashdan oldin uch narsani aniqlab oling.</p>
       <ul>
         <li><b>Oluvchida faol obuna bormi.</b> Premium hali tugamagan akkauntga bot yangi buyurtma ochmaydi: yangi muddat mavjud obuna ustiga qo‘shilmaydi. Do‘stingizdan bilvosita so‘rab oling yoki buyurtma paytida bot javobiga qarang.</li>
-        <li><b>Qaysi muddat.</b> 3 oy — {som(premium(3), "uz")}, 6 oy — {som(premium(6), "uz")}, 12 oy — {som(premium(12), "uz")}. 1 oylik tarif ham bor, uning narxi botda. Narx hamma to‘lov usulida bir xil, ustamasiz.</li>
+        <li><b>Qaysi muddat.</b> 3 oy — {som(premium(3), "uz")}, 6 oy — {som(premium(6), "uz")}, 12 oy — {som(premium(12), "uz")}. 1 oylik tarif hozircha sotuvda yo‘q. Narx hamma to‘lov usulida bir xil, ustamasiz.</li>
         <li><b>Username to‘g‘rimi.</b> Premium aynan siz yozgan @username egasiga ulanadi. Bitta harf xatosi sovg‘ani boshqa odamga jo‘natib yuboradi.</li>
       </ul>
       <Notice label={"Muhim"}>Premium Telegram’ning sovg‘a mexanizmi orqali ulanadi. Sizdan ham, do‘stingizdan ham parol, SMS kod yoki akkauntga kirish so‘ralmaydi. Kimdir shularni so‘rasa, u StarsPaymee emas.</Notice>
@@ -209,7 +209,7 @@ function RuBody() {
       <p>В подарке Premium есть несколько типичных ошибок. До оплаты уточните три вещи.</p>
       <ul>
         <li><b>Есть ли у получателя активная подписка.</b> На аккаунт, где Premium ещё не закончился, бот не откроет новый заказ: новый срок не добавляется к действующей подписке. Аккуратно расспросите друга или посмотрите на ответ бота при оформлении.</li>
-        <li><b>Какой срок.</b> 3 месяца — {som(premium(3), "ru")}, 6 месяцев — {som(premium(6), "ru")}, 12 месяцев — {som(premium(12), "ru")}. Есть и тариф на 1 месяц, его цена — в боте. Цена одинакова при любом способе оплаты, без наценки.</li>
+        <li><b>Какой срок.</b> 3 месяца — {som(premium(3), "ru")}, 6 месяцев — {som(premium(6), "ru")}, 12 месяцев — {som(premium(12), "ru")}. Тариф на 1 месяц пока недоступен. Цена одинакова при любом способе оплаты, без наценки.</li>
         <li><b>Правильный ли username.</b> Premium подключается именно владельцу того @username, который вы указали. Одна опечатка — и подарок уйдёт другому человеку.</li>
       </ul>
       <Notice label={"Важно"}>Premium подключается через механизм подарков Telegram. Ни у вас, ни у друга не спрашивают пароль, SMS-код или доступ к аккаунту. Если кто-то это просит — это не StarsPaymee.</Notice>
@@ -341,7 +341,7 @@ function EnBody() {
       <p>A few easy mistakes come up with Premium gifts. Confirm three things before you pay.</p>
       <ul>
         <li><b>Does the recipient already have an active subscription?</b> The bot won’t open a new order for an account whose Premium hasn’t expired: a new term isn’t added on top of an existing one. Ask your friend casually, or watch the bot’s response when you place the order.</li>
-        <li><b>Which term?</b> 3 months — {som(premium(3), "en")}, 6 months — {som(premium(6), "en")}, 12 months — {som(premium(12), "en")}. There’s also a 1-month plan; its price is shown in the bot. The price is the same for every payment method, with no markup.</li>
+        <li><b>Which term?</b> 3 months — {som(premium(3), "en")}, 6 months — {som(premium(6), "en")}, 12 months — {som(premium(12), "en")}. The one-month plan is currently unavailable. The price is the same for every payment method, with no markup.</li>
         <li><b>Is the username correct?</b> Premium goes to whoever owns the exact @username you enter. One wrong letter sends the gift to someone else.</li>
       </ul>
       <Notice label={"Important"}>Premium is activated through Telegram’s own gifting mechanism. Neither you nor your friend will be asked for a password, SMS code or account access. If someone asks for these, it isn’t StarsPaymee.</Notice>
@@ -424,7 +424,7 @@ export const post: AeoPost = {
   category: "Gifts",
   type: "howto",
   datePublished: "2026-11-08",
-  dateModified: "2026-11-08",
+  dateModified: "2026-12-19",
   keywords: ["tug‘ilgan kunga telegram sovga","telegram sovga tug‘ilgan kun","do‘stga telegram gift yuborish","tug‘ilgan kunga premium sovga qilish","telegram stars sovga qilish","telegram nft sovga tug‘ilgan kun","telegram sovga so‘mda","подарок на день рождения в телеграм","подарить telegram premium на день рождения","подарок другу в телеграме","telegram gift на день рождения"],
   howToSteps: [
     { name: "Username’ni aniqlang", text: "do‘stingiz profilidagi @username’ni nusxa oling. Ism va username — boshqa-boshqa narsa, ismni yozmang." },

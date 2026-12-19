@@ -83,7 +83,7 @@ function UzBody() {
           ["Eng faol mijozlarga", "5", "500", "2 500", `2 500 × ${som(STARS_PER_UNIT_UZS, "uz")}`, `2 500 × ${som(STARS_PER_UNIT_GATEWAY_UZS, "uz")}`],
         ]}
       />
-      <p>Rejaga Premium ham kirsa, uning narxi to‘lov usuliga qarab o‘zgarmaydi: 3 oy {som(premium(3), "uz")}, 6 oy {som(premium(6), "uz")}, 12 oy {som(premium(12), "uz")}. 1 oylik tarif ham bor, uning narxi botda ko‘rsatiladi.</p>
+      <p>Rejaga Premium ham kirsa, uning narxi to‘lov usuliga qarab o‘zgarmaydi: 3 oy {som(premium(3), "uz")}, 6 oy {som(premium(6), "uz")}, 12 oy {som(premium(12), "uz")}. 1 oylik tarif hozircha sotuvda yo‘q.</p>
       <p>Bu maqolada ulgurji chegirma yoki kompaniya nomiga hisob-faktura va’da qilinmaydi. Yakuniy summa botda to‘lovdan oldin ko‘rinadi. Joriy narxlar <Link href="/stars">Stars sahifasida</Link> ham bor.</p>
       <p>Byudjetga bir-ikki oluvchiga yetadigan zaxira qo‘shing. Kechikib aniqlangan g‘olib yoki tuzatilgan ro‘yxat uchun qo‘shimcha pul so‘rab yurmaysiz. Bitta oluvchiga buyurtma qilish tartibi <Link href="/blog/boshqa-odamga-telegram-stars-sotib-olish">Stars’ni boshqa odamga olish</Link> maqolasida batafsil yozilgan.</p>
       <h2 id="username-royxatidagi-xatolarni-tolovdan-oldin">@username ro‘yxatidagi xatolarni to‘lovdan oldin qanday topasiz?</h2>
@@ -247,7 +247,7 @@ function RuBody() {
           ["Самым активным клиентам", "5", "500", "2 500", `2 500 × ${som(STARS_PER_UNIT_UZS, "ru")}`, `2 500 × ${som(STARS_PER_UNIT_GATEWAY_UZS, "ru")}`],
         ]}
       />
-      <p>Если в план входит Premium, его цена от способа оплаты не зависит: 3 месяца — {som(premium(3), "ru")}, 6 месяцев — {som(premium(6), "ru")}, 12 месяцев — {som(premium(12), "ru")}. Есть и тариф на 1 месяц, его цена указана в боте.</p>
+      <p>Если в план входит Premium, его цена от способа оплаты не зависит: 3 месяца — {som(premium(3), "ru")}, 6 месяцев — {som(premium(6), "ru")}, 12 месяцев — {som(premium(12), "ru")}. Тариф на 1 месяц пока недоступен.</p>
       <p>Оптовых скидок и счёта-фактуры на компанию эта статья не обещает. Итоговая сумма видна в боте до оплаты. Актуальные цены есть и на <Link href="/stars">странице Stars</Link>.</p>
       <p>Добавьте в бюджет запас на одного-двух получателей. Тогда не придётся заново согласовывать деньги ради победителя, определённого с опозданием, или исправленного списка. Как оформить заказ на одного получателя, подробно описано в статье <Link href="/blog/boshqa-odamga-telegram-stars-sotib-olish">как купить Stars другому человеку</Link>.</p>
       <h2 id="username-royxatidagi-xatolarni-tolovdan-oldin">Как найти ошибки в списке @username до оплаты?</h2>
@@ -411,7 +411,7 @@ function EnBody() {
           ["Most active customers", "5", "500", "2 500", `2 500 × ${som(STARS_PER_UNIT_UZS, "en")}`, `2 500 × ${som(STARS_PER_UNIT_GATEWAY_UZS, "en")}`],
         ]}
       />
-      <p>If your plan includes Premium, its price is the same for every payment method: 3 months {som(premium(3), "en")}, 6 months {som(premium(6), "en")}, 12 months {som(premium(12), "en")}. There’s also a 1-month plan, and the bot shows its price.</p>
+      <p>If your plan includes Premium, its price is the same for every payment method: 3 months {som(premium(3), "en")}, 6 months {som(premium(6), "en")}, 12 months {som(premium(12), "en")}. The one-month plan is currently unavailable.</p>
       <p>This guide doesn’t promise a bulk discount or an invoice in your company’s name. The bot shows the final amount before you pay. You’ll also find current prices on the <Link href="/stars">Stars page</Link>.</p>
       <p>Add a reserve to the budget that covers one or two extra recipients. Then a late winner or a fixed list won’t mean asking for more money. To see how one order for another person works, read <Link href="/blog/boshqa-odamga-telegram-stars-sotib-olish">buying Stars for someone else</Link>.</p>
       <h2 id="username-royxatidagi-xatolarni-tolovdan-oldin">How do you catch @username mistakes before you pay?</h2>
@@ -525,7 +525,7 @@ export const post: AeoPost = {
   category: "Biznes",
   type: "howto",
   datePublished: "2026-11-23",
-  dateModified: "2026-11-23",
+  dateModified: "2026-12-19",
   keywords: ["biznes uchun telegram stars ko'p miqdorda olish","ko'p miqdorda stars olish","konkurs g'oliblariga stars berish","xodimlarga telegram stars sovg'a","telegram stars give-away o'tkazish","stars tarqatish kanalda","telegram stars optom","купить много telegram stars для бизнеса","раздать telegram stars победителям конкурса","розыгрыш звёзд telegram в канале","telegram stars оптом узбекистан"],
   howToSteps: [
     { name: "Jadvalni oching", text: "ikki kishi tekshirgan ro‘yxat ko‘z oldingizda tursin." },

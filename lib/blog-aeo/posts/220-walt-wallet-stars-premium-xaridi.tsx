@@ -96,11 +96,11 @@ function UzBody() {
         <li>karta o‘tkazmasi yoki bot balansidan — 1 ta Stars {som(STARS_PER_UNIT_UZS, "uz")};</li>
         <li>Click, Payme, Uzum yoki Paynet orqali — 1 ta Stars {som(STARS_PER_UNIT_GATEWAY_UZS, "uz")}.</li>
       </ul>
-      <p>Premium narxi hamma usulda bir xil, ustamasiz: 3 oy — {som(premium(3), "uz")}, 6 oy — {som(premium(6), "uz")}, 12 oy — {som(premium(12), "uz")}. 1 oylik tarif ham bor, narxi botda ko‘rsatiladi. Joriy shartlar <Link href="/stars">Stars</Link> va <Link href="/premium">Premium</Link> sahifalarida jamlangan.</p>
+      <p>Premium narxi hamma usulda bir xil, ustamasiz: 3 oy — {som(premium(3), "uz")}, 6 oy — {som(premium(6), "uz")}, 12 oy — {som(premium(12), "uz")}. 1 oylik tarif hozircha sotuvda yo‘q. Joriy shartlar <Link href="/stars">Stars</Link> va <Link href="/premium">Premium</Link> sahifalarida jamlangan.</p>
       <h2 id="somda-stars-yoki-premium-olish">So‘mda Stars yoki Premium olish: 5 qadam</h2>
       <Steps>
         <Step title={"Botni oching"}><a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a> yoki uning Mini App’ini.</Step>
-        <Step title={"Xizmatni tanlang"}>Stars (eng kami 50 dona) yoki Premium (1, 3, 6 yoki 12 oy).</Step>
+        <Step title={"Xizmatni tanlang"}>Stars (eng kami 50 dona) yoki Premium (3, 6 yoki 12 oy).</Step>
         <Step title={"@username kiriting"}>o‘zingizniki yoki do‘stingizniki. Parol, SMS kod yoki akkauntga kirish so‘ralmaydi.</Step>
         <Step title={"To‘lov usulini tanlang"}>yakuniy summa to‘lovdan oldin botda ko‘rinadi.</Step>
         <Step title={"To‘lang va tekshiring"}>buyurtma odatda bir necha soniyada, taxminan 5 soniyada avtomatik yetkaziladi.</Step>
@@ -252,11 +252,11 @@ function RuBody() {
         <li>переводом на карту или с баланса бота — 1 Stars {som(STARS_PER_UNIT_UZS, "ru")};</li>
         <li>через Click, Payme, Uzum или Paynet — 1 Stars {som(STARS_PER_UNIT_GATEWAY_UZS, "ru")}.</li>
       </ul>
-      <p>Цена Premium одинакова при любом способе, без наценки: 3 месяца — {som(premium(3), "ru")}, 6 месяцев — {som(premium(6), "ru")}, 12 месяцев — {som(premium(12), "ru")}. Есть и тариф на 1 месяц, его цена указана в боте. Актуальные условия собраны на страницах <Link href="/stars">Stars</Link> и <Link href="/premium">Premium</Link>.</p>
+      <p>Цена Premium одинакова при любом способе, без наценки: 3 месяца — {som(premium(3), "ru")}, 6 месяцев — {som(premium(6), "ru")}, 12 месяцев — {som(premium(12), "ru")}. Подписка на 1 месяц пока недоступна. Актуальные условия собраны на страницах <Link href="/stars">Stars</Link> и <Link href="/premium">Premium</Link>.</p>
       <h2 id="somda-stars-yoki-premium-olish">Как купить Stars или Premium за сумы: 5 шагов</h2>
       <Steps>
         <Step title={"Откройте бота"}><a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a> или его Mini App.</Step>
-        <Step title={"Выберите услугу"}>Stars (минимум 50 штук) или Premium (1, 3, 6 или 12 месяцев).</Step>
+        <Step title={"Выберите услугу"}>Stars (минимум 50 штук) или Premium (3, 6 или 12 месяцев).</Step>
         <Step title={"Укажите @username"}>свой или друга. Пароль, SMS-код или вход в аккаунт не запрашиваются.</Step>
         <Step title={"Выберите способ оплаты"}>итоговая сумма видна в боте до оплаты.</Step>
         <Step title={"Оплатите и проверьте"}>заказ обычно доставляется автоматически за несколько секунд, примерно за 5 секунд.</Step>
@@ -408,11 +408,11 @@ function EnBody() {
         <li>card transfer or bot balance — 1 Star costs {som(STARS_PER_UNIT_UZS, "en")};</li>
         <li>Click, Payme, Uzum or Paynet — 1 Star costs {som(STARS_PER_UNIT_GATEWAY_UZS, "en")}.</li>
       </ul>
-      <p>Premium costs the same with every method, with no markup: 3 months — {som(premium(3), "en")}, 6 months — {som(premium(6), "en")}, 12 months — {som(premium(12), "en")}. There’s also a 1-month plan; its price is shown in the bot. Current terms are collected on the <Link href="/stars">Stars</Link> and <Link href="/premium">Premium</Link> pages.</p>
+      <p>Premium costs the same with every method, with no markup: 3 months — {som(premium(3), "en")}, 6 months — {som(premium(6), "en")}, 12 months — {som(premium(12), "en")}. The one-month plan is currently unavailable. Current terms are collected on the <Link href="/stars">Stars</Link> and <Link href="/premium">Premium</Link> pages.</p>
       <h2 id="somda-stars-yoki-premium-olish">Buying Stars or Premium in UZS: 5 steps</h2>
       <Steps>
         <Step title={"Open the bot"}><a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a> or its Mini App.</Step>
-        <Step title={"Choose the product"}>Stars (minimum 50) or Premium (1, 3, 6 or 12 months).</Step>
+        <Step title={"Choose the product"}>Stars (minimum 50) or Premium (3, 6 or 12 months).</Step>
         <Step title={"Enter the @username"}>yours or a friend’s. No password, SMS code or account login is requested.</Step>
         <Step title={"Pick a payment method"}>the final amount is shown in the bot before you pay.</Step>
         <Step title={"Pay and check"}>the order is usually delivered automatically within a few seconds, around 5.</Step>
@@ -498,11 +498,11 @@ export const post: AeoPost = {
   category: "Telegram",
   type: "howto",
   datePublished: "2026-11-09",
-  dateModified: "2026-11-09",
+  dateModified: "2026-12-19",
   keywords: ["walt telegram stars","wallet walt telegram","telegram walt nima","walt stars sotib olish","wallet o‘rniga walt premium","telegram stars so‘mda kriptosiz","walt телеграм старс","wallet стал walt","telegram wallet walt звезды","купить telegram stars без крипты узбекистан","telegram premium сумы без кошелька"],
   howToSteps: [
     { name: "Botni oching", text: "@StarsPaymee_bot yoki uning Mini App’ini." },
-    { name: "Xizmatni tanlang", text: "Stars (eng kami 50 dona) yoki Premium (1, 3, 6 yoki 12 oy)." },
+    { name: "Xizmatni tanlang", text: "Stars (eng kami 50 dona) yoki Premium (3, 6 yoki 12 oy)." },
     { name: "@username kiriting", text: "o‘zingizniki yoki do‘stingizniki. Parol, SMS kod yoki akkauntga kirish so‘ralmaydi." },
     { name: "To‘lov usulini tanlang", text: "yakuniy summa to‘lovdan oldin botda ko‘rinadi." },
     { name: "To‘lang va tekshiring", text: "buyurtma odatda bir necha soniyada, taxminan 5 soniyada avtomatik yetkaziladi." },

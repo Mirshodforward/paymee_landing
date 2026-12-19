@@ -103,7 +103,7 @@ function UzBody() {
       <p>Xarid uchun beta kutish shart emas. Hozirgi tartib:</p>
       <Steps>
         <Step title={"Botni oching"}><a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a> yoki uning Mini App’i.</Step>
-        <Step title={"Mahsulotni tanlang"}>Stars (kamida 50 ta) yoki Premium: 3 oy {som(premium(3), "uz")}, 6 oy {som(premium(6), "uz")}, 12 oy {som(premium(12), "uz")}. 1 oylik tarif ham bor, narxi botda ko‘rsatiladi.</Step>
+        <Step title={"Mahsulotni tanlang"}>Stars (kamida 50 ta) yoki Premium: 3 oy {som(premium(3), "uz")}, 6 oy {som(premium(6), "uz")}, 12 oy {som(premium(12), "uz")}. 1 oylik tarif hozircha sotuvda yo‘q.</Step>
         <Step title={"Qabul qiluvchini kiriting"}>o‘zingizning yoki yaqiningizning @username’i.</Step>
         <Step title={"To‘lov usulini tanlang"}>UzCard/HUMO kartaga o‘tkazma yoki bot balansidan 1 Star {som(STARS_PER_UNIT_UZS, "uz")}; Click, Payme, Uzum yoki Paynet orqali 1 Star {som(STARS_PER_UNIT_GATEWAY_UZS, "uz")}. Premium narxi hamma usulda bir xil.</Step>
         <Step title={"To‘lovni tasdiqlang"}>buyurtma odatda bir necha soniyada, taxminan 5 soniyada avtomatik yetkaziladi.</Step>
@@ -242,7 +242,7 @@ function RuBody() {
       <p>Ждать бету для покупки не нужно. Текущий порядок:</p>
       <Steps>
         <Step title={"Откройте бота"}><a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a> или его Mini App.</Step>
-        <Step title={"Выберите товар"}>Stars (от 50 штук) или Premium: 3 месяца {som(premium(3), "ru")}, 6 месяцев {som(premium(6), "ru")}, 12 месяцев {som(premium(12), "ru")}. Есть и тариф на 1 месяц, цена указана в боте.</Step>
+        <Step title={"Выберите товар"}>Stars (от 50 штук) или Premium: 3 месяца {som(premium(3), "ru")}, 6 месяцев {som(premium(6), "ru")}, 12 месяцев {som(premium(12), "ru")}. Тариф на 1 месяц пока недоступен.</Step>
         <Step title={"Укажите получателя"}>свой @username или username близкого человека.</Step>
         <Step title={"Выберите способ оплаты"}>перевод на карту UzCard/HUMO или оплата с баланса бота: 1 звезда {som(STARS_PER_UNIT_UZS, "ru")}; через Click, Payme, Uzum или Paynet: 1 звезда {som(STARS_PER_UNIT_GATEWAY_UZS, "ru")}. Цена Premium одинакова при любом способе.</Step>
         <Step title={"Подтвердите оплату"}>заказ обычно доставляется автоматически за несколько секунд, примерно за 5.</Step>
@@ -381,7 +381,7 @@ function EnBody() {
       <p>There’s no need to wait for a beta. Here’s the current process:</p>
       <Steps>
         <Step title={"Open the bot"}><a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a> or its Mini App.</Step>
-        <Step title={"Choose the product"}>Stars (at least 50) or Premium: 3 months {som(premium(3), "en")}, 6 months {som(premium(6), "en")}, 12 months {som(premium(12), "en")}. A 1-month plan is also available; its price is shown in the bot.</Step>
+        <Step title={"Choose the product"}>Stars (at least 50) or Premium: 3 months {som(premium(3), "en")}, 6 months {som(premium(6), "en")}, 12 months {som(premium(12), "en")}. The one-month plan is currently unavailable.</Step>
         <Step title={"Enter the recipient"}>your own @username or that of someone close to you.</Step>
         <Step title={"Choose a payment method"}>UzCard/HUMO card transfer or bot balance at {som(STARS_PER_UNIT_UZS, "en")} per Star; Click, Payme, Uzum or Paynet at {som(STARS_PER_UNIT_GATEWAY_UZS, "en")} per Star. The Premium price is the same with every method.</Step>
         <Step title={"Confirm the payment"}>the order is usually delivered automatically within a few seconds, about 5 seconds.</Step>
@@ -450,11 +450,11 @@ export const post: AeoPost = {
   category: "Telegram",
   type: "howto",
   datePublished: "2026-11-06",
-  dateModified: "2026-11-06",
+  dateModified: "2026-12-19",
   keywords: ["telegram profil balans tugmasi","telegram balans tugmasi","telegram foydalanuvchi kartasi","telegram qr kod sozlash","telegram beta yangiliklari","telegram stars balansi ko‘rinadimi","кнопка баланса в профиле telegram","карта пользователя telegram","персональный qr-код telegram","telegram beta новые функции","баланс звезд telegram видят ли другие","перевод подарков в кошелек без fragment"],
   howToSteps: [
     { name: "Botni oching", text: "@StarsPaymee_bot yoki uning Mini App’i." },
-    { name: "Mahsulotni tanlang", text: `Stars (kamida 50 ta) yoki Premium: 3 oy ${som(premium(3), "uz")}, 6 oy ${som(premium(6), "uz")}, 12 oy ${som(premium(12), "uz")}. 1 oylik tarif ham bor, narxi botda ko‘rsatiladi.` },
+    { name: "Mahsulotni tanlang", text: `Stars (kamida 50 ta) yoki Premium: 3 oy ${som(premium(3), "uz")}, 6 oy ${som(premium(6), "uz")}, 12 oy ${som(premium(12), "uz")}. 1 oylik tarif hozircha sotuvda yo‘q.` },
     { name: "Qabul qiluvchini kiriting", text: "o‘zingizning yoki yaqiningizning @username’i." },
     { name: "To‘lov usulini tanlang", text: `UzCard/HUMO kartaga o‘tkazma yoki bot balansidan 1 Star ${som(STARS_PER_UNIT_UZS, "uz")}; Click, Payme, Uzum yoki Paynet orqali 1 Star ${som(STARS_PER_UNIT_GATEWAY_UZS, "uz")}. Premium narxi hamma usulda bir xil.` },
     { name: "To‘lovni tasdiqlang", text: "buyurtma odatda bir necha soniyada, taxminan 5 soniyada avtomatik yetkaziladi." },

@@ -118,7 +118,7 @@
     "starsPopular": "Ommabop",
     "starsAmountUnit": "yulduz",
     "premiumTitle": "Telegram Premium",
-    "premiumLead": "Bozordagi eng arzon narxlardan biri. Ikki xil oqim: tez «username bilan» yoki rasmiy «akkauntga kirib berish».",
+    "premiumLead": "Eng qisqa tarif 3 oyga 159 900 so‘m. 6 yoki 12 oylik obunani ham tanlashingiz mumkin. StarsPaymee’da 1 oylik Premium hozircha sotuvda yo‘q.",
     "premiumAutoTitle": "Username bilan",
     "premiumAutoDesc": "Akkauntga kirmasdan, 5 soniyada avtomatik faollashadi.",
     "premiumAutoBadge": "5 soniyada · login shart emas",
@@ -171,7 +171,7 @@
       },
       {
         "question": "Telegram Premium uchun akkauntimga kirishim kerakmi?",
-        "answer": "Yo‘q. Premium «username bilan» oqimida akkauntga kirish (login, parol, SMS-kod) talab qilinmaydi — faqat @username yetarli va Premium 5 soniyada avtomatik faollashadi. Agar xohlasangiz, alohida «akkauntga kirib berish» xizmati ham bor."
+        "answer": "O‘zingiz yoki sovg‘a oluvchi uchun @username kiriting. Parol va SMS-kod kerak emas."
       },
       {
         "question": "Narxlar qancha?",
@@ -199,7 +199,7 @@
       },
       {
         "question": "Premium avtomatik faollashadimi?",
-        "answer": "«Username bilan» oqimda Premium to‘lovdan so‘ng o‘rtacha 5 soniyada avtomatik faollashadi — akkauntga kirish shart emas. «Akkauntga kirib berish» oqimida esa faollashtirish login orqali rasmiy tarzda amalga oshiriladi."
+        "answer": "Ha. To‘lov tasdiqlangach, Premium ko‘rsatilgan @username uchun avtomatik faollashadi."
       },
       {
         "question": "Username’ni noto‘g‘ri yozsam yoki u o‘zgargan bo‘lsa-chi?",
@@ -240,17 +240,17 @@
       "footnote": "Narx yulduz miqdori va to‘lov usuliga qarab hisoblanadi. Aniq summani to‘lovdan oldin @StarsPaymee_bot yoki Mini App da ko‘rasiz."
     },
     "premium": {
-      "metaTitle": "Telegram Premium olish — narxi 45 000 so‘mdan, UzCard/HUMO, 5 soniyada",
-      "metaDescription": "Telegram Premium: 1 oy 45 000, 3 oy 159 900, 6 oy 216 000, 12 oy 388 000 so‘m. UzCard, HUMO, Click, Payme, Uzum, Paynet yoki naqd pul bilan. Faqat @username — parol so‘ralmaydi, 5 soniyada faollashadi.",
-      "h1": "Telegram Premium olish — O‘zbekistonda, so‘mda, arzon narxda",
-      "intro": "Telegram Premium obunasini O‘zbekistonda arzon narxda oling: 3 oy 159 900, 6 oy 216 000, 12 oy 388 000 so‘m. «Username bilan» oqimida akkauntga kirish shart emas — Premium 5 soniyada avtomatik faollashadi. 1 oylik tarif — 45 000 so‘m, u ham username orqali.",
+      "metaTitle": "Telegram Premium narxi O‘zbekistonda — 159 900 so‘mdan",
+      "metaDescription": "Telegram Premium 3 oyga 159 900 so‘m, 6 oyga 216 000 so‘m, 12 oyga 388 000 so‘m. UzCard yoki HUMO bilan to‘lang. 1 oylik tarif hozircha sotuvda yo‘q.",
+      "h1": "Telegram Premium sotib olish",
+      "intro": "Eng qisqa tarif 3 oyga 159 900 so‘m. 6 yoki 12 oylik obunani ham tanlashingiz mumkin. StarsPaymee’da 1 oylik Premium hozircha sotuvda yo‘q. O‘zingiz yoki sovg‘a oluvchi uchun @username kiriting. Parol va SMS-kod kerak emas.",
       "bullets": [
-        "1 oy 45 000 · 3 oy 159 900 · 6 oy 216 000 · 12 oy 388 000 so‘m",
+        "3 oy — 159 900 so‘m, 6 oy — 216 000 so‘m, 12 oy — 388 000 so‘m.",
         "Barcha muddat username orqali — 5 soniyada avtomatik faollashish",
         "Akkauntga kirish, parol yoki SMS-kod talab qilinmaydi",
         "To‘lov so‘mda: Click, Payme, Uzum, UzCard, HUMO"
       ],
-      "footnote": "Barcha muddat uchun faqat @username kifoya. «Login orqali» oqim nostandart holatlar uchun alohida xizmat — shartlari qo‘llab-quvvatlash orqali aniqlanadi."
+      "footnote": "StarsPaymee’da 1 oylik Premium hozircha sotuvda yo‘q."
     },
     "gifts": {
       "metaTitle": "Telegram sovg‘a yuborish — so‘mda, anonim yoki izoh bilan",
@@ -459,7 +459,7 @@
     "navStarsBoostDesc": "Kanal darajasi uchun boost ijarasi",
     "navPremium": "Premium",
     "navPremiumBuy": "Telegram Premium olish",
-    "navPremiumBuyDesc": "1, 3, 6 va 12 oylik obuna",
+    "navPremiumBuyDesc": "3, 6 va 12 oylik obuna",
     "navPremiumPrices": "Premium narxlari",
     "navPremiumPricesDesc": "Barcha muddatlar bitta jadvalda",
     "navPremiumGift": "Sovg‘a qilish",
@@ -635,7 +635,7 @@
     "starsPopular": "Ommabop",
     "starsCta": "Stars sotib olish",
     "premiumTitle": "Telegram Premium narxlari",
-    "premiumLead": "Bozordagi eng arzon narxlardan biri. Username bilan 5 soniyada avtomatik, yoki login orqali rasmiy faollashtirish.",
+    "premiumLead": "Eng qisqa tarif 3 oyga 159 900 so‘m. 6 yoki 12 oylik obunani ham tanlashingiz mumkin. StarsPaymee’da 1 oylik Premium hozircha sotuvda yo‘q.",
     "premiumAutoTitle": "Username bilan",
     "premiumAutoBadge": "5 soniyada · login shart emas",
     "premiumLoginTitle": "Akkauntga kirib berish",
@@ -725,29 +725,29 @@
     "reviewFormNote": "Sharh moderatsiyadan so‘ng chop etiladi."
   },
   "premiumPage": {
-    "metaTitle": "Telegram Premium olish — narxi 45 000 so‘mdan, UzCard/HUMO, 5 soniyada",
-    "metaDescription": "Telegram Premium: 1 oy 45 000, 3 oy 159 900, 6 oy 216 000, 12 oy 388 000 so‘m. UzCard, HUMO, Click, Payme, Uzum, Paynet yoki naqd pul bilan. Faqat @username — parol so‘ralmaydi, 5 soniyada faollashadi.",
+    "metaTitle": "Telegram Premium narxi O‘zbekistonda — 159 900 so‘mdan",
+    "metaDescription": "Telegram Premium 3 oyga 159 900 so‘m, 6 oyga 216 000 so‘m, 12 oyga 388 000 so‘m. UzCard yoki HUMO bilan to‘lang. 1 oylik tarif hozircha sotuvda yo‘q.",
     "kicker": "Telegram Premium",
-    "h1": "Telegram Premium olish — O‘zbekistonda, so‘mda, arzon narxda",
-    "lead": "Telegram Premium sotib olish uchun @StarsPaymee_bot yetarli: UzCard, HUMO, Click, Payme, Uzum, Paynet yoki naqd pul bilan so‘mda, arzon narxda. Faqat @username kerak — akkauntga kirish, parol yoki xorijiy karta talab qilinmaydi. To‘lov tasdiqlangach obuna 5 soniyada faollashadi.",
+    "h1": "Telegram Premium sotib olish",
+    "lead": "3 oylik Premium 159 900 so‘m turadi. 6 yoki 12 oyni ham tanlashingiz mumkin. 1 oylik tarif hozircha sotuvda yo‘q. Xarid uchun @username yetarli.",
     "badges": [
       "5 soniyada faollashadi",
       "9 ta to‘lov usuli, so‘mda",
       "Parol so‘ralmaydi",
       "Yetkazilmasa — pul qaytadi"
     ],
-    "ctaPrimary": "Premium sotib olish",
+    "ctaPrimary": "{months} oyga olish — {price}",
     "ctaPrices": "Narxlarni ko‘rish",
     "pricesKicker": "Narxlar",
-    "pricesTitle": "Telegram Premium narxi O‘zbekistonda — 1 oylik, 3, 6 va 1 yillik",
+    "pricesTitle": "Telegram Premium narxlari — 3, 6 va 12 oy",
     "pricesSub": "3 oydan 12 oygacha muddat uzaygani sari oyiga to‘g‘ri keladigan narx pasayadi. Barcha muddatlar username orqali, bir xil tezlikda.",
     "colTerm": "Muddat",
     "colPerMonth": "Oyiga",
-    "colTotal": "Umumiy narx",
+    "colTotal": "Jami",
     "monthUnit": "oy",
     "bestValue": "Eng foydali",
     "popular": "Ommabop",
-    "pricesNote": "Narx barcha to‘lov usulida bir xil — karta, Click, Payme, Uzum yoki Paynet; yashirin komissiya yo‘q. 12 oylik tarifda bir oy 1 oylikka nisbatan taxminan {diff} so‘mga arzon tushadi. Jonli narx — botda; bu jadval ma’lumot uchun.",
+    "pricesNote": "12 oylik tarifda bir oy 3 oylik tarifdagidan taxminan {diff} so‘mga arzon tushadi. Tanlagan muddatingiz uchun to‘liq summani bir yo‘la to‘laysiz.",
     "featuresKicker": "Afzalliklar",
     "featuresTitle": "Telegram Premium nima beradi?",
     "featuresSub": "Obuna bilan ochiladigan asosiy imkoniyatlar",
@@ -787,14 +787,14 @@
       },
       {
         "t": "Muddat va username",
-        "d": "1, 3, 6 yoki 12 oyni tanlang. O‘zingizning yoki sovg‘a qilmoqchi bo‘lgan odamning @username’ini yozing."
+        "d": "3, 6 yoki 12 oyni tanlang. O‘zingizning yoki sovg‘a oluvchining @username’ini kiriting."
       },
       {
         "t": "To‘lang va oling",
         "d": "Ko‘rsatilgan karta raqamiga aynan ko‘rsatilgan summani o‘tkazing — tizim tushumni avtomatik aniqlaydi va Premium 5 soniyada faollashadi."
       }
     ],
-    "stepsCta": "Hozir boshlash",
+    "stepsCta": "{months} oyga olish — {price}",
     "trustKicker": "Kafolat",
     "trustTitle": "Nega StarsPaymee orqali?",
     "trustSub": "Pulingiz va akkauntingiz uchun nima qilamiz",
@@ -826,7 +826,7 @@
     "faq": [
       {
         "q": "Telegram Premium narxi O‘zbekistonda qancha?",
-        "a": "StarsPaymee’da: 1 oy — 45 000, 3 oy — 159 900, 6 oy — 216 000, 12 oy — 388 000 so‘m. Oyiga eng arzoni — 12 oylik (~32 300 so‘m). Jonli narx botda."
+        "a": "3 oy — 159 900 so‘m, 6 oy — 216 000 so‘m, 12 oy — 388 000 so‘m."
       },
       {
         "q": "UzCard yoki HUMO bilan sotib olish mumkinmi?",
@@ -846,7 +846,7 @@
       },
       {
         "q": "1 oylik Telegram Premium bormi?",
-        "a": "Ha, 45 000 so‘m. Username orqali, boshqa muddatlar bilan bir xil oqimda va tezlikda."
+        "a": "StarsPaymee’da 1 oylik Premium hozircha sotuvda yo‘q. Eng qisqa tarif 3 oyga 159 900 so‘m. 6 yoki 12 oylik obunani ham tanlashingiz mumkin."
       },
       {
         "q": "Xorijiy karta (Visa/Mastercard) kerakmi?",
@@ -870,7 +870,7 @@
       },
       {
         "q": "1 yillik Telegram Premium narxi qancha?",
-        "a": "388 000 so‘m — oyiga ~32 300 so‘m, bu 1 oylik tarifga nisbatan 28% arzon. 12 oy bir martada faollashadi, muddat davomida qayta to‘lov yo‘q."
+        "a": "12 oy uchun 388 000 so‘mni bir marta to‘laysiz. Bu oyiga taxminan 32 333 so‘mga teng."
       },
       {
         "q": "Telegram Premium hadya qilish (sovg‘a) mumkinmi?",
@@ -878,11 +878,11 @@
       },
       {
         "q": "Telegram Premium arzonga olish mumkinmi?",
-        "a": "Eng arzon yo‘l — uzoq muddat: 12 oylik tarifda oyiga ~32 300 so‘m (1 oylikda 45 000). «Bepul Premium» yoki «yarim narx, akkauntga kiring» deb taklif qilgan bot va saytlar — firibgarlik: akkauntni yo‘qotish xavfi bor."
+        "a": "Eng kam to‘lov 3 oy uchun 159 900 so‘m. Oyiga hisoblaganda 12 oylik tarif eng arzon. 388 000 so‘mni 12 oyga bo‘lsangiz, oyiga taxminan 32 333 so‘m chiqadi."
       },
       {
-        "q": "Телеграм премиум олиш — кирилл ёзувида қидираётганлар учун",
-        "a": "StarsPaymee орқали Телеграм Премиум сўмда олинади: UzCard, HUMO, Click, Payme, Paynet ёки нақд пул. Фақат @username керак, парол сўралмайди, тўловдан кейин 5 сонияда фаоллашади. Нархлар: 1 ой — 45 000, 3 ой — 159 900, 6 ой — 216 000, 12 ой — 388 000 сўм."
+        "q": "Телеграм Премиумни сўмда қандай олиш мумкин?",
+        "a": "StarsPaymee орқали 3 ойга 159 900 сўм, 6 ойга 216 000 сўм ёки 12 ойга 388 000 сўм тўлаш мумкин. Узкард ёки Ҳумо картасидан фойдаланинг. 1 ойлик тариф ҳозирча сотувда йўқ."
       }
     ],
     "guidesKicker": "Batafsil",
@@ -890,7 +890,7 @@
     "guidesAll": "Barcha maqolalar",
     "finalTitle": "Telegram Premium’ga tayyormisiz?",
     "finalSub": "O‘zbekistonda so‘mda, 9 ta to‘lov usuli, 5 soniyada",
-    "finalCta": "Premium sotib olish",
+    "finalCta": "{months} oyga olish — {price}",
     "crumbHome": "Bosh sahifa"
   },
   "productPage": {

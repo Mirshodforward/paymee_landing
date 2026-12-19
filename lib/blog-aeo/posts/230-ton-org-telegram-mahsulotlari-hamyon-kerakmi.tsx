@@ -96,7 +96,7 @@ function UzBody() {
       <h3>So‘mda</h3>
       <ul>
         <li>Stars narxi to‘lov usuliga bog‘liq. UzCard/HUMO kartaga o‘tkazma yoki bot balansidan 1 dona {som(STARS_PER_UNIT_UZS, "uz")} turadi. Click, Payme, Uzum yoki Paynet orqali 1 dona {som(STARS_PER_UNIT_GATEWAY_UZS, "uz")} turadi. Eng kam buyurtma — 50 Stars.</li>
-        <li>Premium narxi hamma usulda bir xil: 3 oy — {som(premium(3), "uz")}, 6 oy — {som(premium(6), "uz")}, 12 oy — {som(premium(12), "uz")}. 1 oylik tarif ham bor, narxi botda ko‘rsatiladi.</li>
+        <li>Premium narxi hamma usulda bir xil: 3 oy — {som(premium(3), "uz")}, 6 oy — {som(premium(6), "uz")}, 12 oy — {som(premium(12), "uz")}. 1 oylik tarif hozircha sotuvda yo‘q.</li>
         <li>Xalqaro karta, kripto hamyon yoki VPN kerak emas.</li>
       </ul>
       <p>Misol: kanalingizdagi postga yulduzli reaksiya qo‘yish uchun 500 Stars kerak. Gram yo‘lida tanga topasiz, hamyonni to‘ldirasiz, keyin to‘laysiz, shu orada kurs ham o‘zgarib qolishi mumkin. So‘m yo‘lida botga username’ingizni yozasiz va Click yoki karta orqali to‘laysiz.</p>
@@ -239,7 +239,7 @@ function RuBody() {
       <h3>В сумах</h3>
       <ul>
         <li>Цена Stars зависит от способа оплаты. Переводом на карту UzCard/HUMO или с баланса бота 1 звезда стоит {som(STARS_PER_UNIT_UZS, "ru")}. Через Click, Payme, Uzum или Paynet 1 звезда стоит {som(STARS_PER_UNIT_GATEWAY_UZS, "ru")}. Минимальный заказ — 50 Stars.</li>
-        <li>Цена Premium одинакова при любом способе оплаты: 3 месяца — {som(premium(3), "ru")}, 6 месяцев — {som(premium(6), "ru")}, 12 месяцев — {som(premium(12), "ru")}. Есть и тариф на 1 месяц, его цена указана в боте.</li>
+        <li>Цена Premium одинакова при любом способе оплаты: 3 месяца — {som(premium(3), "ru")}, 6 месяцев — {som(premium(6), "ru")}, 12 месяцев — {som(premium(12), "ru")}. Тариф на 1 месяц пока недоступен.</li>
         <li>Международная карта, криптокошелёк и VPN не нужны.</li>
       </ul>
       <p>Пример: вам нужно 500 Stars, чтобы поставить звёздную реакцию под постом в канале. Через Gram вы ищете, где купить монеты, пополняете кошелёк и только потом платите. Курс за это время может измениться. В сумах вы пишете боту свой username и платите через Click или картой.</p>
@@ -382,7 +382,7 @@ function EnBody() {
       <h3>Paying in soums</h3>
       <ul>
         <li>The price of Stars depends on how you pay. With a UzCard/HUMO card transfer or the bot balance, one Star costs {som(STARS_PER_UNIT_UZS, "en")}. With Click, Payme, Uzum or Paynet, one Star costs {som(STARS_PER_UNIT_GATEWAY_UZS, "en")}. The minimum order is 50 Stars.</li>
-        <li>Premium costs the same with every payment method: 3 months is {som(premium(3), "en")}, 6 months is {som(premium(6), "en")} and 12 months is {som(premium(12), "en")}. There’s also a 1-month plan, with the price shown in the bot.</li>
+        <li>Premium costs the same with every payment method: 3 months is {som(premium(3), "en")}, 6 months is {som(premium(6), "en")} and 12 months is {som(premium(12), "en")}. The one-month plan is currently unavailable.</li>
         <li>You don’t need an international card, a crypto wallet or a VPN.</li>
       </ul>
       <p>Say you need 500 Stars to leave star reactions on posts in your channel. With Gram, you find the coin, top up the wallet and then pay, and the rate may move in the meantime. With soums, you send your username to the bot and pay with Click or a card.</p>
@@ -459,7 +459,7 @@ export const post: AeoPost = {
   category: "Telegram",
   type: "howto",
   datePublished: "2026-11-14",
-  dateModified: "2026-11-14",
+  dateModified: "2026-12-19",
   keywords: ["ton.org telegram mahsulotlari","ton.org nima","telegram ton hamyon kerakmi","gram hamyonsiz stars olish","telegram premium hamyonsiz so'mda","telegramga integratsiya qilingan ton","gram wallet telegram","ton.org продукты telegram","интегрировано в telegram ton","нужен ли ton кошелек для telegram stars","купить telegram stars без кошелька узбекистан"],
   howToSteps: [
     { name: "Username’ni tekshiring", text: "o‘zingiznikini yoki oluvchinikini. U Telegram sozlamalarida, profil bo‘limida turadi." },

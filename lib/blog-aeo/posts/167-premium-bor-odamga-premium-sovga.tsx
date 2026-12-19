@@ -23,14 +23,9 @@ function MethodTable({ locale }: { locale: "uz" | "ru" | "en" }) {
           "Ekrandagi xabarni o‘qing — u aniq sababni aytadi",
         ],
         [
-          "StarsPaymee — username oqimi (1/3/6/12 oy)",
+          "StarsPaymee — username oqimi (3/6/12 oy)",
           "Buyurtma qabul qilinmaydi — bot «allaqachon Premium mavjud» deb to‘xtaydi; obuna tugagach yuboriladi",
           "Buyurtmadan oldin botda username va holatni tasdiqlang",
-        ],
-        [
-          "StarsPaymee — login oqimi (nostandart holatlar)",
-          "Faollashtirishni operator bajaradi, muddat qo‘lda hisoblanadi",
-          "Buyurtmadan oldin muddatni support bilan aniqlashtiring",
         ],
         [
           "Konkurs yoki sovg‘a kodi",
@@ -48,14 +43,9 @@ function MethodTable({ locale }: { locale: "uz" | "ru" | "en" }) {
           "Прочитайте сообщение на экране — там указана точная причина",
         ],
         [
-          "StarsPaymee — поток по username (1/3/6/12 мес)",
+          "StarsPaymee — поток по username (3/6/12 мес)",
           "Заказ не принимается — бот останавливается: «Premium уже есть»; отправляйте после окончания подписки",
           "Перед заказом подтвердите username и статус в боте",
-        ],
-        [
-          "StarsPaymee — поток через логин (нестандартные случаи)",
-          "Активацию выполняет оператор, срок считается вручную",
-          "Уточните срок в поддержке до оформления заказа",
         ],
         [
           "Розыгрыш или подарочный код",
@@ -73,14 +63,9 @@ function MethodTable({ locale }: { locale: "uz" | "ru" | "en" }) {
           "Read the on-screen message — it names the exact cause",
         ],
         [
-          "StarsPaymee — username flow (1/3/6/12 mo)",
+          "StarsPaymee — username flow (3/6/12 mo)",
           "The order is not accepted — the bot stops: Premium is already active; send it once the subscription ends",
           "Confirm the username and status in the bot before ordering",
-        ],
-        [
-          "StarsPaymee — sign-in flow",
-          "An operator handles activation and counts the term manually",
-          "Clarify the dates with support before placing the order",
         ],
         [
           "A giveaway or gift code",
@@ -166,8 +151,7 @@ function UzBody() {
           <b>Konkurs yoki sovg‘a kodi</b> — kodning o‘z shartlari bo‘ladi; ular oddiy sovg‘a bilan bir xil emas.
         </li>
         <li>
-          <b>StarsPaymee kabi xizmat</b> — bu yerda muhim nuqta oqim: username oqimi va login oqimi boshqacha
-          ishlaydi.
+          <b>StarsPaymee</b> — oluvchida Premium faol bo‘lsa, yangi buyurtma ochilmaydi.
         </li>
       </KeyFacts>
       <p>
@@ -237,7 +221,7 @@ function UzBody() {
           <b>Qabul qiluvchining username’i</b> — buyurtmada aynan qanday yozgan bo‘lsangiz, shundayligicha.
         </li>
         <li>
-          <b>Tanlangan muddat</b> va oqim (username yoki login).
+          <b>Tanlangan muddat</b> va oluvchining @username’i.
         </li>
         <li>
           <b>Ekrandagi xabar skrinshoti</b>, agar xato ko‘rsatilgan bo‘lsa.
@@ -328,7 +312,7 @@ function RuBody() {
           <b>Розыгрыш или подарочный код</b> — у кода свои условия, и они не совпадают с обычным подарком.
         </li>
         <li>
-          <b>Сервис вроде StarsPaymee</b> — здесь важен поток: по username и через логин они работают по-разному.
+          <b>StarsPaymee</b> — если у получателя уже активен Premium, оформить заказ пока нельзя.
         </li>
       </KeyFacts>
       <p>
@@ -391,7 +375,7 @@ function RuBody() {
           <b>Username получателя</b> — ровно в том виде, как вы указали при заказе.
         </li>
         <li>
-          <b>Выбранный срок</b> и поток (по username или через логин).
+          <b>Выбранный срок</b> и @username получателя.
         </li>
         <li>
           <b>Скриншот сообщения на экране</b>, если была показана ошибка.
@@ -551,7 +535,7 @@ function EnBody() {
           <b>A giveaway or gift code</b> — codes carry their own conditions, which differ from a normal gift.
         </li>
         <li>
-          <b>A service such as StarsPaymee</b> — here the flow matters: username and sign-in behave differently.
+          <b>StarsPaymee</b> — you can place an order once the recipient’s current subscription ends.
         </li>
       </KeyFacts>
       <p>
@@ -591,7 +575,7 @@ function EnBody() {
           <b>Look at the profile badge</b> — that tells you whether a subscription exists.
         </li>
         <li>
-          <b>Pick the route</b> — gifts go through the username flow, with terms of 1, 3, 6 and 12 months.
+          <b>Pick the route</b> — gifts go through the username flow, with terms of 3, 6 and 12 months.
         </li>
       </KeyFacts>
 
@@ -610,7 +594,7 @@ function EnBody() {
           <b>The recipient&rsquo;s username</b> — exactly as you entered it.
         </li>
         <li>
-          <b>The term you chose</b> and the flow used.
+          <b>The term you chose</b> and the recipient’s @username.
         </li>
         <li>
           <b>A screenshot</b> of the on-screen message, if an error was shown.
@@ -652,7 +636,7 @@ const enFaq = [
     question: "What if it says «cannot send to this user»?",
     answer: "Copy and verify the username, ask them about their gift privacy settings, and try a different term and a different person.",
   },
-  { question: "Which terms can be gifted?", answer: "1, 3, 6 and 12 months — all through the username flow, with no password." },
+  { question: "Which terms can be gifted?", answer: "3, 6 and 12 months — all through the username flow, with no password." },
   {
     question: "I paid and the result is wrong — what now?",
     answer: "Do not reorder. Message @StarsPaymeeSupport with the order ID, payment time, recipient username, term and a screenshot.",
@@ -663,7 +647,7 @@ export const post: AeoPost = {
   category: "Premium",
   type: "problem",
   datePublished: "2026-09-08",
-  dateModified: "2026-10-23",
+  dateModified: "2026-12-19",
   keywords: [
     "premium bor odamga premium sovg‘a qilish",
     "telegram premium ustiga premium olish",

@@ -109,7 +109,7 @@
     "starsPopular": "Popular",
     "starsAmountUnit": "stars",
     "premiumTitle": "Telegram Premium",
-    "premiumLead": "Among the lowest prices around. Two flows: the fast “by username” or the official “account login”.",
+    "premiumLead": "The shortest plan costs 159,900 UZS for 3 months. You can also choose 6 or 12 months. StarsPaymee doesn’t currently offer a one-month subscription.",
     "premiumAutoTitle": "By username",
     "premiumAutoDesc": "No account login — activates automatically in 5 seconds.",
     "premiumAutoBadge": "5 seconds · no login",
@@ -162,7 +162,7 @@
       },
       {
         "question": "Do I need to log into my account for Telegram Premium?",
-        "answer": "No. In the “by username” flow no account login (password, SMS code) is needed — just the @username, and Premium activates automatically in 5 seconds. A separate “activation via account login” option is also available."
+        "answer": "Enter your @username or the recipient’s. You won’t need a password or an SMS code."
       },
       {
         "question": "How much does it cost?",
@@ -190,7 +190,7 @@
       },
       {
         "question": "Does Premium activate automatically?",
-        "answer": "In the “by username” flow Premium activates automatically in about 5 seconds after payment — no account login required. In the “activation via account login” flow it is activated officially through login."
+        "answer": "Yes. Premium activates automatically for the specified @username once payment is confirmed."
       },
       {
         "question": "What if I mistype the username or it changes?",
@@ -231,17 +231,17 @@
       "footnote": "Price depends on the amount of Stars and the payment method. You’ll see the exact total before paying in @StarsPaymee_bot or the Mini App."
     },
     "premium": {
-      "metaTitle": "Buy Telegram Premium in Uzbekistan — in so'm, in 5 seconds",
-      "metaDescription": "Telegram Premium: 1 mo 45,000, 3 mo 159,900, 6 mo 216,000, 12 mo 388,000 so'm. Pay with UzCard, HUMO, Click, Payme, Uzum, Paynet or cash. Only your @username — no password, activates in 5 seconds.",
-      "h1": "Buy Telegram Premium — in Uzbekistan, in so'm",
-      "intro": "Get a Telegram Premium subscription in Uzbekistan at a low price: 1 month 45,000, 3 months 159,900, 6 months 216,000, 12 months 388,000 so‘m. Since September 2026 every term runs through the “by username” flow — no account login, and Premium activates automatically in about 5 seconds.",
+      "metaTitle": "Telegram Premium in Uzbekistan from 159,900 UZS",
+      "metaDescription": "Get Telegram Premium for 3 months at 159,900 UZS, 6 months at 216,000 UZS or 12 months at 388,000 UZS. Pay by UzCard or HUMO. One month is currently unavailable.",
+      "h1": "Buy Telegram Premium",
+      "intro": "The shortest plan costs 159,900 UZS for 3 months. You can also choose 6 or 12 months. StarsPaymee doesn’t currently offer a one-month subscription. Enter your @username or the recipient’s. You won’t need a password or an SMS code.",
       "bullets": [
-        "1 mo 45,000 · 3 mo 159,900 · 6 mo 216,000 · 12 mo 388,000 so‘m",
+        "3 months cost 159,900 UZS, 6 months cost 216,000 UZS and 12 months cost 388,000 UZS.",
         "Every term by username — auto activation in 5 seconds",
         "No account login, password or SMS code",
         "Payment in so‘m: Click, Payme, Uzum, UzCard, HUMO"
       ],
-      "footnote": "Every term needs only a @username. The login flow is a separate service for non-standard cases; its terms are agreed through support."
+      "footnote": "StarsPaymee doesn’t currently offer a one-month subscription."
     },
     "gifts": {
       "metaTitle": "Send a Telegram gift — in so‘m, anonymously or with a note",
@@ -450,7 +450,7 @@
     "navStarsBoostDesc": "Boost rental for channel level",
     "navPremium": "Premium",
     "navPremiumBuy": "Buy Telegram Premium",
-    "navPremiumBuyDesc": "1, 3, 6 and 12 month plans",
+    "navPremiumBuyDesc": "3, 6 or 12 months",
     "navPremiumPrices": "Premium prices",
     "navPremiumPricesDesc": "Every plan in one table",
     "navPremiumGift": "Send as a gift",
@@ -626,7 +626,7 @@
     "starsPopular": "Popular",
     "starsCta": "Buy Stars",
     "premiumTitle": "Telegram Premium prices",
-    "premiumLead": "Among the lowest prices on the market. By username — automatic in 5 seconds, or official activation via account login.",
+    "premiumLead": "The shortest plan costs 159,900 UZS for 3 months. You can also choose 6 or 12 months. StarsPaymee doesn’t currently offer a one-month subscription.",
     "premiumAutoTitle": "By username",
     "premiumAutoBadge": "in 5 seconds · no login",
     "premiumLoginTitle": "Activation via login",
@@ -716,21 +716,21 @@
     "reviewFormNote": "Reviews are published after moderation."
   },
   "premiumPage": {
-    "metaTitle": "Buy Telegram Premium in Uzbekistan — in so'm, in 5 seconds",
-    "metaDescription": "Telegram Premium: 1 mo 45,000, 3 mo 159,900, 6 mo 216,000, 12 mo 388,000 so'm. Pay with UzCard, HUMO, Click, Payme, Uzum, Paynet or cash. Only your @username — no password, activates in 5 seconds.",
+    "metaTitle": "Telegram Premium in Uzbekistan from 159,900 UZS",
+    "metaDescription": "Get Telegram Premium for 3 months at 159,900 UZS, 6 months at 216,000 UZS or 12 months at 388,000 UZS. Pay by UzCard or HUMO. One month is currently unavailable.",
     "kicker": "Telegram Premium",
-    "h1": "Buy Telegram Premium — in Uzbekistan, in so'm",
-    "lead": "Get a Telegram Premium subscription with UzCard, HUMO, Click, Payme, Uzum, Paynet or cash — in so'm. All you need is an @username: no account login, no password, no foreign card. Once the payment is confirmed, the subscription activates in 5 seconds.",
+    "h1": "Buy Telegram Premium",
+    "lead": "Get 3 months for 159,900 UZS or choose 6 or 12 months. The one-month plan is currently unavailable. All you need is a Telegram @username.",
     "badges": [
       "Activates in 5 seconds",
       "9 payment methods, in so'm",
       "No password asked",
       "Not delivered — money back"
     ],
-    "ctaPrimary": "Buy Premium",
+    "ctaPrimary": "Get {months} months — {price}",
     "ctaPrices": "See prices",
     "pricesKicker": "Prices",
-    "pricesTitle": "Telegram Premium prices",
+    "pricesTitle": "Telegram Premium prices for 3, 6 and 12 months",
     "pricesSub": "From 3 to 12 months, the longer the term, the lower the price per month. Every term goes by username, at the same speed.",
     "colTerm": "Term",
     "colPerMonth": "Per month",
@@ -738,7 +738,7 @@
     "monthUnit": "mo",
     "bestValue": "Best value",
     "popular": "Popular",
-    "pricesNote": "The price is the same on every payment method — card, Click, Payme, Uzum or Paynet; no hidden fees. On the 12-month plan a month costs about {diff} so'm less than on the monthly one. Live prices are in the bot; this table is for reference.",
+    "pricesNote": "The 12-month plan costs about {diff} UZS less per month than the 3-month plan. You pay for the full term upfront.",
     "featuresKicker": "Features",
     "featuresTitle": "What does Telegram Premium give you?",
     "featuresSub": "The main features the subscription unlocks",
@@ -778,14 +778,14 @@
       },
       {
         "t": "Term and username",
-        "d": "Choose 1, 3, 6 or 12 months. Enter your @username or the username of the person you're gifting."
+        "d": "Choose 3, 6 or 12 months and enter your @username or the recipient’s."
       },
       {
         "t": "Pay and receive",
         "d": "Transfer exactly the shown amount to the shown card — the system detects the payment automatically and Premium activates in 5 seconds."
       }
     ],
-    "stepsCta": "Start now",
+    "stepsCta": "Get {months} months — {price}",
     "trustKicker": "Guarantee",
     "trustTitle": "Why through StarsPaymee?",
     "trustSub": "What we do for your money and your account",
@@ -817,7 +817,7 @@
     "faq": [
       {
         "q": "How much does Telegram Premium cost in Uzbekistan?",
-        "a": "At StarsPaymee: 1 mo — 45,000, 3 mo — 159,900, 6 mo — 216,000, 12 mo — 388,000 so'm. The cheapest per month is 12 months (~32,300 so'm). Live prices are in the bot."
+        "a": "3 months cost 159,900 UZS, 6 months cost 216,000 UZS and 12 months cost 388,000 UZS."
       },
       {
         "q": "Can I buy with UzCard or HUMO?",
@@ -837,7 +837,7 @@
       },
       {
         "q": "Is there a 1-month Telegram Premium?",
-        "a": "Yes, 45,000 so'm. By username, the same flow and speed as the other terms."
+        "a": "StarsPaymee doesn’t currently offer a one-month subscription. The shortest plan costs 159,900 UZS for 3 months. You can also choose 6 or 12 months."
       },
       {
         "q": "Do I need a foreign card (Visa/Mastercard)?",
@@ -861,7 +861,7 @@
     "guidesAll": "All articles",
     "finalTitle": "Ready for Telegram Premium?",
     "finalSub": "In Uzbekistan, in so'm, 9 payment methods, in 5 seconds",
-    "finalCta": "Buy Premium",
+    "finalCta": "Get {months} months — {price}",
     "crumbHome": "Home"
   },
   "productPage": {

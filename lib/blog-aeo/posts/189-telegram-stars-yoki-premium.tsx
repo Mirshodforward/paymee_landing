@@ -53,7 +53,7 @@ function PriceTables({ locale }: { locale: Locale }) {
       />
       <CompareTable
         headers={copy.p}
-        rows={PREMIUM_PLANS.filter((p) => p.months !== 1).map((p) => [
+        rows={PREMIUM_PLANS.map((p) => [
           <strong key="m">{`${p.months} ${copy.mo}`}</strong>,
           `${fmt(p.priceUzs, locale)} ${copy.unit}`,
         ])}

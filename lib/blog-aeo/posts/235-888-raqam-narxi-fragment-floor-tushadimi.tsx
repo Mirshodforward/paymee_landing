@@ -128,7 +128,7 @@ function UzBody() {
       <h2 id="stars-premium-yoki-sovga-uchun">Stars, Premium yoki sovg‘a uchun +888 raqam kerakmi?</h2>
       <p>Kerak emas. Stars, Premium va sovg‘alar oddiy raqamli akkauntga ham @username orqali keladi.</p>
       <p><a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a> so‘mda ishlaydi va faqat @username so‘raydi: parol, SMS kod yoki akkauntga kirish talab qilinmaydi. Stars narxi to‘lov usuliga bog‘liq: UzCard/HUMO kartaga o‘tkazma yoki bot balansidan — {som(STARS_PER_UNIT_UZS, "uz")}, Click, Payme, Uzum yoki Paynet orqali — {som(STARS_PER_UNIT_GATEWAY_UZS, "uz")}. Eng kam buyurtma — 50 Stars.</p>
-      <p>Premium 3 oyga {som(premium(3), "uz")}, 6 oyga {som(premium(6), "uz")}, 12 oyga {som(premium(12), "uz")} turadi, hamma to‘lov usulida narx bir xil. 1 oylik tarif ham bor, uning narxi botda. Akkauntda faol Premium bo‘lsa, bot yangi Premium buyurtmasini ochmaydi. Buyurtma odatda bir necha soniyada avtomatik yetkaziladi.</p>
+      <p>Premium 3 oyga {som(premium(3), "uz")}, 6 oyga {som(premium(6), "uz")}, 12 oyga {som(premium(12), "uz")} turadi, hamma to‘lov usulida narx bir xil. 1 oylik tarif hozircha sotuvda yo‘q. Akkauntda faol Premium bo‘lsa, bot yangi Premium buyurtmasini ochmaydi. Buyurtma odatda bir necha soniyada avtomatik yetkaziladi.</p>
       <Notice label={"Muhim"}>StarsPaymee — mustaqil xizmat, Telegram bilan rasmiy aloqa da’vo qilmaydi. Bot Stars va sovg‘alarni foydalanuvchidan sotib olmaydi, +888 raqamlar esa Fragment’da savdo qilinadi.</Notice>
       <p>Batafsil ma’lumot <Link href="/stars">Stars</Link> va <Link href="/premium">Premium</Link> sahifalarida.</p>
       <Sources
@@ -259,7 +259,7 @@ function RuBody() {
       <h2 id="stars-premium-yoki-sovga-uchun">Нужен ли номер +888 для Stars, Premium или подарков?</h2>
       <p>Не нужен. Stars, Premium и подарки приходят по @username и на аккаунт с обычным номером.</p>
       <p><a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a> работает в сумах и просит только @username: пароль, SMS-код или вход в аккаунт не нужны. Цена Stars зависит от способа оплаты: переводом на карту UzCard/HUMO или с баланса бота — {som(STARS_PER_UNIT_UZS, "ru")}, через Click, Payme, Uzum или Paynet — {som(STARS_PER_UNIT_GATEWAY_UZS, "ru")}. Минимальный заказ — 50 Stars.</p>
-      <p>Premium на 3 месяца стоит {som(premium(3), "ru")}, на 6 месяцев — {som(premium(6), "ru")}, на 12 месяцев — {som(premium(12), "ru")}, цена одинакова при любом способе оплаты. Есть и тариф на 1 месяц, его цена указана в боте. Если на аккаунте активен Premium, бот не откроет новый заказ Premium. Заказ обычно доставляется автоматически за несколько секунд.</p>
+      <p>Premium на 3 месяца стоит {som(premium(3), "ru")}, на 6 месяцев — {som(premium(6), "ru")}, на 12 месяцев — {som(premium(12), "ru")}, цена одинакова при любом способе оплаты. Тариф на 1 месяц пока недоступен. Если на аккаунте активен Premium, бот не откроет новый заказ Premium. Заказ обычно доставляется автоматически за несколько секунд.</p>
       <Notice label={"Важно"}>StarsPaymee — независимый сервис и не заявляет об официальной связи с Telegram. Бот не покупает Stars и подарки у пользователей, а номера +888 продаются на Fragment.</Notice>
       <p>Подробнее — на страницах <Link href="/stars">Stars</Link> и <Link href="/premium">Premium</Link>.</p>
       <Sources
@@ -390,7 +390,7 @@ function EnBody() {
       <h2 id="stars-premium-yoki-sovga-uchun">Do I need a +888 number for Stars, Premium or gifts?</h2>
       <p>No. Stars, Premium and gifts reach an account with an ordinary phone number too, through its @username.</p>
       <p><a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a> takes payment in Uzbek som and only asks for your @username. It doesn’t need a password, an SMS code or access to your account. The price of Stars depends on how you pay: {som(STARS_PER_UNIT_UZS, "en")} by UzCard/HUMO card transfer or from your bot balance, and {som(STARS_PER_UNIT_GATEWAY_UZS, "en")} via Click, Payme, Uzum or Paynet. The minimum order is 50 Stars.</p>
-      <p>Premium costs {som(premium(3), "en")} for 3 months, {som(premium(6), "en")} for 6 months and {som(premium(12), "en")} for 12 months, and the price is the same for every payment method. There’s also a 1-month plan, priced in the bot. If the account already has an active Premium subscription, the bot won’t open a new Premium order. Orders are usually delivered automatically within a few seconds.</p>
+      <p>Premium costs {som(premium(3), "en")} for 3 months, {som(premium(6), "en")} for 6 months and {som(premium(12), "en")} for 12 months, and the price is the same for every payment method. The one-month plan is currently unavailable. If the account already has an active Premium subscription, the bot won’t open a new Premium order. Orders are usually delivered automatically within a few seconds.</p>
       <Notice label={"Important"}>StarsPaymee is an independent service and doesn’t claim any official link to Telegram. The bot doesn’t buy Stars or gifts from users, and +888 numbers are traded on Fragment.</Notice>
       <p>For more details, see the <Link href="/stars">Stars</Link> and <Link href="/premium">Premium</Link> pages.</p>
       <Sources
@@ -424,7 +424,7 @@ export const post: AeoPost = {
   category: "Telegram",
   type: "howto",
   datePublished: "2026-11-16",
-  dateModified: "2026-11-16",
+  dateModified: "2026-12-19",
   keywords: ["+888 raqam narxi tushadimi","+888 raqam narxi","fragment +888 floor","anonim raqam narxi fragment","+888 raqam sotish","+888 raqam sotib olish arzon","fragment raqamlar bozori","цена номера +888","упадет ли цена +888","флор номеров +888 fragment","анонимный номер +888 купить","продать номер +888 fragment"],
   howToSteps: [
     { name: "Raqamlar sahifasini oching", text: "fragment.com/numbers. Domenni tekshiring, chatdagi o‘xshash havolalarni bosmang." },

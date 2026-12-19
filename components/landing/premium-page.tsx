@@ -1,6 +1,6 @@
 import { getTranslations } from "next-intl/server";
 import { ProductPage } from "@/components/landing/product-page";
-import { PREMIUM_PLANS } from "@/lib/products";
+import { PREMIUM_PLANS, formatUzs } from "@/lib/products";
 import { botDeepLink } from "@/lib/telegram-deeplink";
 
 /** «Qo'shimcha qo'llanmalar» — mavjud maqolalar, tartib muhim. */
@@ -26,16 +26,17 @@ function num(n: number): string {
  */
 export async function PremiumPage({ locale }: { locale: string }) {
   const t = await getTranslations({ locale, namespace: "premiumPage" });
-  const link = (months?: number) =>
-    botDeepLink({ page: "premium", placement: "price", product: months ? { kind: "premium", months } : undefined });
+  const link = (months: number) =>
+    botDeepLink({ page: "premium", placement: "price", product: { kind: "premium", months } });
 
   const perMonth = (p: (typeof PREMIUM_PLANS)[number]) => Math.round(p.priceUzs / p.months);
   const best = PREMIUM_PLANS.reduce((a, b) => (perMonth(b) < perMonth(a) ? b : a));
-  const monthly = PREMIUM_PLANS.find((p) => p.months === 1);
-  const diff = monthly ? Math.round((perMonth(monthly) - perMonth(best)) / 100) * 100 : 0;
+  const entry = PREMIUM_PLANS.reduce((a, b) => (b.priceUzs < a.priceUzs ? b : a));
+  const product = { kind: "premium", months: entry.months } as const;
+  const diff = perMonth(entry) - perMonth(best);
 
   const priceTable = (
-    <table className="pp-table">
+    <table className="pp-table pp-premium">
       <thead>
         <tr>
           <th scope="col">{t("colTerm")}</th>
@@ -51,10 +52,10 @@ export async function PremiumPage({ locale }: { locale: string }) {
               {p.months === best.months ? <span className="pp-tag">{t("bestValue")}</span> : null}
               {p.popular && p.months !== best.months ? <span className="pp-tag">{t("popular")}</span> : null}
             </td>
-            <td className="per">~{num(perMonth(p))} so‘m</td>
+            <td className="per">~{formatUzs(perMonth(p), locale)}</td>
             <td>
               <a href={link(p.months)} target="_blank" rel="noopener noreferrer" style={{ color: "inherit", textDecoration: "none" }}>
-                {num(p.priceUzs)} so‘m
+                {formatUzs(p.priceUzs, locale)}
               </a>
             </td>
           </tr>
@@ -79,7 +80,9 @@ export async function PremiumPage({ locale }: { locale: string }) {
         price: p.priceUzs,
         url: link(p.months),
       }))}
-      primaryHref={botDeepLink({ page: "premium", placement: "hero", product: { kind: "premium", months: 3 } })}
+      primaryHref={botDeepLink({ page: "premium", placement: "hero", product })}
+      ctaProduct={product}
+      ctaValues={{ months: entry.months, price: formatUzs(entry.priceUzs, locale) }}
     />
   );
 }

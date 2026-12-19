@@ -42,7 +42,6 @@ const SLUG = "telegram-premium-muddatini-uzaytirish";
 type Locale = "uz" | "ru" | "en";
 const fmt = (n: number, locale: Locale) =>
   locale === "en" ? n.toLocaleString("en-US") : n.toLocaleString("ru-RU").replace(/ /g, " ");
-const PLANS = PREMIUM_PLANS.filter((p) => p.months !== 1);
 
 function PlanTable({ locale }: { locale: Locale }) {
   const h = {
@@ -60,7 +59,7 @@ function PlanTable({ locale }: { locale: Locale }) {
   return (
     <CompareTable
       headers={h}
-      rows={PLANS.map((p, i) => [
+      rows={PREMIUM_PLANS.map((p, i) => [
         <strong key="m">{`${p.months} ${mo}`}</strong>,
         `${fmt(p.priceUzs, locale)} ${unit}`,
         `≈ ${fmt(Math.round(p.priceUzs / p.months), locale)} ${unit}`,
@@ -636,7 +635,7 @@ const faqUz = [
   },
   {
     question: "Premium tugagach 3 oylikmi yoki 12 oylikmi olgan yaxshi?",
-    answer: `Bir necha oy uchun kerak bo‘lsa — 3 oy (${fmt(PLANS[0].priceUzs, "uz")} so‘m). Doimiy foydalansangiz 6 yoki 12 oy qulayroq: 12 oyda oyiga ≈ ${fmt(Math.round(PLANS[2].priceUzs / 12), "uz")} so‘m. Umumiy narxni va oyiga xarajatni solishtiring.`,
+    answer: `Bir necha oy uchun kerak bo‘lsa — 3 oy (${fmt(PREMIUM_PLANS[0].priceUzs, "uz")} so‘m). Doimiy foydalansangiz 6 yoki 12 oy qulayroq: 12 oyda oyiga ≈ ${fmt(Math.round(PREMIUM_PLANS[2].priceUzs / 12), "uz")} so‘m. Umumiy narxni va oyiga xarajatni solishtiring.`,
   },
   {
     question: "Bot «allaqachon Premium mavjud» deyapti, lekin obunam tugagan — nima qilay?",
@@ -682,7 +681,7 @@ const faqRu = [
   },
   {
     question: "После окончания лучше взять 3 месяца или 12?",
-    answer: `Если нужно на несколько месяцев — 3 месяца (${fmt(PLANS[0].priceUzs, "ru")} сум). При постоянном использовании удобнее 6 или 12: на 12 месяцев выходит ≈ ${fmt(Math.round(PLANS[2].priceUzs / 12), "ru")} сум в месяц. Сравните общую цену и расход в месяц.`,
+    answer: `Если нужно на несколько месяцев — 3 месяца (${fmt(PREMIUM_PLANS[0].priceUzs, "ru")} сум). При постоянном использовании удобнее 6 или 12: на 12 месяцев выходит ≈ ${fmt(Math.round(PREMIUM_PLANS[2].priceUzs / 12), "ru")} сум в месяц. Сравните общую цену и расход в месяц.`,
   },
   {
     question: "Бот пишет «Premium уже есть», но подписка закончилась — что делать?",
@@ -727,7 +726,7 @@ const faqEn = [
   },
   {
     question: "After it ends, is 3 months or 12 months better?",
-    answer: `For a few months — 3 months (${fmt(PLANS[0].priceUzs, "en")} som). For constant use, 6 or 12 is more convenient: 12 months works out at ≈ ${fmt(Math.round(PLANS[2].priceUzs / 12), "en")} som a month. Compare the total price and the cost per month.`,
+    answer: `For a few months — 3 months (${fmt(PREMIUM_PLANS[0].priceUzs, "en")} som). For constant use, 6 or 12 is more convenient: 12 months works out at ≈ ${fmt(Math.round(PREMIUM_PLANS[2].priceUzs / 12), "en")} som a month. Compare the total price and the cost per month.`,
   },
   {
     question: "The bot says Premium is already active, but my subscription has ended — what now?",

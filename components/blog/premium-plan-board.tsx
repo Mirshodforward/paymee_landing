@@ -39,7 +39,7 @@ const COPY: Record<Loc, {
 
 /**
  * Premium tariflari jadvali. `flow="username"` — 3/6/12 oy, akkauntga kirmasdan;
- * `flow="login"` — 1/12 oy, rasmiy faollashtirish. Narxlar `lib/products.ts` dan.
+ * `flow="login"` — alohida xizmat. Narxlar `lib/products.ts` dan.
  */
 export function PremiumPlanBoard({
   locale = "uz",

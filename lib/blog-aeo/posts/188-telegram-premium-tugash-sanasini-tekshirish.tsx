@@ -27,8 +27,7 @@ const SLUG = "telegram-premium-tugash-sanasini-tekshirish";
  *
  * Faktlar: StarsPaymee orqali olingan Premium'da avtoto'lov yo'q (169, 139
  * bilan bir xil da'vo); botdagi «Buyurtmalarim» sana/vaqt/holat ko'rsatadi;
- * muddatlar PREMIUM_PLANS dan (1 oylik ataylab ko'rsatilmaydi — egasi hal
- * qilmagan ochiq savol); amaldagi Premium ustiga muddat qo'shilishi usulga
+ * muddatlar PREMIUM_PLANS dan olinadi. Amaldagi Premium ustiga muddat qo'shilishi usulga
  * bog'liq (167). Telegram tomoni: Sozlamalar → Telegram Premium.
  */
 
@@ -46,7 +45,7 @@ function PlanTable({ locale }: { locale: Locale }) {
   return (
     <CompareTable
       headers={copy.headers}
-      rows={PREMIUM_PLANS.filter((p) => p.months !== 1).map((p) => [
+      rows={PREMIUM_PLANS.map((p) => [
         <strong key="m">{`${p.months} ${copy.mo}`}</strong>,
         `${fmt(p.priceUzs, locale)} ${copy.unit}`,
       ])}

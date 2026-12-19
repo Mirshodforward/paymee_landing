@@ -5810,6 +5810,9 @@ html {
   color: var(--muted);
   font-variant-numeric: tabular-nums;
 }
+.v2 .pp-premium .per {
+  white-space: nowrap;
+}
 .v2 .pp-table tr.best td {
   background: linear-gradient(90deg, rgba(168, 85, 247, 0.12), rgba(236, 72, 153, 0.06));
 }
@@ -6016,6 +6019,23 @@ html {
     display: block;
     margin: 6px 0 0;
     width: max-content;
+  }
+}
+@media (max-width: 480px) {
+  .v2 .pp-premium th,
+  .v2 .pp-premium td {
+    padding: 12px clamp(4px, 5vw - 12px, 8px);
+    letter-spacing: normal;
+  }
+  .v2 .pp-premium .per,
+  .v2 .pp-premium td:last-child {
+    font-size: clamp(12px, 3.7vw, 15px);
+  }
+  .v2 .pp-premium .pp-tag {
+    font-family: var(--body2);
+    font-size: 9px;
+    padding: 3px 5px;
+    letter-spacing: normal;
   }
 }
 /* Juda tor telefon (≤360px): «OMMABOP» belgisi birinchi ustunni kengaytirib,

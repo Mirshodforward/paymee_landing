@@ -126,7 +126,7 @@ function UzBody() {
         <li>6 oy — {som(premium(6), "uz")};</li>
         <li>12 oy — {som(premium(12), "uz")}.</li>
       </ul>
-      <p>1 oylik tarif ham bor, uning narxi botda ko‘rsatiladi.</p>
+      <p>1 oylik tarif hozircha sotuvda yo‘q.</p>
       <p>Bitta cheklovni oldindan biling. Akkauntda faol Premium obunasi bo‘lsa, bot yangi buyurtma ochmaydi, chunki muddat joriy obuna ustiga qo‘shilmaydi. Bunday holda obuna tugashini kuting yoki Premium’ni boshqa odamga sovg‘a qiling. Tariflar <Link href="/premium">Premium sahifasida</Link>.</p>
       <h2 id="gramda-tolasangiz-arzonroq-degan-taklif">«Gram’da to‘lasangiz arzonroq» degan taklif kelsa nima qilasiz?</h2>
       <p>Telegram’da hamyon ko‘proq ko‘zga tashlangani sari «Stars’ni Gram’ga sotaman» degan shaxsiy xabarlar ham ko‘payishi mumkin. Ular odatda shunday yoziladi:</p>
@@ -276,7 +276,7 @@ function RuBody() {
         <li>6 месяцев — {som(premium(6), "ru")};</li>
         <li>12 месяцев — {som(premium(12), "ru")}.</li>
       </ul>
-      <p>Есть и тариф на 1 месяц, его цена указана в боте.</p>
+      <p>Тариф на 1 месяц пока недоступен.</p>
       <p>Одно ограничение лучше знать заранее. Если на аккаунте уже действует Premium, бот не откроет новый заказ: срок не добавляется к текущей подписке. В этом случае дождитесь окончания подписки или подарите Premium другому человеку. Тарифы — на <Link href="/premium">странице Premium</Link>.</p>
       <h2 id="gramda-tolasangiz-arzonroq-degan-taklif">Что делать, если предлагают «дешевле за Gram»?</h2>
       <p>Чем заметнее кошелёк в Telegram, тем больше может стать личных сообщений вроде «продам Stars за Gram». Обычно они звучат так:</p>
@@ -426,7 +426,7 @@ function EnBody() {
         <li>6 months — {som(premium(6), "en")};</li>
         <li>12 months — {som(premium(12), "en")}.</li>
       </ul>
-      <p>There’s also a 1-month plan. Its price is shown in the bot.</p>
+      <p>The one-month plan is currently unavailable.</p>
       <p>There’s one limitation. If the account already has an active Premium subscription, the bot won’t open a new order, because the new period isn’t added on top of the current one. In that case, wait for the subscription to end or gift Premium to someone else. Plans are listed on the <Link href="/premium">Premium page</Link>.</p>
       <h2 id="gramda-tolasangiz-arzonroq-degan-taklif">What to do if someone says it’s cheaper in Gram</h2>
       <p>As the wallet becomes more visible in Telegram, you may get more private messages offering to sell you Stars for Gram. They usually look like this:</p>
@@ -479,7 +479,7 @@ export const post: AeoPost = {
   category: "Stars",
   type: "howto",
   datePublished: "2026-11-12",
-  dateModified: "2026-11-12",
+  dateModified: "2026-12-19",
   keywords: ["macos telegram hamyon stars sotib olish","telegram mac hamyon gram stars","stars gram bilan sotib olish","telegram stars somda olish mac","telegram ichki ton hamyoni macos","telegram premium gram bilan olish","telegram stars kriptosiz sotib olish","купить telegram stars на macos","кошелёк telegram macos бета","telegram stars за gram","купить звёзды телеграм за сумы","встроенный ton кошелёк telegram"],
   howToSteps: [
     { name: "Gram summasini yozib oling", text: "kerakli miqdordagi Stars uchun ilova so‘ragan Gram’ni yozing." },

@@ -69,7 +69,7 @@ export const STARS_PACKS: StarsPack[] = STARS_PACK_AMOUNTS.map((amount) => ({
  * Telegram Premium — «username bilan» oqimi: akkauntga kirish shart emas,
  * faqat username yetarli, 5 soniyada avtomatik faollashadi.
  */
-export type PremiumPlan = { months: 1 | 3 | 6 | 12; priceUzs: number; popular?: boolean };
+export type PremiumPlan = { months: 3 | 6 | 12; priceUzs: number; popular?: boolean };
 
 /**
  * 3/6/12 oy — botdagi narx bilan aynan bir xil: server .env `VITE_PREMIUM_3/6/12`
@@ -78,23 +78,12 @@ export type PremiumPlan = { months: 1 | 3 | 6 | 12; priceUzs: number; popular?: 
  * bir xil narxda, ustamasiz. Bot narxi o'zgarsa — shu yerni ham.
  */
 export const PREMIUM_PLANS: PremiumPlan[] = [
-  { months: 1, priceUzs: 45_000 },
   { months: 3, priceUzs: 159_900 },
   { months: 6, priceUzs: 216_000, popular: true },
   { months: 12, priceUzs: 388_000 },
 ];
 
-/**
- * Premium — «akkauntga kirib berish» oqimi (alohida xizmat).
- *
- * MUHIM: 2026-yil sentabridan boshlab 1, 3, 6 va 12 oylik tariflarning
- * HAMMASI username oqimida beriladi (`PREMIUM_PLANS`). Login oqimi faqat
- * nostandart holatlar uchun qoldi va uning narxi ommaviy e'lon qilinmaydi —
- * shartlar qo'llab-quvvatlash orqali aniqlanadi.
- *
- * Ro'yxat ataylab bo'sh: eskirgan narxni ko'rsatgandan ko'ra, ko'rsatmagan
- * ma'qul. `PremiumPlanBoard` bo'sh ro'yxatda jadval o'rniga izoh chiqaradi.
- */
+/** 1 oylik tarif hozir o‘chiq. Login orqali sotiladigan tariflarni e’lon qilmaymiz. */
 export type PremiumLoginPlan = { months: number; priceUzs: number };
 
 export const PREMIUM_LOGIN_PLANS: PremiumLoginPlan[] = [];

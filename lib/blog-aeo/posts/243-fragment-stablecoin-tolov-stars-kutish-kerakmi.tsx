@@ -131,7 +131,7 @@ function UzBody() {
       <h2 id="kutmasdan-somda-stars-yoki-premium">Kutmasdan, so‘mda Stars yoki Premium qanday olinadi?</h2>
       <Steps>
         <Step title={"Botni oching"}><a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a> yoki uning Mini App’i.</Step>
-        <Step title={"Mahsulotni tanlang"}>Stars (eng kami 50 dona) yoki 3, 6, 12 oylik Premium. 1 oylik tarif ham bor, narxi botda.</Step>
+        <Step title={"Mahsulotni tanlang"}>Stars (eng kami 50 dona) yoki 3, 6, 12 oylik Premium. 1 oylik tarif hozircha sotuvda yo‘q.</Step>
         <Step title={"@username’ni kiriting"}>o‘zingizniki yoki oluvchiniki. Parol, SMS kod yoki akkauntga kirish so‘ralmaydi.</Step>
         <Step title={"To‘lov usulini tanlang"}>Click, Payme, Uzum, Paynet (ilovada yoki terminalda naqd), UzCard/HUMO kartaga o‘tkazma yoki bot balansi. Yakuniy summa to‘lovdan oldin ko‘rinadi.</Step>
         <Step title={"To‘lang va tekshiring"}>buyurtma odatda bir necha soniyada, taxminan 5 soniyada avtomatik yetkaziladi.</Step>
@@ -279,7 +279,7 @@ function RuBody() {
       <h2 id="kutmasdan-somda-stars-yoki-premium">Как купить Stars или Premium в сумах, ничего не дожидаясь?</h2>
       <Steps>
         <Step title={"Откройте бота"}><a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a> или его Mini App.</Step>
-        <Step title={"Выберите продукт"}>Stars (минимум 50 штук) или Premium на 3, 6, 12 месяцев. Есть и тариф на 1 месяц, его цена — в боте.</Step>
+        <Step title={"Выберите продукт"}>Stars (минимум 50 штук) или Premium на 3, 6, 12 месяцев. Тариф на 1 месяц пока недоступен.</Step>
         <Step title={"Введите @username"}>свой или получателя. Пароль, SMS-код или вход в аккаунт не запрашиваются.</Step>
         <Step title={"Выберите способ оплаты"}>Click, Payme, Uzum, Paynet (в приложении или наличными в терминале), перевод на карту UzCard/HUMO или баланс бота. Итоговая сумма видна до оплаты.</Step>
         <Step title={"Оплатите и проверьте"}>заказ обычно доставляется автоматически за несколько секунд, примерно за 5.</Step>
@@ -427,7 +427,7 @@ function EnBody() {
       <h2 id="kutmasdan-somda-stars-yoki-premium">How do you get Stars or Premium in som without waiting?</h2>
       <Steps>
         <Step title={"Open the bot"}><a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a> or its Mini App.</Step>
-        <Step title={"Choose a product"}>Stars (minimum 50) or Premium for 3, 6 or 12 months. There’s also a 1-month plan, and the bot shows its price.</Step>
+        <Step title={"Choose a product"}>Stars (minimum 50) or Premium for 3, 6 or 12 months. The one-month plan is currently unavailable.</Step>
         <Step title={"Enter the @username"}>yours or the recipient’s. You won’t be asked for a password, SMS code or account access.</Step>
         <Step title={"Choose a payment method"}>Click, Payme, Uzum, Paynet (in the app or in cash at a terminal), a UzCard/HUMO card transfer or your bot balance. You see the final amount before paying.</Step>
         <Step title={"Pay and check"}>orders usually arrive automatically within a few seconds, around 5.</Step>
@@ -475,7 +475,7 @@ export const post: AeoPost = {
   category: "Stars",
   type: "howto",
   datePublished: "2026-11-19",
-  dateModified: "2026-11-19",
+  dateModified: "2026-12-19",
   keywords: ["fragment stablecoin to'lov","fragment usdc to'lov","fragment usdt stars","fragment usdt premium","stars usdt bilan sotib olish","telegram stars so'mda","fragment kripto to'lov tarmoq","fragment оплата usdt","fragment usdc base оплата","купить telegram stars за usdt","fragment стейблкоины stars premium","telegram premium usdt fragment"],
   howToSteps: [
     { name: "So‘mni stablecoin’ga almashtirish", text: "buning uchun alohida almashuv xizmati kerak, kurs va komissiyani o‘sha xizmat belgilaydi." },

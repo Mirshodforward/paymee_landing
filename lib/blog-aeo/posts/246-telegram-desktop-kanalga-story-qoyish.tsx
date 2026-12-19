@@ -140,7 +140,7 @@ function UzBody() {
       <Steps>
         <Step title={"Username’ni nusxalang"}>Premium kimga ulansa, o‘sha odamning @username’i. Parol, SMS kod yoki akkauntga kirish so‘ralmaydi.</Step>
         <Step title={"Botni oching"}>Desktop’da <a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a>ni ishga tushiring.</Step>
-        <Step title={"Muddatni tanlang"}>3 oy {som(premium(3), "uz")}, 6 oy {som(premium(6), "uz")}, 12 oy {som(premium(12), "uz")}. 1 oylik tarif ham bor, narxi botda.</Step>
+        <Step title={"Muddatni tanlang"}>3 oy {som(premium(3), "uz")}, 6 oy {som(premium(6), "uz")}, 12 oy {som(premium(12), "uz")}. 1 oylik tarif hozircha sotuvda yo‘q.</Step>
         <Step title={"So‘mda to‘lang"}>Click, Payme, Uzum, Paynet, UzCard/HUMO kartaga o‘tkazma yoki bot balansi. Premium narxi hamma usulda bir xil, xalqaro karta va VPN kerak emas.</Step>
         <Step title={"Faollashuvni tekshiring"}>Premium Telegram’ning sovg‘a mexanizmi orqali ulanadi, buyurtma odatda bir necha soniyada yetkaziladi.</Step>
       </Steps>
@@ -285,7 +285,7 @@ function RuBody() {
       <Steps>
         <Step title={"Скопируйте username"}>@username того, кому подключается Premium. Пароль, SMS-код или вход в аккаунт не нужны.</Step>
         <Step title={"Откройте бота"}>запустите <a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a> в Desktop.</Step>
-        <Step title={"Выберите срок"}>3 месяца {som(premium(3), "ru")}, 6 месяцев {som(premium(6), "ru")}, 12 месяцев {som(premium(12), "ru")}. Есть и тариф на 1 месяц, его цена указана в боте.</Step>
+        <Step title={"Выберите срок"}>3 месяца {som(premium(3), "ru")}, 6 месяцев {som(premium(6), "ru")}, 12 месяцев {som(premium(12), "ru")}. Тариф на 1 месяц пока недоступен.</Step>
         <Step title={"Оплатите в сумах"}>Click, Payme, Uzum, Paynet, перевод на карту UzCard/HUMO или баланс бота. Цена Premium одинакова при любом способе оплаты, международная карта и VPN не нужны.</Step>
         <Step title={"Проверьте активацию"}>Premium подключается через механизм подарков Telegram, заказ обычно доставляется за несколько секунд.</Step>
       </Steps>
@@ -430,7 +430,7 @@ function EnBody() {
       <Steps>
         <Step title={"Copy the username"}>the @username of the person who should get Premium. You won’t be asked for a password, SMS code or account access.</Step>
         <Step title={"Open the bot"}>launch <a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a> in Desktop.</Step>
-        <Step title={"Choose a plan"}>3 months for {som(premium(3), "en")}, 6 months for {som(premium(6), "en")}, 12 months for {som(premium(12), "en")}. There’s also a 1-month plan; see the bot for its price.</Step>
+        <Step title={"Choose a plan"}>3 months for {som(premium(3), "en")}, 6 months for {som(premium(6), "en")}, 12 months for {som(premium(12), "en")}. The one-month plan is currently unavailable.</Step>
         <Step title={"Pay in soums"}>use Click, Payme, Uzum, Paynet, a UzCard/HUMO card transfer or your bot balance. Premium costs the same with every method. You don’t need an international card or a VPN.</Step>
         <Step title={"Check that it’s active"}>Premium arrives through Telegram’s gift mechanism, and orders usually go through within a few seconds.</Step>
       </Steps>
@@ -465,7 +465,7 @@ export const post: AeoPost = {
   category: "Telegram",
   type: "howto",
   datePublished: "2026-11-20",
-  dateModified: "2026-11-20",
+  dateModified: "2026-12-19",
   keywords: ["telegram desktop orqali story qo'yish","kompyuterdan kanalga story joylash","telegram kanalga story qo'yish","telegram desktop stories","telegram canary story","kanal story boost","как выложить историю в телеграм с компьютера","telegram desktop истории канала","сторис в канал телеграм с пк","telegram desktop canary истории","сколько бустов нужно для сторис канала"],
   howToSteps: [
     { name: "Faylni kompyuterda tayyorlang", text: "vertikal format, aksiya matni, logotip va aloqa ma’lumotlari. Muhim matnni ekran chetiga yaqin qo‘ymang: story ko‘rinishida tugmalar va sarlavha yuqori hamda pastki qismni qisman yopishi mumkin." },

@@ -9,7 +9,7 @@ import { getBlogSummaries } from "@/lib/blog/all";
 import { formatStatNumber, getLandingStats } from "@/lib/live-stats";
 import { aggregateRatingLd, reviewsLd } from "@/lib/reviews";
 import { getSiteUrl, siteConfig } from "@/lib/site";
-import { botDeepLink, type DeepLinkPage } from "@/lib/telegram-deeplink";
+import { botDeepLink, type DeepLinkPage, type DeepLinkProduct } from "@/lib/telegram-deeplink";
 
 type Item = { t: string; d: string };
 type Faq = { q: string; a: string };
@@ -34,6 +34,8 @@ export type ProductPageProps = {
   offers: ProductOffer[];
   /** Hero tugmasi — mahsulot bilan deep link. */
   primaryHref: string;
+  ctaProduct?: DeepLinkProduct;
+  ctaValues?: Record<string, string | number>;
 };
 
 /** To'lov usullari ranglari — `messages.productPage.payMethods` tartibida. */
@@ -60,6 +62,8 @@ export async function ProductPage({
   priceNoteValues,
   offers,
   primaryHref,
+  ctaProduct,
+  ctaValues,
 }: ProductPageProps) {
   const [t, tp, stats, reviews] = await Promise.all([
     getTranslations({ locale, namespace: ns }),
@@ -70,7 +74,7 @@ export async function ProductPage({
 
   const base = getSiteUrl();
   const canonical = `${base}/${locale}${path}`;
-  const ctaHref = botDeepLink({ page: deepLinkPage, placement: "cta" });
+  const ctaHref = botDeepLink({ page: deepLinkPage, placement: "cta", product: ctaProduct });
 
   const badges = t.raw("badges") as string[];
   const features = t.raw("features") as Item[];
@@ -172,7 +176,7 @@ export async function ProductPage({
           </div>
           <div className="pp-actions rv">
             <a className="btn btn-grad mag" href={primaryHref} target="_blank" rel="noopener noreferrer">
-              {t("ctaPrimary")}
+              {t("ctaPrimary", ctaValues)}
               <ArrowIcon style={{ stroke: "#fff" }} />
             </a>
             <a className="btn btn-ghost mag" href="#narxlar">
@@ -240,7 +244,7 @@ export async function ProductPage({
           </div>
           <div className="pp-actions rv">
             <a className="btn btn-grad mag" href={ctaHref} target="_blank" rel="noopener noreferrer">
-              {t("stepsCta")}
+              {t("stepsCta", ctaValues)}
               <ArrowIcon style={{ stroke: "#fff" }} />
             </a>
           </div>
@@ -360,7 +364,7 @@ export async function ProductPage({
           </p>
           <div className="pp-actions rv" style={{ justifyContent: "center" }}>
             <a className="btn btn-grad mag" href={ctaHref} target="_blank" rel="noopener noreferrer">
-              {t("finalCta")}
+              {t("finalCta", ctaValues)}
               <ArrowIcon style={{ stroke: "#fff" }} />
             </a>
           </div>

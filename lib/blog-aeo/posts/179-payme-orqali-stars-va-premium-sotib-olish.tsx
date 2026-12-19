@@ -28,7 +28,7 @@ function WhatTable({ locale }: { locale: "uz" | "ru" | "en" }) {
       headers: ["Mahsulot", "Payme ishlaydimi", "Izoh"],
       rows: [
         ["Telegram Stars", "Ha", "50 dan 10 000 donagacha"],
-        ["Telegram Premium", "Ha", "1, 3, 6 va 12 oy"],
+        ["Telegram Premium", "Ha", "3, 6 va 12 oy"],
         ["Oddiy sovg‘alar", "Ha", "Stars hisobidan yuboriladi"],
         ["NFT ijarasi", "Ha", "Kolleksion sovg‘a muddatga"],
         ["NFT Market", "Yo‘q", "Faqat karta yoki balans"],
@@ -40,7 +40,7 @@ function WhatTable({ locale }: { locale: "uz" | "ru" | "en" }) {
       headers: ["Товар", "Работает ли Payme", "Примечание"],
       rows: [
         ["Telegram Stars", "Да", "От 50 до 10 000 штук"],
-        ["Telegram Premium", "Да", "1, 3, 6 и 12 месяцев"],
+        ["Telegram Premium", "Да", "3, 6 и 12 месяцев"],
         ["Обычные подарки", "Да", "Отправляются за звёзды"],
         ["Аренда NFT", "Да", "Коллекционный подарок на срок"],
         ["NFT Market", "Нет", "Только карта или баланс"],
@@ -52,7 +52,7 @@ function WhatTable({ locale }: { locale: "uz" | "ru" | "en" }) {
       headers: ["Product", "Payme works", "Note"],
       rows: [
         ["Telegram Stars", "Yes", "From 50 to 10,000 units"],
-        ["Telegram Premium", "Yes", "1, 3, 6 and 12 months"],
+        ["Telegram Premium", "Yes", "3, 6 and 12 months"],
         ["Regular gifts", "Yes", "Sent from a Stars balance"],
         ["NFT rental", "Yes", "A collectible for a set term"],
         ["NFT Market", "No", "Card or balance only"],
@@ -788,7 +788,7 @@ const uzFaq = [
   },
   {
     question: "Payme bilan Telegram Premium ham olinadimi?",
-    answer: "Ha, 1, 3, 6 va 12 oylik muddatlarning barchasi Payme orqali to‘lanadi.",
+    answer: "Ha, 3, 6 va 12 oylik muddatlarning barchasi Payme orqali to‘lanadi.",
   },
   {
     question: "To‘lovdan keyin chek yuborish kerakmi?",
@@ -835,7 +835,7 @@ const ruFaq = [
   },
   {
     question: "Через Payme можно купить и Telegram Premium?",
-    answer: "Да, все сроки — 1, 3, 6 и 12 месяцев — оплачиваются через Payme.",
+    answer: "Да, все сроки — 3, 6 и 12 месяцев — оплачиваются через Payme.",
   },
   {
     question: "Нужно ли отправлять чек после оплаты?",
@@ -882,7 +882,7 @@ const enFaq = [
   },
   {
     question: "Does Payme work for Telegram Premium too?",
-    answer: "Yes — all four terms, 1, 3, 6 and 12 months, can be paid with Payme.",
+    answer: "Yes — all three terms, 3, 6 and 12 months, can be paid with Payme.",
   },
   {
     question: "Do I have to send a receipt after paying?",
@@ -926,7 +926,7 @@ export const post: AeoPost = {
   category: "Stars",
   type: "howto",
   datePublished: "2026-09-16",
-  dateModified: "2026-10-06",
+  dateModified: "2026-12-19",
   keywords: [
     "payme orqali stars sotib olish",
     "payme orqali telegram premium",

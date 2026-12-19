@@ -1,6 +1,5 @@
 import { Link } from "@/i18n/navigation";
 import {
-  CompareTable,
   InfoCard,
   InfoGrid,
   InlineCta,
@@ -14,60 +13,11 @@ import type { AeoPost } from "@/lib/blog-aeo/types";
 
 const SLUG = "ozbekistonda-oylik-premium-uza-humo";
 
-/**
- * 1 oylik va uzoqroq muddatlar — oyiga tushadigan xarajat bo'yicha.
- *
- * MUHIM (2026-yil sentabr): ilgari 1 oylik faqat «akkauntga kirib berish»
- * oqimida edi. Endi u ham username oqimida beriladi, ya'ni to'rtala muddat
- * ham parolsiz. Shuning uchun bu yerda oqimlar emas, MUDDATLAR
- * taqqoslanadi — o'quvchi uchun endi asosiy savol shu.
- */
-function TermCompare({ locale }: { locale: "uz" | "ru" | "en" }) {
-  const copy = {
-    uz: {
-      headers: ["Muddat", "Narx", "Oyiga", "Kimga mos"],
-      rows: [
-        ["1 oy", "45 000 so‘m", "45 000 so‘m", "Sinab ko‘rish, bir martalik ehtiyoj"],
-        ["3 oy", "159 900 so‘m", "~53 300 so‘m", "Qisqa muddat, majburiyatsiz"],
-        ["6 oy", "216 000 so‘m", "~36 000 so‘m", "Narx va muddat muvozanati"],
-        ["12 oy", "388 000 so‘m", "~32 300 so‘m", "Doimiy foydalanish"],
-      ],
-    },
-    ru: {
-      headers: ["Срок", "Цена", "В месяц", "Кому подходит"],
-      rows: [
-        ["1 месяц", "45 000 сум", "45 000 сум", "Попробовать, разовая задача"],
-        ["3 месяца", "159 900 сум", "~53 300 сум", "Короткий срок без обязательств"],
-        ["6 месяцев", "216 000 сум", "~36 000 сум", "Баланс цены и срока"],
-        ["12 месяцев", "388 000 сум", "~32 300 сум", "Постоянное использование"],
-      ],
-    },
-    en: {
-      headers: ["Term", "Price", "Per month", "Who it suits"],
-      rows: [
-        ["1 month", "45,000 UZS", "45,000 UZS", "Trying it, a one-off need"],
-        ["3 months", "159,900 UZS", "~53,300 UZS", "A short term, no commitment"],
-        ["6 months", "216,000 UZS", "~36,000 UZS", "The balance of price and term"],
-        ["12 months", "388,000 UZS", "~32,300 UZS", "Permanent use"],
-      ],
-    },
-  }[locale];
-
-  return (
-    <CompareTable
-      headers={copy.headers}
-      rows={copy.rows.map(([a, b, c, d]) => [<strong key="a">{a}</strong>, b, c, d])}
-    />
-  );
-}
-
 /* ---------------- UZ ---------------- */
 function UzAnswer() {
   return (
     <p>
-      Ha — 1 oylik Telegram Premium’ni <b>UzCard yoki HUMO</b> kartasi bilan, so‘mda olish mumkin. Narxi —{" "}
-      <b>45 000 so‘m</b>, va u <b>username orqali</b> beriladi: parol ham, SMS-kod ham so‘ralmaydi. To‘lov
-      UzCard, HUMO, Click, Payme, Uzum yoki Paynet bilan amalga oshiriladi.
+      <b>StarsPaymee’da 1 oylik Premium hozircha sotuvda yo‘q. Eng qisqa tarif 3 oyga 159 900 so‘m.</b> UzCard yoki HUMO orqali 6 va 12 oylik tariflarni ham olishingiz mumkin. To‘lovdan oldin muddatni va jami summani tekshiring.
     </p>
   );
 }
@@ -75,46 +25,13 @@ function UzAnswer() {
 function UzBody() {
   return (
     <>
-      <h2 id="qisqa">1 oylik ham username orqali — parol so‘ralmaydi</h2>
-      <p>
-        Ilgari 1 oylik tarif alohida, «akkauntga kirib berish» oqimida edi. <b>2026-yil sentabridan boshlab
-        to‘rtala muddat ham</b> — 1, 3, 6 va 12 oy — username orqali beriladi. Ya’ni bir oylikni olish uchun
-        ham parolingizni birovga berish kerak emas. Qolgan farq faqat narx va muddatda:
-      </p>
-      <TermCompare locale="uz" />
-      <p>
-        Jadvaldan ikkita xulosa chiqadi. Birinchisi: 1 oylik tarifning asosiy afzalligi — <b>eng kam boshlang‘ich
-        to‘lov</b>, ya’ni bir martada atigi 45 000 so‘m berasiz. Ikkinchisi: oyiga hisoblaganda eng tejamkori —
-        12 oylik (~32 300 so‘m), undan keyin 6 oylik (~36 000 so‘m). 3 oylik esa oyiga ~53 300 so‘mga tushadi,
-        ya’ni 1 oylikdan ham qimmat — u aynan uch oy kerak bo‘lgandagina mantiqiy.
-      </p>
+      <h2 id="qisqa">Oyiga 53 300 so‘m degani nima?</h2>
+      <p>3 oy uchun 159 900 so‘m to‘laysiz. Bu oyiga 53 300 so‘mga teng. Sizga faqat bir oy kerak bo‘lsa, uch oylik buyurtmani tasdiqlamang. Do‘konda kerakli muddat paydo bo‘lganini avval tekshiring.</p>
 
-      <h2 id="narx">Narxi va muddati</h2>
-      <p>
-        2026-yil sentabridan barcha muddat — 1, 3, 6 va 12 oy — username oqimida beriladi:
-      </p>
-      <PremiumPlanBoard locale="uz" flow="username" />
-      <p>
-        «Akkauntga kirib berish» oqimi faqat nostandart holatlar uchun alohida xizmat sifatida qoldi:
-      </p>
-      <PremiumPlanBoard locale="uz" flow="login" />
-      <KeyFacts label="Muddat haqida aniq faktlar">
-        <li>
-          <b>Muddat 1 oy</b> — faollashgan kundan boshlab hisoblanadi, kalendar oy oxirigacha emas.
-        </li>
-        <li>
-          <b>Avtoto‘lov yo‘q</b> — oy tugagach hisobingizdan hech narsa yechilmaydi.
-        </li>
-        <li>
-          <b>Muddat tugagach akkaunt bloklanmaydi</b> — faqat Premium imtiyozlari to‘xtaydi, chatlar va kanallar
-          joyida qoladi.
-        </li>
-        <li>
-          <b>Uzaytirish</b> — yangi buyurtma berish orqali; buni muddat tugashini kutmasdan ham qilish mumkin.
-        </li>
-      </KeyFacts>
-
-      <InlineCta text="1 oylik Premium — 45 000 so‘m, so‘mda to‘lov." product={{ kind: "premium", months: 1 }} />
+      <h2 id="narx">3, 6 yoki 12 oyga qancha to‘laysiz?</h2>
+      <PremiumPlanBoard locale="uz" />
+      <p>Yillik tarifda oyiga taxminan 32 333 so‘m sarflaysiz. Masalan, ikkita 6 oylik obuna jami 432 000 so‘m turadi. 12 oylik tarifni birdan olsangiz, 44 000 so‘m tejaysiz.</p>
+      <InlineCta text="3 oylik Premium — 159 900 so‘m" product={{ kind: "premium", months: 3 }} />
 
       <h2 id="karta">UzCard va HUMO bilan to‘lash</h2>
       <p>
@@ -136,32 +53,13 @@ function UzBody() {
           Narx so‘mda ko‘rsatiladi, bank konvertatsiya komissiyasi qo‘shilmaydi.
         </InfoCard>
       </InfoGrid>
-      <p>
-        Agar to‘lov o‘tmasa, odatda sabab bitta: kartada kunlik limit tugagan yoki bank tasdiq kodi kechikkan. Bunday
-        holatda bank ilovasini ochiq holda qoldirib, buyurtmani qaytadan boshlash kifoya.
-      </p>
+      <p>Qayta to‘lamang. Telegram sozlamalaridagi Premium bo‘limini tekshiring. Obuna ko‘rinmasa, buyurtma raqami bilan @StarsPaymeeSupport’ga yozing.</p>
 
-      <h2 id="qadamlar">Qadam-baqadam: 1 oylik Premium’ni olish</h2>
+      <h2 id="qadamlar">Xariddan oldin nimalarni tekshirish kerak?</h2>
       <Steps>
-        <Step title="1. Botni oching">
-          Telegramda{" "}
-          <a href="https://t.me/StarsPaymee_bot" target="_blank" rel="noopener noreferrer">
-            @StarsPaymee_bot
-          </a>{" "}
-          ni ishga tushiring.
-        </Step>
-        <Step title="2. Premium bo‘limidan 1 oylik tarifni tanlang">
-          Narx 45 000 so‘m — botda darhol ko‘rinadi.
-        </Step>
-        <Step title="3. Bot so‘ragan ma’lumotni bering">
-          Rasmiy faollashtirish uchun kerakli qadamlarni bot ketma-ket tushuntiradi.
-        </Step>
-        <Step title="4. So‘mda to‘lang">
-          UzCard, HUMO, Click, Payme, Uzum yoki Paynet — summa 45 000 so‘m.
-        </Step>
-        <Step title="5. Faollashuvni tasdiqlang">
-          Quyidagi bo‘limdagi uchta tekshiruvdan o‘ting.
-        </Step>
+        <Step title="Muddatni tekshiring">@StarsPaymee_bot orqali do‘konni oching. Premium bo‘limidan 3, 6 yoki 12 oyni tanlang.</Step>
+        <Step title="Oluvchini tasdiqlang">O‘zingiz yoki sovg‘a oluvchi uchun @username kiriting. Akkaunt paroli va SMS-kod so‘ralmaydi.</Step>
+        <Step title="Jami narxni tekshiring">Tanlangan muddat va umumiy narxni jadval bilan solishtiring. Ikkalasi ham sizga mos bo‘lsa, to‘lov usulini tanlang.</Step>
       </Steps>
 
       <h2 id="tekshirish">Premium faollashganini qanday tekshirish kerak</h2>
@@ -210,9 +108,7 @@ function UzBody() {
 function RuAnswer() {
   return (
     <p>
-      Да — Telegram Premium на 1 месяц можно оформить картой <b>UzCard или Humo</b>, в сумах. Цена —{" "}
-      <b>45 000 сум</b>, и оформляется он <b>по username</b>: ни пароль, ни SMS-код не запрашиваются. Оплата:
-      UzCard, Humo, Click, Payme, Uzum или Paynet.
+      <b>Подписка на 1 месяц в StarsPaymee пока недоступна. Минимальный срок — 3 месяца за 159 900 сум.</b> Картой UzCard или HUMO также можно оплатить 6 или 12 месяцев. Перед оплатой проверьте срок и сумму заказа.
     </p>
   );
 }
@@ -220,41 +116,13 @@ function RuAnswer() {
 function RuBody() {
   return (
     <>
-      <h2 id="qisqa">Месячный тариф теперь тоже по username — без пароля</h2>
-      <p>
-        Раньше месячный тариф оформлялся отдельно, через вход в аккаунт. <b>С сентября 2026 года все четыре
-        срока</b> — 1, 3, 6 и 12 месяцев — оформляются по username. То есть и для одного месяца передавать
-        пароль никому не нужно. Отличаются только цена и срок:
-      </p>
-      <TermCompare locale="ru" />
-      <p>
-        Из таблицы следуют два вывода. Первый: главное преимущество месячного тарифа — <b>самый маленький
-        стартовый платёж</b>, всего 45 000 сум за раз. Второй: в пересчёте на месяц выгоднее всего годовой
-        (~32 300 сум), затем полугодовой (~36 000 сум). А трёхмесячный выходит ~53 300 сум в месяц — дороже
-        месячного, поэтому он оправдан, только если нужны ровно три месяца.
-      </p>
+      <h2 id="qisqa">Что означает цена 53 300 сум в месяц?</h2>
+      <p>3 месяца стоят 159 900 сум. Это 53 300 сум в месяц. Если нужен только один месяц, не подтверждайте заказ на три месяца. Сначала проверьте, появился ли нужный срок в магазине.</p>
 
-      <h2 id="narx">Цена и срок</h2>
-      <p>С сентября 2026 года все сроки — 1, 3, 6 и 12 месяцев — оформляются по username:</p>
-      <PremiumPlanBoard locale="ru" flow="username" />
-      <p>Сценарий «со входом в аккаунт» остался отдельной услугой для нестандартных случаев:</p>
-      <PremiumPlanBoard locale="ru" flow="login" />
-      <KeyFacts label="Точные факты о сроке">
-        <li>
-          <b>Срок — 1 месяц</b> и считается со дня активации, а не до конца календарного месяца.
-        </li>
-        <li>
-          <b>Автоплатежа нет</b> — по окончании месяца с вас ничего не спишется.
-        </li>
-        <li>
-          <b>Аккаунт не блокируется</b> — прекращаются только привилегии Premium, чаты и каналы остаются на месте.
-        </li>
-        <li>
-          <b>Продление</b> — новым заказом; сделать это можно и не дожидаясь конца срока.
-        </li>
-      </KeyFacts>
-
-      <InlineCta text="Premium на месяц — 45 000 сум, оплата в сумах." product={{ kind: "premium", months: 1 }} />
+      <h2 id="narx">Сколько стоят 3, 6 и 12 месяцев?</h2>
+      <PremiumPlanBoard locale="ru" />
+      <p>Годовая подписка обходится примерно в 32 333 сум в месяц. Две подписки на полгода стоят 432 000 сум. Если оплатить год сразу, вы сэкономите 44 000 сум.</p>
+      <InlineCta text="Premium на 3 месяца — 159 900 сум" product={{ kind: "premium", months: 3 }} />
 
       <h2 id="karta">Оплата картой UzCard и Humo</h2>
       <p>
@@ -275,29 +143,13 @@ function RuBody() {
           Цена показывается в сумах, комиссия банка за конвертацию не добавляется.
         </InfoCard>
       </InfoGrid>
-      <p>
-        Если платёж не проходит, причина обычно одна: исчерпан дневной лимит по карте или задержался код
-        подтверждения банка. В этом случае достаточно оставить банковское приложение открытым и оформить заказ
-        заново.
-      </p>
+      <p>Не платите повторно. Откройте раздел Premium в настройках Telegram. Если подписка не появилась, сообщите номер заказа в @StarsPaymeeSupport.</p>
 
-      <h2 id="qadamlar">Пошагово: как оформить Premium на месяц</h2>
+      <h2 id="qadamlar">Что проверить перед оплатой?</h2>
       <Steps>
-        <Step title="1. Откройте бота">
-          Запустите{" "}
-          <a href="https://t.me/StarsPaymee_bot" target="_blank" rel="noopener noreferrer">
-            @StarsPaymee_bot
-          </a>{" "}
-          в Telegram.
-        </Step>
-        <Step title="2. В разделе Premium выберите месячный тариф">
-          Цена 45 000 сум — она сразу видна в боте.
-        </Step>
-        <Step title="3. Передайте данные, которые запросит бот">
-          Бот последовательно объяснит шаги, нужные для официальной активации.
-        </Step>
-        <Step title="4. Оплатите в сумах">UzCard, Humo, Click, Payme, Uzum или Paynet — сумма 45 000 сум.</Step>
-        <Step title="5. Подтвердите активацию">Пройдите три проверки из раздела ниже.</Step>
+        <Step title="Проверьте срок">Откройте магазин через @StarsPaymee_bot и выберите в разделе Premium 3, 6 или 12 месяцев.</Step>
+        <Step title="Проверьте получателя">Укажите свой @username или имя пользователя получателя. Пароль и код из СМС не нужны.</Step>
+        <Step title="Сверьте сумму">Сравните срок и итоговую сумму заказа с таблицей. Если всё верно, выберите способ оплаты.</Step>
       </Steps>
 
       <h2 id="tekshirish">Как проверить, что Premium активировался</h2>
@@ -346,9 +198,7 @@ function RuBody() {
 function EnAnswer() {
   return (
     <p>
-      Yes — one month of Telegram Premium can be paid for with a <b>UzCard or HUMO</b> card, in so‘m. It costs{" "}
-      <b>45,000 UZS</b> and is arranged <b>by username</b>: neither a password nor an SMS code is requested.
-      Payment goes through UzCard, HUMO, Click, Payme, Uzum or Paynet.
+      <b>StarsPaymee doesn’t currently offer a one-month plan. The shortest subscription costs 159,900 UZS for 3 months.</b> You can also pay for 6 or 12 months with UzCard or HUMO. Check the term and full amount before paying.
     </p>
   );
 }
@@ -356,42 +206,13 @@ function EnAnswer() {
 function EnBody() {
   return (
     <>
-      <h2 id="qisqa">The monthly plan now runs by username too — no password</h2>
-      <p>
-        The monthly plan used to be arranged separately, through an account sign-in. <b>Since September 2026 all
-        four terms</b> — 1, 3, 6 and 12 months — go by username. So even for a single month there is no password
-        to hand over. Only the price and the term differ:
-      </p>
-      <TermCompare locale="en" />
-      <p>
-        Two things follow from the table. First, the monthly plan&rsquo;s real advantage is the <b>smallest upfront
-        payment</b> — 45,000 UZS in one go. Second, per month the best value is the yearly plan (~32,300 UZS),
-        then six months (~36,000 UZS). Three months works out at ~53,300 UZS per month — more than the monthly
-        plan — so it only makes sense when you need exactly three months.
-      </p>
+      <h2 id="qisqa">What does 53,300 UZS per month mean?</h2>
+      <p>Three months cost 159,900 UZS, or 53,300 UZS per month. If you only need one month, don’t confirm a three-month order. Check whether the term you want is available before paying.</p>
 
-      <h2 id="narx">Price and term</h2>
-      <p>Since September 2026 every term — 1, 3, 6 and 12 months — runs through the username flow:</p>
-      <PremiumPlanBoard locale="en" flow="username" />
-      <p>The “account sign-in” flow remains a separate service for non-standard cases:</p>
-      <PremiumPlanBoard locale="en" flow="login" />
-      <KeyFacts label="Precise facts about the term">
-        <li>
-          <b>The term is one month</b>, counted from the day of activation — not to the end of the calendar month.
-        </li>
-        <li>
-          <b>There is no auto-renewal</b> — nothing is charged when the month ends.
-        </li>
-        <li>
-          <b>The account is not blocked</b> when the term runs out — only the Premium perks stop; chats and channels
-          stay exactly as they were.
-        </li>
-        <li>
-          <b>Renewing</b> means placing a new order, and you can do it without waiting for the term to end.
-        </li>
-      </KeyFacts>
-
-      <InlineCta text="One month of Premium — 45,000 UZS, paid in so‘m." product={{ kind: "premium", months: 1 }} />
+      <h2 id="narx">What do 3, 6 and 12 months cost?</h2>
+      <PremiumPlanBoard locale="en" />
+      <p>The annual plan averages about 32,333 UZS per month. Two six-month subscriptions would cost 432,000 UZS in total. Paying for a year upfront saves 44,000 UZS.</p>
+      <InlineCta text="3 months of Premium — 159,900 UZS" product={{ kind: "premium", months: 3 }} />
 
       <h2 id="karta">Paying with UzCard and HUMO</h2>
       <p>
@@ -412,29 +233,13 @@ function EnBody() {
           The price is shown in so‘m and no bank conversion fee is added.
         </InfoCard>
       </InfoGrid>
-      <p>
-        When a payment fails, the reason is usually one of two: the card’s daily limit is spent, or the bank’s
-        confirmation code arrived late. Leaving the banking app open and starting the order again is normally
-        enough.
-      </p>
+      <p>Avoid paying twice. Check the Premium section of Telegram settings. If the subscription is missing, send your order number to @StarsPaymeeSupport.</p>
 
-      <h2 id="qadamlar">Step by step: getting one month of Premium</h2>
+      <h2 id="qadamlar">What should I check before paying?</h2>
       <Steps>
-        <Step title="1. Open the bot">
-          Start{" "}
-          <a href="https://t.me/StarsPaymee_bot" target="_blank" rel="noopener noreferrer">
-            @StarsPaymee_bot
-          </a>{" "}
-          in Telegram.
-        </Step>
-        <Step title="2. Pick the monthly plan in the Premium section">
-          It costs 45,000 UZS, shown in the bot right away.
-        </Step>
-        <Step title="3. Provide what the bot asks for">
-          The bot walks through the steps needed for the official activation, one at a time.
-        </Step>
-        <Step title="4. Pay in so‘m">UzCard, HUMO, Click, Payme, Uzum or Paynet — the total is 45,000 UZS.</Step>
-        <Step title="5. Confirm the activation">Run the three checks in the section below.</Step>
+        <Step title="Check the term">Open the store through @StarsPaymee_bot and choose 3, 6 or 12 months under Premium.</Step>
+        <Step title="Check the recipient">Enter your @username or the recipient’s. You won’t need a password or an SMS code.</Step>
+        <Step title="Review the total">Compare the order’s length and full cost with the table. Choose a payment method once both match.</Step>
       </Steps>
 
       <h2 id="tekshirish">How to check that Premium actually activated</h2>
@@ -480,179 +285,87 @@ function EnBody() {
 }
 
 const uzFaq = [
-  {
-    question: "1 oylik Telegram Premium’ni UzCard yoki HUMO bilan olsa bo‘ladimi?",
-    answer:
-      "Ha. To‘lov so‘mda, mahalliy tizim ichida o‘tadi — UzCard, HUMO, Click, Payme, Uzum yoki Paynet. Xalqaro karta kerak emas.",
-  },
-  {
-    question: "1 oylik tarif necha so‘m?",
-    answer: "45 000 so‘m.",
-  },
-  {
-    question: "1 oylik Premium uchun username kerakmi?",
-    answer:
-      "Ha, faqat @username kerak. 2026-yil sentabridan barcha muddat — 1, 3, 6 va 12 oy — username oqimida beriladi: parol, SMS-kod yoki 2FA so‘ralmaydi va obuna o‘rtacha 5 soniyada faollashadi.",
-  },
-  {
-    question: "Muddat qachondan boshlanadi?",
-    answer: "Faollashgan kundan boshlab bir oy — kalendar oy oxirigacha emas.",
-  },
-  {
-    question: "Avtoto‘lov ulanadimi?",
-    answer: "Yo‘q. Oy tugagach hisobingizdan hech narsa yechilmaydi; uzaytirish uchun yangi buyurtma berasiz.",
-  },
-  {
-    question: "Muddat tugasa akkauntim bloklanadimi?",
-    answer: "Yo‘q. Faqat Premium imtiyozlari to‘xtaydi, chatlar va kanallar joyida qoladi.",
-  },
-  {
-    question: "Premium faollashganini qanday bilaman?",
-    answer:
-      "Profilda Premium rozetkasi chiqadi, sozlamalarda «Telegram Premium» bo‘limi tugash sanasi bilan ochiladi va 2 GB dan katta fayl yuborish ishlaydi.",
-  },
-  {
-    question: "To‘lov o‘tmadi — nima qilay?",
-    answer:
-      "Odatda karta kunlik limiti yoki kechikkan tasdiq kodi sabab bo‘ladi. Bank ilovasini ochiq qoldirib, buyurtmani qaytadan boshlang.",
-  },
+  { question: "UzCard yoki HUMO bilan faqat bir oyga to‘lasam bo‘ladimi?", answer: "Hozircha yo‘q. StarsPaymee’da karta turidan qat’i nazar, 3, 6 yoki 12 oyni tanlash mumkin." },
+  { question: "Eng qisqa tarif qancha turadi?", answer: "3 oy uchun 159 900 so‘m to‘laysiz. Bu oyiga 53 300 so‘mga teng." },
+  { question: "53 300 so‘m to‘lab, bir oy ishlatsam bo‘ladimi?", answer: "Yo‘q. 53 300 so‘m — uch oylik to‘lovning oyiga to‘g‘ri keladigan qismi. Jami 159 900 so‘m bir yo‘la to‘lanadi." },
+  { question: "6 oyga olish qancha turadi?", answer: "6 oy uchun 216 000 so‘m. Bu oyiga 36 000 so‘mga teng." },
+  { question: "Bir yilga olish qancha turadi?", answer: "12 oy uchun 388 000 so‘m. Oyiga taxminan 32 333 so‘m chiqadi." },
+  { question: "Qachon bir oylik tarif qaytadi?", answer: "Hozircha aniq sana yo‘q. Do‘konning Premium bo‘limida mavjud muddatlarni tekshirishingiz mumkin." },
+  { question: "Sovg‘a uchun qanday ma’lumot kerak?", answer: "Sovg‘a oluvchining @username’ini kiriting. Akkaunt paroli va SMS-kod so‘ralmaydi." },
+  { question: "Pul yechildi, Premium ko‘rinmayapti. Nima qilay?", answer: "Qayta to‘lamang. Telegram sozlamalaridagi Premium bo‘limini tekshiring. Obuna ko‘rinmasa, buyurtma raqami bilan @StarsPaymeeSupport’ga yozing." },
 ];
 
 const ruFaq = [
-  {
-    question: "Можно ли оформить Premium на месяц картой UzCard или Humo?",
-    answer:
-      "Да. Платёж проходит в сумах внутри местной системы — UzCard, Humo, Click, Payme, Uzum или Paynet. Международная карта не нужна.",
-  },
-  { question: "Сколько стоит месячный тариф?", answer: "45 000 сум." },
-  {
-    question: "Нужен ли username для месячного Premium?",
-    answer:
-      "Да, нужен только @username. С сентября 2026 года все сроки — 1, 3, 6 и 12 месяцев — оформляются по username: пароль, SMS-код или 2FA не запрашиваются, подписка включается в среднем за 5 секунд.",
-  },
-  {
-    question: "С какого момента считается срок?",
-    answer: "Один месяц со дня активации, а не до конца календарного месяца.",
-  },
-  {
-    question: "Подключается ли автоплатёж?",
-    answer: "Нет. По окончании месяца ничего не спишется; для продления оформляется новый заказ.",
-  },
-  {
-    question: "Заблокируют ли аккаунт после окончания срока?",
-    answer: "Нет. Прекращаются только привилегии Premium, чаты и каналы остаются на месте.",
-  },
-  {
-    question: "Как понять, что Premium активировался?",
-    answer:
-      "В профиле появляется значок Premium, в настройках открывается раздел «Telegram Premium» с датой окончания, и начинает работать отправка файлов больше 2 ГБ.",
-  },
-  {
-    question: "Платёж не прошёл — что делать?",
-    answer:
-      "Обычно причина — дневной лимит карты или задержавшийся код подтверждения. Оставьте банковское приложение открытым и оформите заказ заново.",
-  },
+  { question: "Можно ли оплатить только месяц картой UzCard или HUMO?", answer: "Пока нет. В StarsPaymee доступны 3, 6 и 12 месяцев при любом способе оплаты." },
+  { question: "Сколько стоит подписка на минимальный срок?", answer: "3 месяца стоят 159 900 сум. Это 53 300 сум в месяц." },
+  { question: "Можно заплатить 53 300 сум за один месяц?", answer: "Нет. 53 300 сум — средняя цена месяца при оплате 159 900 сум за три месяца сразу." },
+  { question: "Сколько стоят полгода?", answer: "6 месяцев стоят 216 000 сум, в среднем по 36 000 сум в месяц." },
+  { question: "Сколько стоит год?", answer: "12 месяцев стоят 388 000 сум. Это около 32 333 сум в месяц." },
+  { question: "Когда появится подписка на один месяц?", answer: "Подтверждённой даты пока нет. Перед оплатой проверьте доступные сроки в магазине." },
+  { question: "Что нужно для подарка?", answer: "Введите @username получателя. Пароль и код из СМС не нужны." },
+  { question: "Деньги списались, но Premium не появился. Как поступить?", answer: "Не платите повторно. Откройте раздел Premium в настройках Telegram. Если подписка не появилась, сообщите номер заказа в @StarsPaymeeSupport." },
 ];
 
 const enFaq = [
-  {
-    question: "Can one month of Premium be paid for with a UzCard or HUMO card?",
-    answer:
-      "Yes. The payment runs in so‘m inside the local system — UzCard, HUMO, Click, Payme, Uzum or Paynet. No international card is needed.",
-  },
-  { question: "How much is the monthly plan?", answer: "45,000 UZS." },
-  {
-    question: "Do I need a username for the monthly Premium plan?",
-    answer:
-      "Yes, and only the @username. Since September 2026 every term — 1, 3, 6 and 12 months — is arranged by username: no password, SMS code or 2FA is requested, and the subscription activates in about 5 seconds.",
-  },
-  {
-    question: "When does the term start?",
-    answer: "One month from the day of activation, not until the end of the calendar month.",
-  },
-  {
-    question: "Is auto-renewal enabled?",
-    answer: "No. Nothing is charged when the month ends; renewing means placing a new order.",
-  },
-  {
-    question: "Will my account be blocked when the term ends?",
-    answer: "No. Only the Premium perks stop; chats and channels stay exactly where they were.",
-  },
-  {
-    question: "How do I know Premium activated?",
-    answer:
-      "A Premium badge appears on the profile, a “Telegram Premium” section with an end date opens in settings, and sending files over 2 GB starts working.",
-  },
-  {
-    question: "The payment failed — what now?",
-    answer:
-      "Usually it is the card’s daily limit or a late confirmation code. Leave the banking app open and start the order again.",
-  },
+  { question: "Can I pay for just one month with UzCard or HUMO?", answer: "Not at present. StarsPaymee offers 3, 6 and 12 months with either card." },
+  { question: "What is the shortest subscription?", answer: "Three months cost 159,900 UZS, or 53,300 UZS per month." },
+  { question: "Can I pay 53,300 UZS for one month?", answer: "No. 53,300 UZS is the monthly average when you pay 159,900 UZS for three months upfront." },
+  { question: "How much is a six-month subscription?", answer: "Six months cost 216,000 UZS, an average of 36,000 UZS per month." },
+  { question: "How much is a year?", answer: "A year costs 388,000 UZS, or about 32,333 UZS per month." },
+  { question: "When will a one-month plan be available?", answer: "There is no confirmed date. Check the plans in the store before you pay." },
+  { question: "What do I need to send a gift?", answer: "Enter the recipient’s @username. You won’t need a password or an SMS code." },
+  { question: "I was charged but Premium hasn’t appeared. What should I do?", answer: "Avoid paying twice. Check the Premium section of Telegram settings. If the subscription is missing, send your order number to @StarsPaymeeSupport." },
 ];
 
 export const post: AeoPost = {
   slug: SLUG,
   category: "Premium",
-  type: "howto",
+  type: "info",
   datePublished: "2026-04-07",
-  dateModified: "2026-10-06",
+  dateModified: "2026-12-19",
   keywords: [
     "1 oylik telegram premium",
     "bir oylik premium olish",
     "telegram premium uzcard",
     "telegram premium humo",
     "oylik premium narxi",
-    "telegram premium 50000 som",
     "premium на месяц узбекистан",
-  ],
-  howToSteps: [
-    { name: "Botni oching", text: "Telegramda @StarsPaymee_bot ni ishga tushiring." },
-    { name: "1 oylik tarifni tanlang", text: "Premium bo‘limida 1 oy — 45 000 so‘m." },
-    { name: "So‘ralgan ma’lumotni bering", text: "Rasmiy faollashtirish qadamlarini bot ketma-ket tushuntiradi." },
-    { name: "So‘mda to‘lang", text: "UzCard, HUMO, Click, Payme, Uzum yoki Paynet — 45 000 so‘m." },
-    { name: "Faollashuvni tasdiqlang", text: "Profil rozetkasi, sozlamalardagi tugash sanasi va katta fayl sinovi." },
   ],
   locales: {
     uz: {
-      title: "1 oylik Telegram Premium: UzCard va HUMO orqali olish",
-      excerpt:
-        "1 oylik Premium 45 000 so‘m va username orqali beriladi — parolsiz. Narx, muddat, UzCard/HUMO to‘lovi va faollashuvni tekshirish.",
-      metaTitle: "1 oylik Telegram Premium — UzCard va HUMO",
-      metaDescription:
-        "1 oylik Telegram Premium 45 000 so‘m: qaysi oqimda beriladi, UzCard va HUMO bilan to‘lash, muddat qachon boshlanadi va faollashuvni qanday tekshirish.",
+      title: "O‘zbekistonda 1 oylik Telegram Premium olish mumkinmi?",
+      excerpt: "StarsPaymee’da 1 oylik Premium hozircha sotuvda yo‘q. Eng qisqa tarif 3 oyga 159 900 so‘m.",
+      metaTitle: "O‘zbekistonda 1 oylik Telegram Premium olish mumkinmi?",
+      metaDescription: "StarsPaymee’da 1 oylik Telegram Premium hozircha sotuvda yo‘q. 3 oyga 159 900 so‘m to‘laysiz. 6 va 12 oylik tariflar, UzCard va HUMO orqali to‘lov.",
       answerTitle: "Qisqa javob",
       Answer: UzAnswer,
       Body: UzBody,
-      ctaHeading: "1 oylik Premium’ni oling",
-      ctaBody: "@StarsPaymee_bot — 45 000 so‘m, UzCard, HUMO, Click, Payme, Uzum va Paynet orqali so‘mda.",
+      ctaHeading: "Mavjud tariflarni solishtiring",
+      ctaBody: "3 oy — 159 900 so‘m, 6 oy — 216 000 so‘m, 12 oy — 388 000 so‘m.",
       faq: uzFaq,
     },
     ru: {
-      title: "Telegram Premium на 1 месяц: оплата картой UzCard и Humo",
-      excerpt:
-        "Месячный Premium стоит 45 000 сум и оформляется по username — без пароля. Цена, срок, оплата UzCard/Humo и проверка активации.",
-      metaTitle: "Telegram Premium на месяц — UzCard и Humo",
-      metaDescription:
-        "Telegram Premium на 1 месяц за 45 000 сум: в каком сценарии оформляется, оплата картой UzCard и Humo, с какого дня идёт срок и как проверить активацию.",
+      title: "Можно ли купить Telegram Premium на 1 месяц в Узбекистане?",
+      excerpt: "Подписка на 1 месяц в StarsPaymee пока недоступна. Минимальный срок — 3 месяца за 159 900 сум.",
+      metaTitle: "Можно ли купить Telegram Premium на 1 месяц в Узбекистане?",
+      metaDescription: "В StarsPaymee Telegram Premium на 1 месяц пока недоступен. 3 месяца стоят 159 900 сум. Сравните цены на 6 и 12 месяцев и узнайте, как оплатить картой UzCard или HUMO.",
       answerTitle: "Краткий ответ",
       Answer: RuAnswer,
       Body: RuBody,
-      ctaHeading: "Оформите Premium на месяц",
-      ctaBody: "@StarsPaymee_bot — 45 000 сум, оплата в сумах через UzCard, Humo, Click, Payme, Uzum и Paynet.",
+      ctaHeading: "Сравните доступные сроки",
+      ctaBody: "3 месяца — 159 900 сум, 6 месяцев — 216 000 сум, 12 месяцев — 388 000 сум.",
       faq: ruFaq,
     },
     en: {
-      title: "One month of Telegram Premium: paying by UzCard and HUMO",
-      excerpt:
-        "The monthly plan costs 45,000 UZS and is arranged by username — no password. Price, term, UzCard/HUMO payment and how to verify activation.",
-      metaTitle: "Telegram Premium for a month — UzCard and HUMO",
-      metaDescription:
-        "One month of Telegram Premium for 45,000 UZS: which flow delivers it, paying by UzCard and HUMO, when the term starts and how to verify activation.",
+      title: "Can you buy one month of Telegram Premium in Uzbekistan?",
+      excerpt: "StarsPaymee doesn’t currently offer a one-month plan. The shortest subscription costs 159,900 UZS for 3 months.",
+      metaTitle: "Can you buy one month of Telegram Premium in Uzbekistan?",
+      metaDescription: "StarsPaymee doesn’t currently offer Telegram Premium for one month. Compare 3, 6 and 12 months from 159,900 UZS and see how to pay with UzCard or HUMO.",
       answerTitle: "Short answer",
       Answer: EnAnswer,
       Body: EnBody,
-      ctaHeading: "Get one month of Premium",
-      ctaBody: "@StarsPaymee_bot — 45,000 UZS, paid in so‘m via UzCard, HUMO, Click, Payme, Uzum and Paynet.",
+      ctaHeading: "Compare available plans",
+      ctaBody: "3 months cost 159,900 UZS, 6 months cost 216,000 UZS and 12 months cost 388,000 UZS.",
       faq: enFaq,
     },
   },

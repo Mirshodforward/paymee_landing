@@ -45,10 +45,9 @@ const SLUG = "telegram-premium-arziydimi-foydalari";
 type Locale = "uz" | "ru" | "en";
 const fmt = (n: number, locale: Locale) =>
   locale === "en" ? n.toLocaleString("en-US") : n.toLocaleString("ru-RU").replace(/ /g, " ");
-const PLANS = PREMIUM_PLANS.filter((p) => p.months !== 1);
-const P3 = PLANS.find((p) => p.months === 3)?.priceUzs ?? 0;
-const P6 = PLANS.find((p) => p.months === 6)?.priceUzs ?? 0;
-const P12 = PLANS.find((p) => p.months === 12)?.priceUzs ?? 0;
+const P3 = PREMIUM_PLANS.find((p) => p.months === 3)?.priceUzs ?? 0;
+const P6 = PREMIUM_PLANS.find((p) => p.months === 6)?.priceUzs ?? 0;
+const P12 = PREMIUM_PLANS.find((p) => p.months === 12)?.priceUzs ?? 0;
 const perMonth = (price: number, months: number) => Math.round(price / months);
 const perDay = (price: number, months: number) => Math.round(price / ((months * 365) / 12));
 const SAVE_6_VS_3 = Math.round((1 - perMonth(P6, 6) / perMonth(P3, 3)) * 100);
@@ -65,7 +64,7 @@ function PlanTable({ locale }: { locale: Locale }) {
   return (
     <CompareTable
       headers={h}
-      rows={PLANS.map((p) => [
+      rows={PREMIUM_PLANS.map((p) => [
         <strong key="m">{`${p.months} ${mo}`}</strong>,
         `${fmt(p.priceUzs, locale)} ${unit}`,
         `≈ ${fmt(perMonth(p.priceUzs, p.months), locale)} ${unit}`,

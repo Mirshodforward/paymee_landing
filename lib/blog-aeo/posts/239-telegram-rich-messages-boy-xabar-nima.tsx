@@ -140,7 +140,6 @@ function UzBody() {
           ["3 oy", `${som(premium(3), "uz")}`],
           ["6 oy", `${som(premium(6), "uz")}`],
           ["12 oy", `${som(premium(12), "uz")}`],
-          ["1 oy", "Narxi botda"],
         ]}
       />
       <p><a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a> orqali ulash tartibi:</p>
@@ -292,7 +291,6 @@ function RuBody() {
           ["3 месяца", `${som(premium(3), "ru")}`],
           ["6 месяцев", `${som(premium(6), "ru")}`],
           ["12 месяцев", `${som(premium(12), "ru")}`],
-          ["1 месяц", "Цена в боте"],
         ]}
       />
       <p>Как подключить через <a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a>:</p>
@@ -444,7 +442,6 @@ function EnBody() {
           ["3 months", `${som(premium(3), "en")}`],
           ["6 months", `${som(premium(6), "en")}`],
           ["12 months", `${som(premium(12), "en")}`],
-          ["1 month", "See the price in the bot"],
         ]}
       />
       <p>How to get it through <a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a>:</p>
@@ -488,7 +485,7 @@ export const post: AeoPost = {
   category: "Telegram",
   type: "howto",
   datePublished: "2026-11-18",
-  dateModified: "2026-11-18",
+  dateModified: "2026-12-19",
   keywords: ["telegram rich messages nima","telegram boy xabar","telegram rich text editor","telegram maqola yozish","telegram jadval yuborish","telegraph o'rniga telegram","telegram uzun post premium","telegram xabarga rasm o'rtasiga qo'yish","rich messages telegram что это","редактор текста telegram premium","как сделать таблицу в telegram","длинный пост telegram вместо telegraph"],
   howToSteps: [
     { name: "Premium faolligini tekshiring", text: "sozlamalarda obuna faol ekaniga ishonch hosil qiling. Muharrir faqat Premium bilan ochiladi." },

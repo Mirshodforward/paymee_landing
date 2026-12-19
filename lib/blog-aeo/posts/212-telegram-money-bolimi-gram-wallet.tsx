@@ -94,7 +94,7 @@ function UzBody() {
       <p>Shart emas. @StarsPaymee_bot faqat qabul qiluvchining @username’ini so‘raydi. Parol, SMS kod, kripto hamyon, xalqaro karta yoki VPN kerak emas.</p>
       <Steps>
         <Step title={"Botni oching"}><a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a> yoki uning Mini App’ini ishga tushiring.</Step>
-        <Step title={"Mahsulotni tanlang"}>Stars miqdori yoki Premium muddati: 3, 6 yoki 12 oy. 1 oylik tarif ham bor, narxi botda ko‘rsatiladi.</Step>
+        <Step title={"Mahsulotni tanlang"}>Stars miqdori yoki Premium muddati: 3, 6 yoki 12 oy. 1 oylik tarif hozircha sotuvda yo‘q.</Step>
         <Step title={"@username kiriting"}>o‘zingizniki yoki sovg‘a qilmoqchi bo‘lgan odamniki. Bitta harf xato bo‘lsa, buyurtma boshqa akkauntga ketadi, shuning uchun diqqat bilan tekshiring.</Step>
         <Step title={"To‘lov usulini tanlang"}>Click, Payme, Uzum, Paynet (ilovada yoki terminalda naqd), UzCard/HUMO kartaga o‘tkazma yoki bot balansi.</Step>
         <Step title={"To‘lovni tasdiqlang"}>buyurtma odatda bir necha soniyada avtomatik yetkaziladi.</Step>
@@ -234,7 +234,7 @@ function RuBody() {
       <p>Не нужно. @StarsPaymee_bot спрашивает только @username получателя. Пароль, SMS-код, криптокошелёк, иностранная карта или VPN не нужны.</p>
       <Steps>
         <Step title={"Откройте бота"}>запустите <a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a> или его Mini App.</Step>
-        <Step title={"Выберите товар"}>количество Stars или срок Premium: 3, 6 или 12 месяцев. Есть и тариф на 1 месяц, его цена указана в боте.</Step>
+        <Step title={"Выберите товар"}>количество Stars или срок Premium: 3, 6 или 12 месяцев. Тариф на 1 месяц пока недоступен.</Step>
         <Step title={"Введите @username"}>свой или того, кому хотите сделать подарок. Ошибка в одной букве отправит заказ на другой аккаунт, поэтому проверьте внимательно.</Step>
         <Step title={"Выберите способ оплаты"}>Click, Payme, Uzum, Paynet (в приложении или наличными через терминал), перевод на карту UzCard/HUMO или баланс бота.</Step>
         <Step title={"Подтвердите оплату"}>заказ обычно доставляется автоматически за несколько секунд.</Step>
@@ -374,7 +374,7 @@ function EnBody() {
       <p>No. @StarsPaymee_bot only asks for the recipient’s @username. No password, SMS code, crypto wallet, international card or VPN is needed.</p>
       <Steps>
         <Step title={"Open the bot"}>launch <a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a> or its Mini App.</Step>
-        <Step title={"Choose the product"}>an amount of Stars or a Premium period: 3, 6 or 12 months. There’s also a 1-month plan; its price is shown in the bot.</Step>
+        <Step title={"Choose the product"}>an amount of Stars or a Premium period: 3, 6 or 12 months. The one-month plan is currently unavailable.</Step>
         <Step title={"Enter the @username"}>your own or that of the person you’re gifting. One wrong letter sends the order to another account, so check it carefully.</Step>
         <Step title={"Pick a payment method"}>Click, Payme, Uzum, Paynet (in the app or in cash at a terminal), a UzCard/HUMO card transfer, or your bot balance.</Step>
         <Step title={"Confirm the payment"}>the order is usually delivered automatically within a few seconds.</Step>
@@ -450,11 +450,11 @@ export const post: AeoPost = {
   category: "Telegram",
   type: "howto",
   datePublished: "2026-11-07",
-  dateModified: "2026-11-07",
+  dateModified: "2026-12-19",
   keywords: ["telegram money bo'limi gram wallet","gram wallet telegram","telegram money yorlig'i","gram wallet faollashtirish 0.1","telegram gram hamyon","stars uchun hamyon kerakmi","telegram stars so'mda sotib olish","вкладка деньги телеграм","gram wallet телеграм","кошелек грам в телеграм","как активировать gram wallet","телеграм старс без кошелька"],
   howToSteps: [
     { name: "Botni oching", text: "@StarsPaymee_bot yoki uning Mini App’ini ishga tushiring." },
-    { name: "Mahsulotni tanlang", text: "Stars miqdori yoki Premium muddati: 3, 6 yoki 12 oy. 1 oylik tarif ham bor, narxi botda ko‘rsatiladi." },
+    { name: "Mahsulotni tanlang", text: "Stars miqdori yoki Premium muddati: 3, 6 yoki 12 oy. 1 oylik tarif hozircha sotuvda yo‘q." },
     { name: "@username kiriting", text: "o‘zingizniki yoki sovg‘a qilmoqchi bo‘lgan odamniki. Bitta harf xato bo‘lsa, buyurtma boshqa akkauntga ketadi, shuning uchun diqqat bilan tekshiring." },
     { name: "To‘lov usulini tanlang", text: "Click, Payme, Uzum, Paynet (ilovada yoki terminalda naqd), UzCard/HUMO kartaga o‘tkazma yoki bot balansi." },
     { name: "To‘lovni tasdiqlang", text: "buyurtma odatda bir necha soniyada avtomatik yetkaziladi." },

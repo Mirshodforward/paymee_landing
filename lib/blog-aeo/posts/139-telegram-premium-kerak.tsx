@@ -66,9 +66,7 @@ function UzBody() {
 
       <h2 id="narx">Narxi va qanday olinishi</h2>
       <p>
-        2026-yil sentabridan boshlab <b>barcha muddat — 1, 3, 6 va 12 oy — username oqimida</b> beriladi: akkauntga
-        kirish, parol yoki SMS-kod so‘ralmaydi. 1 oylik tarif 45 000 so‘m. «Login orqali» oqim faqat nostandart
-        holatlar uchun alohida xizmat sifatida qoldi va uning narxi qo‘llab-quvvatlash orqali aniqlanadi.
+        O‘zingiz yoki sovg‘a oluvchi uchun @username kiriting. Akkaunt paroli va SMS-kod so‘ralmaydi. StarsPaymee’da 1 oylik Premium hozircha sotuvda yo‘q. Eng qisqa tarif 3 oyga 159 900 so‘m.
       </p>
       <PremiumPlanBoard locale="uz" flow="username" />
 
@@ -153,9 +151,7 @@ function RuBody() {
 
       <h2 id="narx">Цена и как оформляется</h2>
       <p>
-        С сентября 2026 года <b>все сроки — 1, 3, 6 и 12 месяцев — оформляются по username</b>: вход в аккаунт,
-        пароль или SMS-код не запрашиваются. Месячный тариф — 45 000 сум. Сценарий «через логин» остался отдельной
-        услугой для нестандартных случаев, его условия уточняются в поддержке.
+        Укажите свой @username или имя пользователя получателя. Пароль и код из СМС не нужны. Подписка на 1 месяц в StarsPaymee пока недоступна. Минимальный срок — 3 месяца за 159 900 сум.
       </p>
       <PremiumPlanBoard locale="ru" flow="username" />
 
@@ -240,9 +236,7 @@ function EnBody() {
 
       <h2 id="narx">Price and how it is arranged</h2>
       <p>
-        Since September 2026 <b>every term — 1, 3, 6 and 12 months — is issued through the username flow</b>: no
-        account sign-in, password or SMS code. The monthly plan is 45,000 UZS. The “sign-in” flow remains a separate
-        service for non-standard cases, and its terms are agreed through support.
+        Enter your @username or the recipient’s. You won’t need a password or an SMS code. StarsPaymee doesn’t currently offer a one-month plan. The shortest subscription costs 159,900 UZS for 3 months.
       </p>
       <PremiumPlanBoard locale="en" flow="username" />
 
@@ -322,9 +316,8 @@ const enFaq = [
   { question: "Do I need an international card?", answer: "No, local payment methods are enough." },
   { question: "How long does activation take?", answer: "Usually a few minutes." },
   {
-    question: "Is the 1-month plan the same process as the others?",
-    answer:
-      "Yes. Since September 2026 all four terms — 1, 3, 6 and 12 months — run through the username flow with no sign-in, password or SMS code. The sign-in service remains only for non-standard cases.",
+    question: "Can I buy Premium for one month?",
+    answer: "StarsPaymee doesn’t currently offer a one-month plan. The shortest subscription costs 159,900 UZS for 3 months.",
   },
   { question: "Does it auto-renew?", answer: "No — after the term ends you place a new order." },
   {
@@ -340,7 +333,7 @@ export const post: AeoPost = {
   category: "Premium",
   type: "info",
   datePublished: "2026-08-02",
-  dateModified: "2026-10-23",
+  dateModified: "2026-12-19",
   keywords: [
     "telegram premium kerak",
     "telegram premium imkoniyatlari",

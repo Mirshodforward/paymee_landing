@@ -486,7 +486,7 @@ const uzFaq = [
   {
     question: "Sovg‘a uchun 1 oylik muddat bormi?",
     answer:
-      "Ha. 2026-yil sentabridan 1 oylik ham username oqimida, ya'ni uni sovg‘a qilish ham mumkin — 45 000 so‘m.",
+      "Yo‘q. Hozir @username orqali 3, 6 yoki 12 oylik Premium sovg‘a qilish mumkin.",
   },
   {
     question: "Anonim sovg‘a qilsa bo‘ladimi?",
@@ -525,7 +525,7 @@ const ruFaq = [
   {
     question: "Есть ли подарок на 1 месяц?",
     answer:
-      "Нет. Подарок оформляется в потоке по username, где минимальный срок 3 месяца. Месячный тариф есть только в потоке со входом.",
+      "Нет. Сейчас по @username можно подарить Premium на 3, 6 или 12 месяцев.",
   },
   {
     question: "Можно ли подарить анонимно?",
@@ -563,7 +563,7 @@ const enFaq = [
   {
     question: "Is there a 1-month gift option?",
     answer:
-      "Yes. Since September 2026 the monthly plan runs by username too, so it can be gifted — 45,000 UZS.",
+      "No. You can currently gift 3, 6 or 12 months of Premium using the recipient’s @username.",
   },
   {
     question: "Can the gift be anonymous?",
@@ -580,7 +580,7 @@ export const post: AeoPost = {
   category: "Premium",
   type: "howto",
   datePublished: "2026-06-13",
-  dateModified: "2026-10-23",
+  dateModified: "2026-12-19",
   keywords: [
     "telegram premium sovga qilish",
     "telegram premium username orqali",

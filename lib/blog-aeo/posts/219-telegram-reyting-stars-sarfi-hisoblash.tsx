@@ -87,7 +87,7 @@ function UzBody() {
         <li>6 oy — {som(premium(6), "uz")}</li>
         <li>12 oy — {som(premium(12), "uz")}</li>
       </ul>
-      <p>1 oylik tarif ham bor, narxi botda ko‘rsatiladi. Akkauntda faol Premium bo‘lsa, bot yangi buyurtma ochmaydi — muddat mavjud obuna ustiga qo‘shilmaydi. Tariflar <Link href="/premium">Premium sahifasida</Link>.</p>
+      <p>1 oylik tarif hozircha sotuvda yo‘q. Akkauntda faol Premium bo‘lsa, bot yangi buyurtma ochmaydi — muddat mavjud obuna ustiga qo‘shilmaydi. Tariflar <Link href="/premium">Premium sahifasida</Link>.</p>
       <h2 id="xato-xarid-va-refund-reytingdan">Xato xarid va refund: reytingdan nima ketadi?</h2>
       <Notice label={"Muhim"}>Stars xaridini qaytarsangiz, reyting kamayadi. Bu Telegram’ning texnik hujjatida to‘g‘ridan-to‘g‘ri yozilgan.</Notice>
       <p>Hujjatga ko‘ra, reyting daraja bilan ifodalanadi va manfiy bo‘lishi mumkin. Ma’lum chegaralarga yetganda daraja ko‘tariladi yoki pasayadi. Bitta refund necha ball olib ketishi va chegaralar qayerda turishi e’lon qilinmagan.</p>
@@ -238,7 +238,7 @@ function RuBody() {
         <li>6 месяцев — {som(premium(6), "ru")}</li>
         <li>12 месяцев — {som(premium(12), "ru")}</li>
       </ul>
-      <p>Есть и тариф на 1 месяц, цена указана в боте. Если на аккаунте уже активен Premium, бот не откроет новый заказ — срок не добавляется поверх действующей подписки. Тарифы — на <Link href="/premium">странице Premium</Link>.</p>
+      <p>Тариф на 1 месяц пока недоступен. Если на аккаунте уже активен Premium, бот не откроет новый заказ — срок не добавляется поверх действующей подписки. Тарифы — на <Link href="/premium">странице Premium</Link>.</p>
       <h2 id="xato-xarid-va-refund-reytingdan">Ошибочная покупка и возврат: что теряет рейтинг?</h2>
       <Notice label={"Важно"}>Если вернуть покупку Stars, рейтинг снизится. Это прямо написано в технической документации Telegram.</Notice>
       <p>По документации, рейтинг выражается уровнем и может быть отрицательным. При достижении определённых порогов уровень повышается или понижается. Сколько баллов забирает один возврат и где проходят пороги, не объявлено.</p>
@@ -389,7 +389,7 @@ function EnBody() {
         <li>6 months — {som(premium(6), "en")}</li>
         <li>12 months — {som(premium(12), "en")}</li>
       </ul>
-      <p>There’s also a 1-month plan; its price is shown in the bot. If the account already has active Premium, the bot won’t open a new order — the new period isn’t stacked on top of the current subscription. All plans are on the <Link href="/premium">Premium page</Link>.</p>
+      <p>The one-month plan is currently unavailable. If the account already has active Premium, the bot won’t open a new order — the new period isn’t stacked on top of the current subscription. All plans are on the <Link href="/premium">Premium page</Link>.</p>
       <h2 id="xato-xarid-va-refund-reytingdan">Mistaken purchases and refunds: what does the rating lose?</h2>
       <Notice label={"Important"}>If you refund a Stars purchase, your rating goes down. Telegram’s technical documentation says this directly.</Notice>
       <p>According to the docs, the rating is expressed as a level and can be negative. When certain thresholds are reached, you level up or level down. How many points a single refund costs, and where the thresholds sit, hasn’t been published.</p>
@@ -482,7 +482,7 @@ export const post: AeoPost = {
   category: "Stars",
   type: "howto",
   datePublished: "2026-11-09",
-  dateModified: "2026-11-09",
+  dateModified: "2026-12-19",
   keywords: ["telegram reytingi stars bilan oshadimi","telegram reyting qanday oshiriladi","telegram stars reyting","telegram profil reytingi","stars sarfi reyting","telegram reyting refund","telegram reyting qayta hisoblandi","рейтинг телеграм звезды","как повысить рейтинг в телеграм","рейтинг за потраченные звёзды","пересчитали рейтинг telegram","рефанд звёзд рейтинг"],
   howToSteps: [
     { name: "Ilovani yangilang", text: "eski versiyada nishon ko‘rinmasligi mumkin." },

@@ -114,7 +114,7 @@ function UzBody() {
         ]}
       />
       <p>Bu chegara nomlar soniga emas, siz yaratadigan ochiq chatlarga tegishli. Misol: portfelingizda o‘ndan ortiq nom bor va har biriga alohida kanal ochmoqchisiz. Premium’siz akkauntda bu reja o‘ninchi kanalda to‘xtaydi. Ko‘pincha bunga hojat yo‘q: nomlarni nofaol holda saqlab, xaridor chiqqanda bittasini umumiy vitrina kanaliga vaqtincha ulash yetarli. Bitim tugagach, nom xaridorga o‘tadi, kanal esa keyingi nom uchun bo‘shaydi.</p>
-      <p>Baribir ko‘proq ochiq kanal kerak bo‘lsa, Premium yordam beradi. Uni @StarsPaymee_bot orqali so‘mda olish mumkin: 3 oy — {som(premium(3), "uz")}, 6 oy — {som(premium(6), "uz")}, 12 oy — {som(premium(12), "uz")}. Narx barcha to‘lov usullarida bir xil, 1 oylik tarif narxini esa botda ko‘rasiz. To‘lash mumkin: Click, Payme, Uzum, Paynet yoki UzCard/HUMO kartaga o‘tkazma. Botga faqat @username kerak, parol yoki SMS kod so‘ralmaydi. Premium Telegram’ning sovg‘a mexanizmi orqali ulanadi.</p>
+      <p>Baribir ko‘proq ochiq kanal kerak bo‘lsa, Premium yordam beradi. Uni @StarsPaymee_bot orqali so‘mda olish mumkin: 3 oy — {som(premium(3), "uz")}, 6 oy — {som(premium(6), "uz")}, 12 oy — {som(premium(12), "uz")}. Narx barcha to‘lov usullarida bir xil. 1 oylik tarif hozircha sotuvda yo‘q. To‘lash mumkin: Click, Payme, Uzum, Paynet yoki UzCard/HUMO kartaga o‘tkazma. Botga faqat @username kerak, parol yoki SMS kod so‘ralmaydi. Premium Telegram’ning sovg‘a mexanizmi orqali ulanadi.</p>
       <p>Akkauntda faol Premium bo‘lsa, bot yangi buyurtma ochmaydi: muddat faol obuna ustiga qo‘shilmaydi. Tariflar haqida batafsil — <Link href="/premium">Premium sahifasida</Link>.</p>
       <h2 id="xaridor-nomni-botga-ulamoqchi-bolsa">Xaridor nomni botga ulamoqchi bo‘lsa</h2>
       <p><a href={"https://fragment.com/about"} target="_blank" rel="noopener noreferrer">Fragment ma’lumotiga</a> ko‘ra, kolleksion nomni botga biriktirish uchun uni bir martalik to‘lov bilan upgrade qilish kerak. Bu upgrade doimiy, orqaga qaytarib bo‘lmaydi.</p>
@@ -243,7 +243,7 @@ function RuBody() {
         ]}
       />
       <p>Этот лимит касается не количества имён, а публичных чатов, которые вы создаёте. Пример: в портфеле больше десяти имён, и под каждое вы хотите отдельный канал. На аккаунте без Premium план остановится на десятом канале. Чаще всего это и не нужно: храните имена неактивными, а когда появится покупатель, временно привяжите нужное к общему каналу-витрине. После сделки имя уходит покупателю, а канал освобождается под следующее.</p>
-      <p>Если публичных каналов всё же нужно больше, поможет Premium. Его можно оплатить в сумах через @StarsPaymee_bot: 3 месяца — {som(premium(3), "ru")}, 6 месяцев — {som(premium(6), "ru")}, 12 месяцев — {som(premium(12), "ru")}. Цена одинакова при любом способе оплаты, стоимость тарифа на 1 месяц смотрите в боте. Оплатить можно через Click, Payme, Uzum, Paynet или переводом на карту UzCard/HUMO. Боту нужен только @username — пароль и SMS-код не запрашиваются. Premium подключается через механизм подарков Telegram.</p>
+      <p>Если публичных каналов всё же нужно больше, поможет Premium. Его можно оплатить в сумах через @StarsPaymee_bot: 3 месяца — {som(premium(3), "ru")}, 6 месяцев — {som(premium(6), "ru")}, 12 месяцев — {som(premium(12), "ru")}. Цена одинакова при любом способе оплаты. Тариф на 1 месяц пока недоступен. Оплатить можно через Click, Payme, Uzum, Paynet или переводом на карту UzCard/HUMO. Боту нужен только @username — пароль и SMS-код не запрашиваются. Premium подключается через механизм подарков Telegram.</p>
       <p>Если на аккаунте уже есть активный Premium, бот новый заказ не откроет: срок не добавляется поверх действующей подписки. Подробнее о тарифах — на <Link href="/premium">странице Premium</Link>.</p>
       <h2 id="xaridor-nomni-botga-ulamoqchi-bolsa">Если покупатель хочет привязать имя к боту</h2>
       <p>По <a href={"https://fragment.com/about"} target="_blank" rel="noopener noreferrer">данным Fragment</a>, чтобы привязать коллекционное имя к боту, его нужно проапгрейдить за разовую плату. Этот апгрейд постоянный, отменить его нельзя.</p>
@@ -372,7 +372,7 @@ function EnBody() {
         ]}
       />
       <p>The limit counts the public chats you create, not the names you own. Here’s an example. Your portfolio has more than ten names and you want a separate channel for each. On an account without Premium, that plan stops at the tenth channel. Often you don’t need it anyway. Keep the names inactive, and when a buyer turns up, temporarily attach one to a shared showcase channel. After the deal, the name goes to the buyer and the channel is free for the next one.</p>
-      <p>If you still need more public channels, Premium helps. You can get it in soums through @StarsPaymee_bot: 3 months for {som(premium(3), "en")}, 6 months for {som(premium(6), "en")}, 12 months for {som(premium(12), "en")}. The price is the same with every payment method. The bot also shows the price of a 1-month plan. You can pay with Click, Payme, Uzum, Paynet or a UzCard/HUMO card transfer. The bot only needs your @username and never asks for a password or SMS code. Premium is activated through Telegram’s gift mechanism.</p>
+      <p>If you still need more public channels, Premium helps. You can get it in soums through @StarsPaymee_bot: 3 months for {som(premium(3), "en")}, 6 months for {som(premium(6), "en")}, 12 months for {som(premium(12), "en")}. The price is the same with every payment method. The one-month plan is currently unavailable. You can pay with Click, Payme, Uzum, Paynet or a UzCard/HUMO card transfer. The bot only needs your @username and never asks for a password or SMS code. Premium is activated through Telegram’s gift mechanism.</p>
       <p>If the account already has an active Premium subscription, the bot won’t open a new order, because the new period isn’t added on top of an active one. See the <Link href="/premium">Premium page</Link> for plan details.</p>
       <h2 id="xaridor-nomni-botga-ulamoqchi-bolsa">If the buyer wants to attach the name to a bot</h2>
       <p><a href={"https://fragment.com/about"} target="_blank" rel="noopener noreferrer">According to Fragment</a>, attaching a collectible name to a bot requires a one-time fee to upgrade it. The upgrade is permanent and can’t be undone.</p>
@@ -419,7 +419,7 @@ export const post: AeoPost = {
   category: "Telegram",
   type: "howto",
   datePublished: "2026-11-16",
-  dateModified: "2026-11-16",
+  dateModified: "2026-12-19",
   keywords: ["username flip qilish","telegram username limiti 20 ta","kolleksion username nechta biriktirish mumkin","fragment username qayta sotish","USERNAMES_ACTIVE_TOO_MUCH","username narxi oshadimi","флип юзернеймов телеграм","лимит юзернеймов 20","сколько юзернеймов можно привязать к каналу","перепродажа юзернеймов fragment","коллекционные юзернеймы лимит"],
   howToSteps: [
     { name: "Ro‘yxat tuzing", text: "Fragment’da qaysi nomlar hamyoningizda turganini va har biri qaysi chatga biriktirilganini yozib chiqing." },

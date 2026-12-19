@@ -6,7 +6,7 @@ import type { AeoPost } from "@/lib/blog-aeo/types";
 const SLUG = "telegram-premium-narxi-ozbekistonda-2026";
 
 /** Narx maqolasi oxirgi marta qachon tekshirilgani — matnda ochiq ko‘rsatiladi. */
-const PRICE_CHECKED = "2026-10-06";
+const PRICE_CHECKED = "2026-12-19";
 
 /**
  * Narx jadvali `lib/products.ts` dan hisoblanadi.
@@ -60,9 +60,7 @@ function PriceTable({ locale }: { locale: "uz" | "ru" | "en" }) {
 function UzAnswer() {
   return (
     <p>
-      O‘zbekistonda Telegram Premium narxi (StarsPaymee’da, so‘mda): <b>1 oy — 45 000</b>, <b>3 oy — 159 900</b>,{" "}
-      <b>6 oy — 216 000</b>, <b>12 oy — 388 000 so‘m</b> — to‘rtalasi ham username bilan, ~5 soniyada
-      avtomatik. To‘lov UzCard, HUMO, Click, Payme, Uzum yoki Paynet bilan; xorijiy karta shart emas.
+      StarsPaymee’da Telegram Premium narxlari. 3 oy — 159 900 so‘m, 6 oy — 216 000 so‘m, 12 oy — 388 000 so‘m. StarsPaymee’da 1 oylik Premium hozircha sotuvda yo‘q.
     </p>
   );
 }
@@ -77,10 +75,7 @@ function UzBody() {
       </p>
       <PriceTable locale="uz" />
       <p>
-        «Username bilan» oqimda akkauntga kirish kerak emas — Premium o‘rtacha 5 soniyada avtomatik faollashadi.
-        «Login orqali» esa rasmiy faollashtirish talab qiladigan alohida xizmat: u faqat nostandart holatlar uchun
-        qolgan va shartlari qo‘llab-quvvatlash orqali aniqlanadi. <b>1 oylik tarif ham username oqimida</b> —
-        2026-yil sentabridan beri.
+        O‘zingiz yoki sovg‘a oluvchi uchun @username kiriting. Akkaunt paroli va SMS-kod so‘ralmaydi.
       </p>
 
       <InlineCta text="Muddatni tanlang va so‘mda to‘lang." product={{ kind: "premium", months: 12 }} />
@@ -88,11 +83,7 @@ function UzBody() {
       <h2 id="oyiga">Oyiga hisoblaganda qaysi biri arzon?</h2>
       <KeyFacts label="Oyiga tushadigan summa">
         <li>
-          <b>1 oy</b> — 45 000 so‘m, ya’ni oyiga 45 000.
-        </li>
-        <li>
-          <b>3 oy</b> — 159 900 so‘m, ya’ni oyiga ~53 300. Bu 1 oylikdan qimmatroq: qisqa muddatga majburiyatsiz
-          variant sifatida tanlanadi.
+          3 oy uchun 159 900 so‘m to‘laysiz. Bu oyiga 53 300 so‘mga teng.
         </li>
         <li>
           <b>6 oy</b> — 216 000 so‘m, oyiga ~36 000. Narx va muddat muvozanati.
@@ -102,9 +93,7 @@ function UzBody() {
         </li>
       </KeyFacts>
       <p>
-        Demak «muddat uzaysa doim arzon» degani noto‘g‘ri bo‘lardi: eng tejamkori — 12 oylik, u 1 oylikka nisbatan
-        oyiga taxminan <b>28% arzon</b> (32 300 vs 45 000). 6 oylik ~20% arzon. 3 oylik esa oyiga hisoblaganda
-        1 oylikdan qimmat — uni faqat aniq uch oy kerak bo‘lganda olish mantiqiy.
+        Yillik tarifda oyiga taxminan 32 333 so‘m sarflaysiz. Masalan, ikkita 6 oylik obuna jami 432 000 so‘m turadi. 12 oylik tarifni birdan olsangiz, 44 000 so‘m tejaysiz.
       </p>
 
       <h2 id="tolov">To‘lov usullari: Visa ham, karta ham shart emas</h2>
@@ -152,7 +141,7 @@ function UzBody() {
       <h2 id="qaysi">Qaysi paketni tanlash kerak?</h2>
       <KeyFacts label="Tavsiya">
         <li>
-          <b>Sinab ko‘rmoqchi bo‘lsangiz</b> — 1 oylik: eng kam summa va oyiga eng past majburiyat.
+          <b>Eng kam to‘lov</b> — 3 oy uchun 159 900 so‘m.
         </li>
         <li>
           <b>Doimiy foydalansangiz</b> — 12 oylik eng tejamkor.
@@ -183,9 +172,7 @@ function UzBody() {
 function RuAnswer() {
   return (
     <p>
-      Цена Telegram Premium в Узбекистане (в StarsPaymee, в сумах): <b>1 мес — 45 000</b>, <b>3 мес — 159 900</b>,{" "}
-      <b>6 мес — 216 000</b>, <b>12 мес — 388 000 сум</b> — все четыре по username, активация ~5 секунд.
-      Оплата UzCard, HUMO, Click, Payme, Uzum или Paynet; иностранная карта не нужна.
+      Цены на Telegram Premium в StarsPaymee. 3 месяца — 159 900 сум, 6 месяцев — 216 000 сум, 12 месяцев — 388 000 сум. Подписка на 1 месяц в StarsPaymee пока недоступна.
     </p>
   );
 }
@@ -200,9 +187,7 @@ function RuBody() {
       </p>
       <PriceTable locale="ru" />
       <p>
-        В сценарии «по username» вход в аккаунт не нужен — Premium активируется автоматически в среднем за 10
-        секунд. Сценарий «через логин» — отдельная услуга с официальной активацией, и{" "}
-        <b>месячный тариф есть только в нём</b>.
+        Укажите свой @username или имя пользователя получателя. Пароль и код из СМС не нужны.
       </p>
 
       <InlineCta text="Выберите срок и оплатите в сумах." product={{ kind: "premium", months: 12 }} />
@@ -210,11 +195,7 @@ function RuBody() {
       <h2 id="oyiga">Что выгоднее в пересчёте на месяц?</h2>
       <KeyFacts label="Стоимость месяца">
         <li>
-          <b>1 месяц</b> — 45 000 сум, то есть 45 000 в месяц.
-        </li>
-        <li>
-          <b>3 месяца</b> — 159 900 сум, то есть около 53 300 в месяц. Это дороже месячного тарифа: вариант для
-          короткого срока без обязательств.
+          3 месяца стоят 159 900 сум. Это 53 300 сум в месяц.
         </li>
         <li>
           <b>6 месяцев</b> — 216 000 сум, около 36 000 в месяц. Баланс цены и срока.
@@ -224,10 +205,7 @@ function RuBody() {
         </li>
       </KeyFacts>
       <p>
-        Значит, утверждение «чем дольше, тем всегда дешевле» было бы неверным: самый выгодный — годовой тариф, он
-        примерно на <b>28% дешевле</b> месячного в пересчёте на месяц (32 300 против 45 000). Полугодовой дешевле
-        примерно на 20%. А трёхмесячный в пересчёте на месяц дороже месячного — его берут, когда нужны именно три
-        месяца.
+        Годовая подписка обходится примерно в 32 333 сум в месяц. Две подписки на полгода стоят 432 000 сум. Если оплатить год сразу, вы сэкономите 44 000 сум.
       </p>
 
       <h2 id="tolov">Способы оплаты: ни Visa, ни даже карты</h2>
@@ -275,7 +253,7 @@ function RuBody() {
       <h2 id="qaysi">Какой пакет выбрать?</h2>
       <KeyFacts label="Рекомендация">
         <li>
-          <b>Хотите попробовать</b> — 1 месяц по username.
+          <b>Минимальная сумма покупки</b> — 159 900 сум за 3 месяца.
         </li>
         <li>
           <b>Пользуетесь постоянно</b> — 12 месяцев выгоднее всего.
@@ -306,10 +284,7 @@ function RuBody() {
 function EnAnswer() {
   return (
     <p>
-      Telegram Premium pricing in Uzbekistan (at StarsPaymee, in so‘m): <b>1 month — 45,000</b>,{" "}
-      <b>3 months — 159,900</b>, <b>6 months — 216,000</b>, <b>12 months — 388,000 UZS</b> — all four by
-      username, activated automatically in about 5 seconds. Payment goes through UzCard, HUMO, Click, Payme,
-      Uzum or Paynet; no foreign card is needed.
+      Telegram Premium prices at StarsPaymee. 3 months cost 159,900 UZS, 6 months cost 216,000 UZS and 12 months cost 388,000 UZS. StarsPaymee doesn’t currently offer a one-month plan.
     </p>
   );
 }
@@ -324,9 +299,7 @@ function EnBody() {
       </p>
       <PriceTable locale="en" />
       <p>
-        The “by username” flow needs no account sign-in — Premium activates automatically in around 5 seconds. The
-        “through sign-in” flow is a separate service with an official activation, and{" "}
-        <b>the monthly plan exists only there</b>.
+        Enter your @username or the recipient’s. You won’t need a password or an SMS code.
       </p>
 
       <InlineCta text="Pick a term and pay in so‘m." product={{ kind: "premium", months: 12 }} />
@@ -334,11 +307,7 @@ function EnBody() {
       <h2 id="oyiga">Which works out cheaper per month?</h2>
       <KeyFacts label="Cost per month">
         <li>
-          <b>1 month</b> — 45,000 UZS, i.e. 45,000 per month.
-        </li>
-        <li>
-          <b>3 months</b> — 159,900 UZS, i.e. about 53,300 per month. That is more than the monthly plan: it suits a
-          short term with no commitment.
+          Three months cost 159,900 UZS, or 53,300 UZS per month.
         </li>
         <li>
           <b>6 months</b> — 216,000 UZS, about 36,000 per month. The balance of price and term.
@@ -348,9 +317,7 @@ function EnBody() {
         </li>
       </KeyFacts>
       <p>
-        So “longer is always cheaper” would be wrong: the best value is the yearly plan, about <b>28% cheaper</b> per
-        month than the monthly one (32,300 vs 45,000). Six months is about 20% cheaper. Three months actually costs
-        more per month than the monthly plan — take it when you specifically need three months.
+        The annual plan averages about 32,333 UZS per month. Two six-month subscriptions would cost 432,000 UZS in total. Paying for a year upfront saves 44,000 UZS.
       </p>
 
       <h2 id="tolov">Payment methods: no Visa, and not even a card</h2>
@@ -397,7 +364,7 @@ function EnBody() {
       <h2 id="qaysi">Which pack should you pick?</h2>
       <KeyFacts label="Recommendation">
         <li>
-          <b>Just trying it</b> — 1 month by username.
+          <b>Lowest upfront cost</b> — 159,900 UZS for 3 months.
         </li>
         <li>
           <b>Using it permanently</b> — 12 months is the best value.
@@ -432,8 +399,8 @@ const uzFaq = [
   },
   { question: "Qaysi muddat oyiga eng arzon?", answer: "Username oqimida 12 oylik — oyiga ~32 300 so‘m." },
   {
-    question: "Nega 1 oylik username oqimida yo‘q?",
-    answer: "Endi bor. 2026-yil sentabridan 1 oylik ham username oqimida — 45 000 so‘m.",
+    question: "1 oylik Premium olish mumkinmi?",
+    answer: "StarsPaymee’da 1 oylik Premium hozircha sotuvda yo‘q. Eng qisqa tarif 3 oyga 159 900 so‘m.",
   },
   {
     question: "Narxlar qachon oxirgi marta tekshirilgan?",
@@ -458,9 +425,8 @@ const ruFaq = [
   },
   { question: "Какой срок выгоднее в месяц?", answer: "В потоке по username — 12 месяцев, около 32 300 сум в месяц." },
   {
-    question: "Почему месячного тарифа нет по username?",
-    answer:
-      "Месячный тариф оформляется в потоке со входом, где требуется официальная активация; по username минимум 3 месяца.",
+    question: "Можно ли купить Premium на 1 месяц?",
+    answer: "Подписка на 1 месяц в StarsPaymee пока недоступна. Минимальный срок — 3 месяца за 159 900 сум.",
   },
   {
     question: "Когда цены сверялись в последний раз?",
@@ -485,9 +451,8 @@ const enFaq = [
   },
   { question: "Which term is cheapest per month?", answer: "In the username flow, 12 months — about 32,300 UZS a month." },
   {
-    question: "Why is there no monthly plan by username?",
-    answer:
-      "It is available now. Since September 2026 the monthly plan runs by username too — 45,000 UZS.",
+    question: "Can I buy Premium for one month?",
+    answer: "StarsPaymee doesn’t currently offer a one-month plan. The shortest subscription costs 159,900 UZS for 3 months.",
   },
   {
     question: "When were the prices last verified?",
@@ -526,10 +491,10 @@ export const post: AeoPost = {
     uz: {
       title: "Telegram Premium narxi O‘zbekistonda (2026)",
       excerpt:
-        "Barcha amaldagi tariflar bir joyda: 1, 3, 6 va 12 oy — hammasi username orqali, oyiga tushadigan hisob va oxirgi tekshirilgan sana.",
+        "Barcha amaldagi tariflar bir joyda: 3, 6 va 12 oy — hammasi username orqali, oyiga tushadigan hisob va oxirgi tekshirilgan sana.",
       metaTitle: "Telegram Premium narxi O‘zbekistonda — 2026",
       metaDescription:
-        "Telegram Premium narxi O‘zbekistonda: 1 oy 45 000, 3 oy 159 900, 6 oy 216 000, 12 oy 388 000 so‘m. Oyiga hisob va to‘lov usullari.",
+        "Telegram Premium narxi O‘zbekistonda: 3 oy 159 900, 6 oy 216 000, 12 oy 388 000 so‘m. Oyiga hisob va to‘lov usullari.",
       answerTitle: "Qisqa javob",
       Answer: UzAnswer,
       Body: UzBody,
@@ -540,10 +505,10 @@ export const post: AeoPost = {
     ru: {
       title: "Цена Telegram Premium в Узбекистане (2026)",
       excerpt:
-        "Все действующие тарифы в одном месте: 1, 3, 6 и 12 месяцев по username, стоимость месяца и дата последней сверки.",
+        "Все действующие тарифы в одном месте: 3, 6 и 12 месяцев по username, стоимость месяца и дата последней сверки.",
       metaTitle: "Цена Telegram Premium в Узбекистане — 2026",
       metaDescription:
-        "Цена Telegram Premium в Узбекистане: 1 мес 45 000, 3 мес 159 900, 6 мес 216 000, 12 мес 388 000 сум — все по username. Стоимость месяца и способы оплаты.",
+        "Цена Telegram Premium в Узбекистане: 3 мес 159 900, 6 мес 216 000, 12 мес 388 000 сум — все по username. Стоимость месяца и способы оплаты.",
       answerTitle: "Краткий ответ",
       Answer: RuAnswer,
       Body: RuBody,
@@ -554,10 +519,10 @@ export const post: AeoPost = {
     en: {
       title: "Telegram Premium pricing in Uzbekistan (2026)",
       excerpt:
-        "Every current plan in one place: 1, 3, 6 and 12 months by username, the cost per month and the last verification date.",
+        "Every current plan in one place: 3, 6 and 12 months by username, the cost per month and the last verification date.",
       metaTitle: "Telegram Premium pricing in Uzbekistan — 2026",
       metaDescription:
-        "Telegram Premium prices in Uzbekistan: 1 month 45,000, 3 months 159,900, 6 months 216,000, 12 months 388,000 UZS — all by username. Monthly cost and payment methods.",
+        "Telegram Premium prices in Uzbekistan: 3 months 159,900, 6 months 216,000, 12 months 388,000 UZS — all by username. Monthly cost and payment methods.",
       answerTitle: "Short answer",
       Answer: EnAnswer,
       Body: EnBody,

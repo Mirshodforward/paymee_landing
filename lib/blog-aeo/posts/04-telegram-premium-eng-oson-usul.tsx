@@ -1,6 +1,5 @@
 import { Link } from "@/i18n/navigation";
 import {
-  CompareTable,
   InfoCard,
   InfoGrid,
   InlineCta,
@@ -9,76 +8,17 @@ import {
   Step,
   Steps,
   Toc,
-  Yes,
 } from "@/components/blog/aeo-blocks";
 import { PremiumPlanBoard } from "@/components/blog/premium-plan-board";
 import type { AeoPost } from "@/lib/blog-aeo/types";
 
 const SLUG = "telegram-premium-eng-oson-usul";
 
-/** Ikki oqim — uchala tilda bir xil ustunlar. */
-function FlowCompare({ locale }: { locale: "uz" | "ru" | "en" }) {
-  const copy = {
-    uz: {
-      headers: ["Xususiyat", "Username orqali", "Login orqali"],
-      rows: [
-        ["Akkauntga kirish", "no", "Rasmiy login"],
-        ["Parol / SMS-kod", "yes", "Kirish zarur"],
-        ["Kerakli ma’lumot", "Faqat @username", "Rasmiy kirish"],
-        ["Faollashish", "~5 soniya, avtomatik", "Operator orqali"],
-        ["Muddatlar", "3, 6, 12 oy", "1 oy, 1 yil"],
-        ["Kimga mos", "Ko‘pchilikka", "1 oylik yoki maxsus holatlarga"],
-      ],
-      yes: "So‘ralmaydi",
-      no: "Kerak emas",
-    },
-    ru: {
-      headers: ["Свойство", "По username", "Через логин"],
-      rows: [
-        ["Вход в аккаунт", "no", "Официальный логин"],
-        ["Пароль / SMS-код", "yes", "Нужен вход"],
-        ["Что нужно", "Только @username", "Официальный вход"],
-        ["Активация", "~5 секунд, авто", "Через оператора"],
-        ["Сроки", "3, 6, 12 месяцев", "1 месяц, 1 год"],
-        ["Кому подходит", "Большинству", "Для 1 месяца или особых случаев"],
-      ],
-      yes: "Не запрашивается",
-      no: "Не нужен",
-    },
-    en: {
-      headers: ["Property", "By username", "Through sign-in"],
-      rows: [
-        ["Account sign-in", "no", "An official login"],
-        ["Password / SMS code", "yes", "Sign-in required"],
-        ["What is needed", "Only an @username", "An official sign-in"],
-        ["Activation", "~5 seconds, automatic", "Handled by an operator"],
-        ["Terms", "3, 6, 12 months", "1 month, 1 year"],
-        ["Who it suits", "Most people", "The 1-month plan or special cases"],
-      ],
-      yes: "Not requested",
-      no: "Not needed",
-    },
-  }[locale];
-
-  return (
-    <CompareTable
-      headers={copy.headers}
-      rows={copy.rows.map(([label, username, login]) => [
-        <strong key="l">{label}</strong>,
-        username === "no" ? <Yes key="a">{copy.no}</Yes> : username === "yes" ? <Yes key="a">{copy.yes}</Yes> : username,
-        login,
-      ])}
-    />
-  );
-}
-
 /* ---------------- UZ ---------------- */
 function UzAnswer() {
   return (
     <p>
-      Telegram Premium’ni eng oson olish — <b>@StarsPaymee_bot</b> orqali <b>username oqimida</b>: akkauntga kirish,
-      parol yoki SMS-kod kerak emas, faqat @username yetarli va Premium o‘rtacha 5 soniyada faollashadi. To‘lov
-      so‘mda — UzCard, HUMO, Click, Payme, Uzum yoki Paynet. Muddatlar: 1, 3, 6 va 12 oy — hammasi username orqali.
+      @StarsPaymee_bot orqali do‘konni oching. 3, 6 yoki 12 oylik Premium tarifini tanlang, @username kiriting va UzCard yoki HUMO bilan to‘lang. StarsPaymee’da 1 oylik Premium hozircha sotuvda yo‘q. Eng qisqa tarif 3 oyga 159 900 so‘m.
     </p>
   );
 }
@@ -90,7 +30,7 @@ function UzBody() {
         label="Mundarija"
         items={[
           { href: "#muammo", label: "Nega rasmiy yo‘l ishlamaydi" },
-          { href: "#oqim", label: "Ikki oqim: username va login" },
+          { href: "#oqim", label: "Username orqali qanday olinadi?" },
           { href: "#narx", label: "Tariflar va narxlar" },
           { href: "#tolov", label: "To‘lov usullari va qadamlari" },
           { href: "#bosqichlar", label: "Bosqichma-bosqich xarid" },
@@ -110,19 +50,14 @@ function UzBody() {
         mahalliy to‘lovni qabul qiladigan oqim eng qisqa yechim bo‘lib qoladi.
       </p>
 
-      <h2 id="oqim">Ikki oqim: username va login</h2>
-      <p>StarsPaymee Premium’ni ikki yo‘l bilan beradi — ehtiyojingizga qarab tanlaysiz:</p>
-      <FlowCompare locale="uz" />
+      <h2 id="oqim">Username orqali qanday olinadi?</h2>
       <p>
-        Aksar foydalanuvchi uchun <b>username orqali</b> oqim eng qulay va xavfsiz: hech qanday maxfiy ma’lumot
-        bermaysiz. 2026-yil sentabridan boshlab <b>1 oylik tarif ham shu oqimda</b>; eng qisqa muddat
-        3 oy. Batafsil:{" "}
-        <Link href="/blog/ozbekistonda-oylik-premium-uza-humo">1 oylik Premium haqida alohida maqola</Link>.
+        O‘zingiz yoki sovg‘a oluvchi uchun @username kiriting. Akkaunt paroli va SMS-kod so‘ralmaydi. StarsPaymee’da 1 oylik Premium hozircha sotuvda yo‘q. Eng qisqa tarif 3 oyga 159 900 so‘m.{" "}
+        <Link href="/blog/ozbekistonda-oylik-premium-uza-humo">1 oylik Premium bo‘yicha savollar</Link>.
       </p>
 
       <h2 id="narx">Tariflar va narxlar</h2>
       <PremiumPlanBoard locale="uz" flow="username" />
-      <PremiumPlanBoard locale="uz" flow="login" />
       <p>
         12 oylik paket oyiga hisoblaganda eng tejamkor variant. Narxlar bo‘yicha to‘liq tahlil —{" "}
         <Link href="/blog/telegram-premium-narxi-ozbekistonda-2026">Premium narxi O‘zbekistonda</Link>.
@@ -285,10 +220,7 @@ function UzBody() {
 function RuAnswer() {
   return (
     <p>
-      Самый простой способ оформить Telegram Premium — через <b>@StarsPaymee_bot</b> в потоке <b>по username</b>:
-      вход в аккаунт, пароль или SMS не нужны, достаточно @username, и Premium активируется в среднем за 5 секунд.
-      Оплата в сумах — UzCard, HUMO, Click, Payme, Uzum или Paynet. Сроки: 3, 6 и 12 месяцев; месячный — в отдельном
-      потоке со входом.
+      Откройте магазин через @StarsPaymee_bot. Выберите Premium на 3, 6 или 12 месяцев, укажите @username и оплатите картой UzCard или HUMO. Подписка на 1 месяц в StarsPaymee пока недоступна. Минимальный срок — 3 месяца за 159 900 сум.
     </p>
   );
 }
@@ -300,7 +232,7 @@ function RuBody() {
         label="Содержание"
         items={[
           { href: "#muammo", label: "Почему официальный путь не работает" },
-          { href: "#oqim", label: "Два потока: username и логин" },
+          { href: "#oqim", label: "Как оформить подписку по username?" },
           { href: "#narx", label: "Тарифы и цены" },
           { href: "#tolov", label: "Способы и шаги оплаты" },
           { href: "#bosqichlar", label: "Пошаговая покупка" },
@@ -320,19 +252,14 @@ function RuBody() {
         оказывается самым коротким решением.
       </p>
 
-      <h2 id="oqim">Два потока: username и логин</h2>
-      <p>StarsPaymee выдаёт Premium двумя способами — выбираете по потребности:</p>
-      <FlowCompare locale="ru" />
+      <h2 id="oqim">Как оформить подписку по username?</h2>
       <p>
-        Для большинства поток <b>по username</b> удобнее и безопаснее: вы не передаёте секретные данные. Важный
-        момент — <b>с сентября 2026 года месячный тариф тоже здесь</b>; минимальный срок 1
-        месяца. Подробнее:{" "}
-        <Link href="/blog/ozbekistonda-oylik-premium-uza-humo">отдельная статья о месячном Premium</Link>.
+        Укажите свой @username или имя пользователя получателя. Пароль и код из СМС не нужны. Подписка на 1 месяц в StarsPaymee пока недоступна. Минимальный срок — 3 месяца за 159 900 сум.{" "}
+        <Link href="/blog/ozbekistonda-oylik-premium-uza-humo">Вопросы о подписке на месяц</Link>.
       </p>
 
       <h2 id="narx">Тарифы и цены</h2>
       <PremiumPlanBoard locale="ru" flow="username" />
-      <PremiumPlanBoard locale="ru" flow="login" />
       <p>
         Годовой пакет в пересчёте на месяц — самый выгодный. Полный разбор цен —{" "}
         <Link href="/blog/telegram-premium-narxi-ozbekistonda-2026">цена Premium в Узбекистане</Link>.
@@ -491,10 +418,7 @@ function RuBody() {
 function EnAnswer() {
   return (
     <p>
-      The easiest way to get Telegram Premium is <b>@StarsPaymee_bot</b> in the <b>username flow</b>: no account
-      sign-in, no password and no SMS code — an @username is enough, and Premium activates in about 5 seconds.
-      Payment is in so‘m via UzCard, HUMO, Click, Payme, Uzum or Paynet. Terms are 3, 6 and 12 months; the 1-month plan
-      lives in a separate sign-in flow.
+      Open the store through @StarsPaymee_bot. Choose 3, 6 or 12 months of Premium, enter the recipient’s @username and pay with UzCard or HUMO. StarsPaymee doesn’t currently offer a one-month plan. The shortest subscription costs 159,900 UZS for 3 months.
     </p>
   );
 }
@@ -506,7 +430,7 @@ function EnBody() {
         label="Contents"
         items={[
           { href: "#muammo", label: "Why the official route fails" },
-          { href: "#oqim", label: "Two flows: username and sign-in" },
+          { href: "#oqim", label: "How do I order by username?" },
           { href: "#narx", label: "Plans and prices" },
           { href: "#tolov", label: "Payment methods and steps" },
           { href: "#bosqichlar", label: "Buying step by step" },
@@ -526,19 +450,14 @@ function EnBody() {
         accepts local payment ends up being the shortest path.
       </p>
 
-      <h2 id="oqim">Two flows: username and sign-in</h2>
-      <p>StarsPaymee delivers Premium in two ways — pick whichever fits:</p>
-      <FlowCompare locale="en" />
+      <h2 id="oqim">How do I order by username?</h2>
       <p>
-        For most people the <b>username flow</b> is both easier and safer: no secret data changes hands. One
-        important detail — <b>since September 2026 the monthly plan is here too</b>; in the username flow the
-        shortest term is 3 months. More on that:{" "}
-        <Link href="/blog/ozbekistonda-oylik-premium-uza-humo">the dedicated article on monthly Premium</Link>.
+        Enter your @username or the recipient’s. You won’t need a password or an SMS code. StarsPaymee doesn’t currently offer a one-month plan. The shortest subscription costs 159,900 UZS for 3 months.{" "}
+        <Link href="/blog/ozbekistonda-oylik-premium-uza-humo">Questions about one-month Premium</Link>.
       </p>
 
       <h2 id="narx">Plans and prices</h2>
       <PremiumPlanBoard locale="en" flow="username" />
-      <PremiumPlanBoard locale="en" flow="login" />
       <p>
         The 12-month pack is the cheapest per month. For the full price breakdown, see{" "}
         <Link href="/blog/telegram-premium-narxi-ozbekistonda-2026">Premium pricing in Uzbekistan</Link>.
@@ -695,7 +614,7 @@ const uzFaq = [
   {
     question: "Premium uchun akkauntimga kirish kerakmi?",
     answer:
-      "Username orqali oqimda yo‘q — faqat @username yetarli. Parol, SMS-kod yoki 2FA so‘ralmaydi. Login oqimi alohida xizmat sifatida mavjud.",
+      "Yo‘q. Faqat @username yetarli. Parol, SMS-kod yoki 2FA so‘ralmaydi.",
   },
   {
     question: "Premium qancha vaqtda faollashadi?",
@@ -707,9 +626,8 @@ const uzFaq = [
       "Username orqali: 3 oy — 159 900, 6 oy — 216 000, 12 oy — 388 000 so‘m. Barcha muddat username orqali, parolsiz.",
   },
   {
-    question: "Nega 1 oylik tarif username oqimida yo‘q?",
-    answer:
-      "Endi bor. 2026-yil sentabridan 1 oylik ham username oqimida — 45 000 so‘m, parolsiz.",
+    question: "1 oylik Premium olish mumkinmi?",
+    answer: "StarsPaymee’da 1 oylik Premium hozircha sotuvda yo‘q. Eng qisqa tarif 3 oyga 159 900 so‘m.",
   },
   {
     question: "Qaysi to‘lov usullari qabul qilinadi?",
@@ -745,7 +663,7 @@ const ruFaq = [
   {
     question: "Нужен ли вход в аккаунт для Premium?",
     answer:
-      "В потоке по username — нет, достаточно @username. Пароль, SMS-код или 2FA не запрашиваются. Поток через логин доступен как отдельная услуга.",
+      "Нет. Достаточно указать @username. Пароль и коды подтверждения не нужны.",
   },
   {
     question: "За сколько активируется Premium?",
@@ -757,9 +675,8 @@ const ruFaq = [
       "По username: 3 мес — 159 900, 6 мес — 216 000, 12 мес — 388 000 сум. Все сроки — по username, без пароля.",
   },
   {
-    question: "Почему тарифа на 1 месяц нет в потоке по username?",
-    answer:
-      "Месячный тариф выдаётся только в потоке со входом — это отдельная услуга с официальной активацией. В потоке по username минимальный срок 3 месяца.",
+    question: "Можно ли купить Premium на 1 месяц?",
+    answer: "Подписка на 1 месяц в StarsPaymee пока недоступна. Минимальный срок — 3 месяца за 159 900 сум.",
   },
   {
     question: "Какие способы оплаты принимаются?",
@@ -795,7 +712,7 @@ const enFaq = [
   {
     question: "Do I need to sign in to my account for Premium?",
     answer:
-      "Not in the username flow — an @username is enough. No password, SMS code or 2FA is requested. The sign-in flow exists as a separate service.",
+      "No. All you need is the recipient’s @username. You won’t be asked for a password or a verification code.",
   },
   {
     question: "How fast does Premium activate?",
@@ -807,9 +724,8 @@ const enFaq = [
       "By username: 3 months — 159,900, 6 months — 216,000, 12 months — 388,000 UZS. Every term goes by username, with no password.",
   },
   {
-    question: "Why is the 1-month plan missing from the username flow?",
-    answer:
-      "It is there now. Since September 2026 the monthly plan runs by username too — 45,000 UZS, no password.",
+    question: "Can I buy Premium for one month?",
+    answer: "StarsPaymee doesn’t currently offer a one-month plan. The shortest subscription costs 159,900 UZS for 3 months.",
   },
   {
     question: "Which payment methods are accepted?",
@@ -846,7 +762,7 @@ export const post: AeoPost = {
   category: "Premium",
   type: "howto",
   datePublished: "2026-06-22",
-  dateModified: "2026-10-06",
+  dateModified: "2026-12-19",
   keywords: [
     "telegram premium olish",
     "telegram premium uzbekistan",
@@ -877,7 +793,7 @@ export const post: AeoPost = {
     uz: {
       title: "Telegram Premium sotib olishning eng oson usuli (2026)",
       excerpt:
-        "Premium xaridining to‘liq qo‘llanmasi: username va login oqimlari farqi, tariflar, to‘lov qadamlari hamda faollashuvni tekshirishning uchta usuli.",
+        "Premium xaridi uchun @username va muddatni qanday tanlash, so‘mda to‘lash va obunani tekshirish bo‘yicha qo‘llanma.",
       metaTitle: "Telegram Premium sotib olishning eng oson usuli — 2026",
       metaDescription:
         "Telegram Premium’ni O‘zbekistonda eng oson olish: username oqimi, parol kerak emas, so‘mda to‘lov, to‘lov qadamlari va faollashuvni tekshirish.",
@@ -891,7 +807,7 @@ export const post: AeoPost = {
     ru: {
       title: "Самый простой способ купить Telegram Premium (2026)",
       excerpt:
-        "Полное руководство по покупке Premium: разница потоков username и логина, тарифы, шаги оплаты и три способа проверить активацию.",
+        "Как выбрать срок, проверить @username, оплатить Premium в сумах и убедиться, что подписка активна.",
       metaTitle: "Самый простой способ купить Telegram Premium — 2026",
       metaDescription:
         "Как проще всего оформить Telegram Premium в Узбекистане: поток по username, без пароля, оплата в сумах, шаги платежа и проверка активации.",
@@ -905,7 +821,7 @@ export const post: AeoPost = {
     en: {
       title: "The easiest way to buy Telegram Premium (2026)",
       excerpt:
-        "The complete Premium buying guide: how the username and sign-in flows differ, the plans, the payment steps and three ways to verify activation.",
+        "Choose a Premium term, check the recipient’s @username, pay in UZS and verify activation.",
       metaTitle: "The easiest way to buy Telegram Premium — 2026",
       metaDescription:
         "The easiest way to get Telegram Premium in Uzbekistan: the username flow, no password, payment in so‘m, the payment steps and verifying activation.",
