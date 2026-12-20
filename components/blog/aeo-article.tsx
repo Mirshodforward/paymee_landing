@@ -6,8 +6,10 @@ import { AnswerBox, BlogFaq } from "@/components/blog/aeo-blocks";
 import { BlogCover } from "@/components/blog/blog-cover";
 import { ArrowIcon, TelegramIcon } from "@/components/v2/icons";
 import { getSiteUrl, siteConfig } from "@/lib/site";
-import { botDeepLink } from "@/lib/telegram-deeplink";
-import type { AeoPost, AeoUiLocale } from "@/lib/blog-aeo/types";
+import { articleContext, articleOffer } from "@/lib/blog/article-offer";
+import { ArticleScope } from "./inline-offer";
+import type { RegisteredPost } from "@/lib/blog-aeo";
+import type { AeoUiLocale } from "@/lib/blog-aeo/types";
 import { resolveAeoContent } from "@/lib/blog-aeo/types";
 import { getAeoUi } from "@/lib/blog-aeo/ui";
 import type { BlogCategory } from "@/lib/blog-posts";
@@ -23,7 +25,7 @@ export async function AeoArticle({
   locale,
   related,
 }: {
-  post: AeoPost;
+  post: RegisteredPost;
   locale: string;
   related: RelatedItem[];
 }) {
@@ -32,7 +34,8 @@ export async function AeoArticle({
   const labels = getAeoUi(ui);
   const base = getSiteUrl();
   const url = `${base}/${locale}/blog/${post.slug}`;
-  const botUrl = botDeepLink({ page: "blog", placement: "article" });
+  const ctx = { ...articleContext(post, ui), usePostCopy: !post.legacyCopy };
+  const offer = articleOffer(ctx, "end");
   const tc = await getTranslations("categories");
 
   const Body = c.Body;
@@ -160,7 +163,7 @@ export async function AeoArticle({
         </div>
 
         <div className="prose-v2 rv" style={{ marginTop: 30 }}>
-          <Body />
+          <ArticleScope value={ctx}><Body /></ArticleScope>
         </div>
 
         <BlogFaq heading={labels.faqHeading} items={c.faq} />
@@ -176,18 +179,18 @@ export async function AeoArticle({
           }}
         >
           <h2 className="h3" style={{ fontFamily: "var(--disp)", fontWeight: 700, fontSize: 21 }}>
-            {c.ctaHeading}
+            {ctx.usePostCopy ? c.ctaHeading : offer.heading}
           </h2>
-          <p style={{ marginTop: 8, color: "var(--muted)", fontSize: 14.5 }}>{c.ctaBody}</p>
+          <p style={{ marginTop: 8, color: "var(--muted)", fontSize: 14.5 }}>{ctx.usePostCopy ? c.ctaBody : offer.detail}</p>
           <a
-            className="btn btn-grad mag"
-            data-cta="article" href={botUrl}
+            className="btn btn-grad mag article-action"
+            data-cta="article" data-position="end" href={offer.href}
             target="_blank"
             rel="noopener noreferrer"
             style={{ marginTop: 20 }}
           >
             <TelegramIcon />
-            {labels.openBot}
+            {offer.label}
           </a>
         </section>
 

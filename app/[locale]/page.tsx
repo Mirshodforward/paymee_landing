@@ -27,7 +27,7 @@ import { GEMPAY_URL, TELEGRAM_API_BOT_URL, getTelegramSupportUrl, siteConfig } f
 import { getFeaturedSummaries } from "@/lib/blog/all";
 import { formatStatNumber, getLandingStats } from "@/lib/live-stats";
 import { GAMES } from "@/lib/games";
-import { botDeepLink } from "@/lib/telegram-deeplink";
+import { botDeepLink, type DeepLinkPlacement, type DeepLinkProduct } from "@/lib/telegram-deeplink";
 import {
   PREMIUM_LOGIN_PLANS,
   PREMIUM_PLANS,
@@ -60,7 +60,7 @@ export default async function HomePage({ params }: PageProps) {
   const tc = await getTranslations("categories");
   // Har bir CTA o‘z manbasini olib boradi — bot foydalanuvchi qaysi bo‘limdan
   // kelganini biladi va mahsulotni oldindan tanlab qo‘yadi.
-  const link = (placement: Parameters<typeof botDeepLink>[0]["placement"], product?: Parameters<typeof botDeepLink>[0]["product"]) =>
+  const link = (placement: DeepLinkPlacement, product?: DeepLinkProduct) =>
     botDeepLink({ page: "home", placement, product });
   const supportUrl = getTelegramSupportUrl();
   // Tasdiqlanmagan foydalanuvchi va buyurtma sonlari ko‘rsatilmaydi.

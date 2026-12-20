@@ -1,3 +1,4 @@
+import { InlineCta } from "@/components/blog/aeo-blocks";
 import { Link } from "@/i18n/navigation";
 import { NftGiftSeriesNav } from "@/components/blog/nft-gift-series-nav";
 import { CompareTable, InfoCard, InfoGrid, KeyFacts, Sources, Step, Steps, Toc } from "@/components/blog/aeo-blocks";
@@ -148,6 +149,8 @@ function UzBody() {
         <Step title="4. Sanani yozib qo‘ying">Narxni har doim ko‘rgan sanangiz bilan birga eslab qoling.</Step>
       </Steps>
 
+      <InlineCta />
+
       <h2 id="sorlagan">Sotuvchi so‘ragan narx va amalga oshgan savdo — bir xil emas</h2>
       <p>
         E’londagi raqam — bu faqat <b>taklif</b>. U sovg‘a shu narxga sotilishini bildirmaydi. Haqiqiy
@@ -294,6 +297,8 @@ function RuBody() {
         </Step>
         <Step title="4. Запишите дату">Цену всегда запоминайте вместе с датой, когда вы её видели.</Step>
       </Steps>
+
+      <InlineCta />
 
       <h2 id="sorlagan">Запрошенная цена и состоявшаяся сделка — не одно и то же</h2>
       <p>
@@ -492,6 +497,8 @@ function EnBody() {
         </Step>
         <Step title="4. Write down the date">Always remember a price together with the day you saw it.</Step>
       </Steps>
+
+      <InlineCta />
 
       <h2 id="sorlagan">The asking price and a completed sale are not the same</h2>
       <p>

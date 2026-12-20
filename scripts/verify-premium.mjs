@@ -70,7 +70,8 @@ for (const [locale, message] of Object.entries(unavailable)) {
   }
   const hero = premium.split('?start=p3-0-0-w_premium_hero"')[1]?.split("</a>")[0];
   assert.ok(hero && strip(hero).includes("159900"), locale + " hero");
-  assert.match(article, /\?start=p3-0-0-w_blog_article/);
+  assert.match(article, /\?start=p3-0-0-w_b164_mid/);
+  assert.match(article, /\?start=p3-0-0-w_b164_end/);
   assert.match(JSON.stringify(jsonLd(article).find((d) => d["@type"] === "FAQPage")), /159[ ,]900/);
   assert.ok(read("sitemap.xml.body").includes("/" + locale + "/blog/" + monthly));
 }

@@ -1,3 +1,4 @@
+import { InlineCta } from "@/components/blog/aeo-blocks";
 import { Link } from "@/i18n/navigation";
 import { GramNote } from "./_gram-note";
 import { NftGiftSeriesNav } from "@/components/blog/nft-gift-series-nav";
@@ -44,6 +45,8 @@ function UzBody() {
         platformasi, hamda Telegram ichidagi gift bozori. U yerda sovg‘ani ro‘yxatga qo‘yasiz, narx belgilaysiz va
         xaridor topilganda TON hamyoningizga tushadi.
       </p>
+
+      <InlineCta />
 
       <h2 id="bosqichlar">Sotish bosqichlari</h2>
       <Steps>
@@ -134,6 +137,8 @@ function RuBody() {
         поступают в TON-кошелёк.
       </p>
 
+      <InlineCta />
+
       <h2 id="bosqichlar">Шаги продажи</h2>
       <Steps>
         <Step title="1. Проверьте, что подарок collectible">
@@ -211,6 +216,8 @@ function EnBody() {
         <Link href="/blog/telegram-gift-stars-ga-aylantirish">converting a gift to Stars</Link>. Upgrading is covered
         in <Link href="/blog/kolleksion-gift-bot-orqali-olinmaydi">a separate article</Link>.
       </p>
+
+      <InlineCta />
 
       <h2 id="bosqichlar">How to sell</h2>
       <Steps>

@@ -44,6 +44,7 @@ export type DeepLinkProduct =
   | { kind: "stars"; amount: number }
   | { kind: "premium"; months: number }
   | { kind: "gift"; slug: string }
+  | { kind: "section"; key: "gifts" | "games" | "boost" | "numbers" | "nft" }
   | { kind: "open" };
 
 /** Sayt bo'limlari — manba yorlig'ining birinchi qismi. */
@@ -78,6 +79,19 @@ export type DeepLinkOptions = {
   recipient?: string;
 };
 
+type ArticleLinkOptions = {
+  page: "blog";
+  articleId: number;
+  placement: "mid" | "end";
+  product: DeepLinkProduct;
+  recipient?: never;
+};
+
+function articleSource(id: number, placement: ArticleLinkOptions["placement"]): string {
+  if (!Number.isSafeInteger(id) || id < 1) throw new Error("Blog articleId: " + id);
+  return "w_b" + id + "_" + placement;
+}
+
 /** Telegram ruxsat bergan belgilardan tashqarisini olib tashlaydi. */
 function sanitize(value: string): string {
   return value.replace(/[^A-Za-z0-9_]/g, "").slice(0, 24);
@@ -96,6 +110,8 @@ function encodeProduct(product: DeepLinkProduct | undefined): string {
         : "ref";
     case "gift":
       return product.slug ? `g${sanitize(product.slug)}` : "ref";
+    case "section":
+      return "x" + product.key;
     case "open":
     default:
       return "ref";
@@ -112,16 +128,19 @@ export function deepLinkSource(page: DeepLinkPage, placement: DeepLinkPlacement)
 }
 
 /** Havola payloadini yig'adi (bot `/start` va eski Mini App `startapp` uchun bir xil format). */
-export function buildStartPayload(options: DeepLinkOptions): string {
+export function buildStartPayload(options: DeepLinkOptions | ArticleLinkOptions): string {
   const product = encodeProduct(options.product);
   const recipient = options.recipient ? sanitize(options.recipient.replace(/^@/, "")) : "";
-  const source = deepLinkSource(options.page, options.placement);
+  const source = "articleId" in options
+    ? articleSource(options.articleId, options.placement)
+    : deepLinkSource(options.page, options.placement);
 
   const payload = [product, recipient || EMPTY, EMPTY, source].join("-");
 
   // Chegaradan oshsa — manbani yo'qotgandan ko'ra mahsulotni saqlash muhimroq,
   // chunki mahsulot foydalanuvchi ko'radigan natijaga ta'sir qiladi.
   if (payload.length <= MAX_PAYLOAD_LENGTH) return payload;
+  if ("articleId" in options) throw new Error("Blog havolasi 64 belgidan oshdi: " + source);
   const shorter = [product, recipient || EMPTY, EMPTY, `w_${options.page}`].join("-");
   return shorter.length <= MAX_PAYLOAD_LENGTH ? shorter : [product, EMPTY, EMPTY].join("-");
 }
@@ -136,7 +155,7 @@ export function buildStartPayload(options: DeepLinkOptions): string {
  * `/start` bilan botga uzatadi: bot manbani yozadi (yangi mijoz) va mahsulot
  * havolasida (s50, p3, g<slug>) saytdagi o'sha sahifaga kirish havolasini beradi.
  */
-export function botDeepLink(options: DeepLinkOptions): string {
+export function botDeepLink(options: DeepLinkOptions | ArticleLinkOptions): string {
   const base = getTelegramBotUrl();
   const payload = buildStartPayload(options);
   return `${base}?start=${encodeURIComponent(payload)}`;

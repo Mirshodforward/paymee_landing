@@ -1,3 +1,4 @@
+import { InlineCta } from "@/components/blog/aeo-blocks";
 import { Link } from "@/i18n/navigation";
 import {
   CompareTable,
@@ -138,6 +139,8 @@ function UzBody() {
         <li>Narx siz kiritgan summa bilan bir xilmi.</li>
         <li>Sovg‘a hali ham sizning egalikda turibdimi — o‘tkazib yuborilmaganmi.</li>
       </KeyFacts>
+
+      <InlineCta />
 
       <h2 id="narx">O‘xshash sovg‘alar bilan narxni qanday solishtirish kerak</h2>
       <p>
@@ -308,6 +311,8 @@ function RuBody() {
         <li>Совпадает ли цена с той, что вы вводили.</li>
         <li>Остаётся ли подарок в вашем владении — не был ли он передан.</li>
       </KeyFacts>
+
+      <InlineCta />
 
       <h2 id="narx">Как сравнивать цену с похожими подарками</h2>
       <p>

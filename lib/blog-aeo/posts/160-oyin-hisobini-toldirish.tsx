@@ -434,6 +434,8 @@ function EnBody() {
         {enSteps.map(({ name, text }) => <Step title={name} key={name}>{text}</Step>)}
       </Steps>
       <p>For example, if Mobile Legends shows two numbers, check both your user ID and the server number in parentheses. For Call of Duty Mobile, <Link href="/blog/codm-garena-yoki-global-versiyani-aniqlash">check the game edition</Link> before choosing CP.</p>
+      <InlineCta />
+
       <h2 id="narx">What does the package price include?</h2>
       <p>Compare the number of units you will actually receive with the final amount shown. Package sizes and bonuses can change. For a specific example, see the <Link href="/blog/pubg-325-uc-yoki-660-uc">comparison of PUBG Mobile UC packages</Link>.</p>
       <h2 id="xavfsizlik">How do I protect the account?</h2>

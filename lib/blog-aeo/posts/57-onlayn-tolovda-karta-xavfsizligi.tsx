@@ -205,6 +205,8 @@ function EnBody() {
         <li>Check the amount and recipient when shown. Stop if either is unexpected.</li>
         <li>Keep the code to yourself. A person claiming to be support has no reason to ask you to send it.</li>
       </KeyFacts>
+      <InlineCta />
+
       <h2 id="phishing">What if someone sends a payment link?</h2>
       <p>A message saying your card has been blocked can be designed to rush you. Close the message. Open the bank app yourself or call the number printed on your card. Use that channel to check whether the warning is real.</p>
       <p>If you already shared a code or entered details on a suspicious page, contact your bank immediately. Explain what happened and ask how to secure the card. Check your recent transactions with the bank.</p>

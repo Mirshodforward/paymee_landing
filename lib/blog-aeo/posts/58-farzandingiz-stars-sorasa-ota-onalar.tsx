@@ -218,6 +218,8 @@ function EnBody() {
         <li>Pause if a stranger offers free Stars in exchange for a code or a payment.</li>
       </KeyFacts>
       <p>See <Link href="/blog/onlayn-tolovda-karta-xavfsizligi">card safety for online payments</Link> and <Link href="/blog/bepul-telegram-stars-firibgarlik-afsonalar">how to recognize a fake Stars offer</Link>.</p>
+      <InlineCta />
+
       <h2 id="nazorat">How can we keep track of spending?</h2>
       <p>Agree on a limit in local currency before looking at bundles. A limit of zero is a valid choice. If you approve a purchase, keep the receipt and review <Link href="/blog/telegram-stars-balansini-tekshirish">the Stars balance and transaction history</Link> together. Check active subscriptions separately.</p>
       <h2 id="suhbat">What can I ask my child?</h2>

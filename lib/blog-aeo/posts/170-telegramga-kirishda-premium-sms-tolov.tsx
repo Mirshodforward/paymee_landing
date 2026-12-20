@@ -1,3 +1,4 @@
+import { InlineCta } from "@/components/blog/aeo-blocks";
 import { Link } from "@/i18n/navigation";
 import {
   CompareTable,
@@ -125,6 +126,8 @@ function UzBody() {
         do‘kon mahsuloti orqali amalga oshiriladi. Oddiy Premium xaridi esa akkauntga kirgandan keyin, istalgan
         usulda qilinadi.
       </p>
+
+      <InlineCta />
 
       <h2 id="tekshirish">Qanday tekshirish kerak?</h2>
       <Steps>
@@ -262,6 +265,8 @@ function RuBody() {
         который показывает приложение. Обычная покупка Premium делается уже внутри аккаунта и любым удобным
         способом.
       </p>
+
+      <InlineCta />
 
       <h2 id="tekshirish">Как проверить</h2>
       <Steps>

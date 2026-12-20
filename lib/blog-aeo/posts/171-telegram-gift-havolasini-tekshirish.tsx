@@ -1,3 +1,4 @@
+import { InlineCta } from "@/components/blog/aeo-blocks";
 import { Link } from "@/i18n/navigation";
 import { CompareTable, InfoCard, InfoGrid, KeyFacts, Sources, Step, Steps, Toc } from "@/components/blog/aeo-blocks";
 import type { AeoPost } from "@/lib/blog-aeo/types";
@@ -144,6 +145,8 @@ function UzBody() {
         Bir xil ko‘rinadigan sovg‘alar nega har xil narxda turishi{" "}
         <Link href="/blog/telegram-gift-price">sovg‘a narxi maqolasida</Link> tushuntirilgan.
       </p>
+
+      <InlineCta />
 
       <h2 id="skrinshot">Nega skrinshot yetarli dalil emas</h2>
       <p>
@@ -313,6 +316,8 @@ function RuBody() {
         Почему похожие подарки стоят по-разному, объяснено в{" "}
         <Link href="/blog/telegram-gift-price">статье о цене подарка</Link>.
       </p>
+
+      <InlineCta />
 
       <h2 id="skrinshot">Почему скриншот не является доказательством</h2>
       <p>
@@ -545,6 +550,8 @@ function EnBody() {
         Why similar gifts carry different prices is explained in{" "}
         <Link href="/blog/telegram-gift-price">what a gift&rsquo;s price depends on</Link>.
       </p>
+
+      <InlineCta />
 
       <h2 id="skrinshot">Why a screenshot is not proof</h2>
       <p>

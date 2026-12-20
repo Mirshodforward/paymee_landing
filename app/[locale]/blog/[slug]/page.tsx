@@ -7,7 +7,9 @@ import { ArrowIcon, TelegramIcon } from "@/components/v2/icons";
 import { getPostBySlug, type BlogCategory } from "@/lib/blog-posts";
 import { routing } from "@/i18n/routing";
 import { getSiteUrl, siteConfig } from "@/lib/site";
-import { botDeepLink } from "@/lib/telegram-deeplink";
+import { Fragment } from "react";
+import { articleContext, articleOffer } from "@/lib/blog/article-offer";
+import { ArticleScope, InlineCta } from "@/components/blog/inline-offer";
 import { localizeBlogPost } from "@/lib/blog-i18n";
 import { getAeoPostBySlug } from "@/lib/blog-aeo";
 import { resolveAeoContent } from "@/lib/blog-aeo/types";
@@ -137,7 +139,8 @@ export default async function BlogArticlePage({ params }: Props) {
   const copy = localizeBlogPost(post, locale);
   const base = getSiteUrl();
   const url = `${base}/${locale}/blog/${post.slug}`;
-  const telegramBotUrl = botDeepLink({ page: "blog", placement: "article" });
+  const ctx = articleContext(post, locale);
+  const offer = articleOffer(ctx, "end");
 
   const t = await getTranslations("v2");
   const tc = await getTranslations("categories");
@@ -224,9 +227,12 @@ export default async function BlogArticlePage({ params }: Props) {
 
         <div className="prose-v2 rv" style={{ marginTop: 40, display: "flex", flexDirection: "column", gap: 22 }}>
           {copy.paragraphs.map((p, i) => (
-            <p key={i} itemProp="articleBody">
-              {p}
-            </p>
+            <Fragment key={i}>
+              <p itemProp="articleBody">{p}</p>
+              {i + 1 === Math.ceil(copy.paragraphs.length / 2) && (
+                <ArticleScope value={ctx}><InlineCta /></ArticleScope>
+              )}
+            </Fragment>
           ))}
         </div>
 
@@ -241,18 +247,18 @@ export default async function BlogArticlePage({ params }: Props) {
           }}
         >
           <h2 className="h3" style={{ fontFamily: "var(--disp)", fontWeight: 700, fontSize: 19 }}>
-            {t("blogTryTitle")}
+            {offer.heading}
           </h2>
-          <p style={{ marginTop: 8, color: "var(--muted)", fontSize: 14.5 }}>{t("blogTryBody")}</p>
+          <p style={{ marginTop: 8, color: "var(--muted)", fontSize: 14.5 }}>{offer.detail}</p>
           <a
-            className="btn btn-grad mag"
-            data-cta="article" href={telegramBotUrl}
+            className="btn btn-grad mag article-action"
+            data-cta="article" data-position="end" href={offer.href}
             target="_blank"
             rel="noopener noreferrer"
             style={{ marginTop: 20 }}
           >
             <TelegramIcon />
-            {t("openBot")}
+            {offer.label}
           </a>
         </section>
 

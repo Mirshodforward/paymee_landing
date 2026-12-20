@@ -8,6 +8,8 @@ export type BlogTranslation = {
 };
 
 export interface BlogPost {
+  /** Qo‘lda yozilgan maqolalar uchun ajratilgan doimiy raqam. */
+  articleId: number;
   translations?: Partial<Record<"ru" | "en", BlogTranslation>>;
   slug: string;
   title: string;
@@ -23,6 +25,7 @@ export interface BlogPost {
 /** Maqolalar mavzusi [StarsJoy blog](https://www.starsjoy.uz/blog) dagi strukturaga oʻxshash; matnlar StarsPaymee uchun asl yozuv. */
 export const blogPosts: BlogPost[] = ([
   {
+    articleId: 1000001,
     slug: "telegram-premium-muddati-yangilash-2026",
     category: "Premium",
     datePublished: "2026-05-05",
@@ -37,6 +40,7 @@ export const blogPosts: BlogPost[] = ([
     ],
   },
   {
+    articleId: 1000002,
     slug: "telegram-stars-balans-qanday-korish-2026",
     category: "Stars",
     datePublished: "2026-05-02",
@@ -50,6 +54,7 @@ export const blogPosts: BlogPost[] = ([
     ],
   },
   {
+    articleId: 1000003,
     slug: "telegram-sms-kod-kelmayotganda",
     translations: {
       ru: {

@@ -345,6 +345,8 @@ function EnBody() {
         {enSteps.map(({ name, text }) => <Step key={name} title={name}>{text}</Step>)}
       </Steps>
       <p>For paid reactions, open the channel’s reaction settings. For subscriptions, create an invite link in the channel’s invite management screen and look for the monthly fee option. Check the options available to the channel you manage.</p>
+      <InlineCta />
+
       <h2 id="xarajat">Which costs should I record?</h2>
       <p>Keep a separate record of what the channel receives and what you spend on design, editing, analytics and promotion. For a subscription, include the time it takes to prepare a month of material. For a paid video, record the production cost of that video.</p>
       <h2 id="pulga">How do I read the balance?</h2>

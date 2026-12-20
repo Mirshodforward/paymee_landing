@@ -2930,6 +2930,22 @@ html:not(.v2-js) .v2 .rv {
   color: var(--text);
 }
 
+.v2 a.btn.article-action,
+.v2 a.btn.article-action:hover {
+  color: #fff;
+  background-image: linear-gradient(110deg, #6436c9, #a423b6 55%, #036d86);
+  border-color: transparent;
+  font-weight: 700;
+  max-width: 100%;
+  height: auto;
+  min-height: 44px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.35;
+  text-align: center;
+}
+.v2 .btn.article-action svg { flex-shrink: 0; }
+
 /* Inline bot CTA — maqola ichida */
 .v2 .inline-cta {
   display: flex;
