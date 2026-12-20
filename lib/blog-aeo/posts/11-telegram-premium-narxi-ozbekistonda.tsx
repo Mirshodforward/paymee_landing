@@ -1,12 +1,17 @@
 import { Link } from "@/i18n/navigation";
 import { CompareTable, InlineCta, KeyFacts, Sources } from "@/components/blog/aeo-blocks";
-import { PREMIUM_LOGIN_PLANS, PREMIUM_PLANS, formatUzs } from "@/lib/products";
+import { PREMIUM_LOGIN_PLANS, PREMIUM_PLANS, formatAmount, formatUzs, premiumPrice } from "@/lib/products";
 import type { AeoPost } from "@/lib/blog-aeo/types";
 
 const SLUG = "telegram-premium-narxi-ozbekistonda-2026";
 
 /** Narx maqolasi oxirgi marta qachon tekshirilgani — matnda ochiq ko‘rsatiladi. */
-const PRICE_CHECKED = "2026-12-19";
+const PRICE_CHECKED = "2026-12-20";
+const threeMonths = formatUzs(premiumPrice(3), "uz");
+const sixMonths = formatUzs(premiumPrice(6), "uz");
+const year = formatUzs(premiumPrice(12), "uz");
+const monthly = formatUzs(Math.round(premiumPrice(12) / 12), "uz");
+const prices = `3 oyga ${threeMonths}, 6 oyga ${sixMonths}, 12 oyga ${year}`;
 
 /**
  * Narx jadvali `lib/products.ts` dan hisoblanadi.
@@ -19,9 +24,9 @@ const PRICE_CHECKED = "2026-12-19";
 function PriceTable({ locale }: { locale: "uz" | "ru" | "en" }) {
   const t = {
     uz: {
-      headers: ["Muddat", "Narx", "Oyiga", "Oqim"],
+      headers: ["Muddat", "Jami", "Oyiga", "Kerak bo‘ladi"],
       month: (n: number) => `${n} oy`,
-      username: "Username bilan, ~5 s",
+      username: "@username",
       login: "Login orqali (rasmiy)",
     },
     ru: {
@@ -60,7 +65,11 @@ function PriceTable({ locale }: { locale: "uz" | "ru" | "en" }) {
 function UzAnswer() {
   return (
     <p>
-      StarsPaymee’da Telegram Premium narxlari. 3 oy — 159 900 so‘m, 6 oy — 216 000 so‘m, 12 oy — 388 000 so‘m. StarsPaymee’da 1 oylik Premium hozircha sotuvda yo‘q.
+      StarsPaymee’da Telegram Premium 3 oyga <strong>{threeMonths.replaceAll(" ", "\u00a0")}</strong>,{" "}
+      6 oyga <strong>{sixMonths.replaceAll(" ", "\u00a0")}</strong>, 12 oyga <strong>{year.replaceAll(" ", "\u00a0")}</strong> turadi.
+      Tanlangan muddat uchun to‘liq summani bir yo‘la to‘laysiz.
+      Yillik obuna oyiga taxminan {monthly}ga tushadi. Bu oylik hisob faqat taqqoslash uchun.
+      1 oylik Premium hozircha sotuvda yo‘q.
     </p>
   );
 }
@@ -70,8 +79,8 @@ function UzBody() {
     <>
       <h2 id="narxlar">Telegram Premium narxlari (so‘mda)</h2>
       <p>
-        Quyidagi jadval sayt narxlaridan avtomatik yig‘iladi, ya’ni bu yerdagi raqamlar botdagi joriy tariflar bilan
-        bir xil. Oxirgi tekshirilgan sana: <b>{PRICE_CHECKED}</b>.
+        «Jami» ustunida hozir to‘laydigan summangiz, «Oyiga» ustunida esa bir oyga to‘g‘ri keladigan xarajat ko‘rsatilgan.
+        Narxlarni <time dateTime={PRICE_CHECKED}>{PRICE_CHECKED}</time> kuni do‘kon bilan solishtirdik.
       </p>
       <PriceTable locale="uz" />
       <p>
@@ -81,19 +90,10 @@ function UzBody() {
       <InlineCta text="Muddatni tanlang va so‘mda to‘lang." product={{ kind: "premium", months: 12 }} />
 
       <h2 id="oyiga">Oyiga hisoblaganda qaysi biri arzon?</h2>
-      <KeyFacts label="Oyiga tushadigan summa">
-        <li>
-          3 oy uchun 159 900 so‘m to‘laysiz. Bu oyiga 53 300 so‘mga teng.
-        </li>
-        <li>
-          <b>6 oy</b> — 216 000 so‘m, oyiga ~36 000. Narx va muddat muvozanati.
-        </li>
-        <li>
-          <b>12 oy</b> — 388 000 so‘m, oyiga ~32 300. Eng tejamkor variant.
-        </li>
-      </KeyFacts>
       <p>
-        Yillik tarifda oyiga taxminan 32 333 so‘m sarflaysiz. Masalan, ikkita 6 oylik obuna jami 432 000 so‘m turadi. 12 oylik tarifni birdan olsangiz, 44 000 so‘m tejaysiz.
+        Bir yil foydalanmoqchi bo‘lsangiz, 6 oylik obunani ikki marta olish jami{" "}
+        {formatUzs(2 * premiumPrice(6), "uz")} turadi. Yillik tarif uchun {year} to‘laysiz.
+        Farq <strong>{formatUzs(2 * premiumPrice(6) - premiumPrice(12), "uz")}</strong>.
       </p>
 
       <h2 id="tolov">To‘lov usullari: Visa ham, karta ham shart emas</h2>
@@ -141,7 +141,7 @@ function UzBody() {
       <h2 id="qaysi">Qaysi paketni tanlash kerak?</h2>
       <KeyFacts label="Tavsiya">
         <li>
-          <b>Eng kam to‘lov</b> — 3 oy uchun 159 900 so‘m.
+          <b>Eng kam to‘lov</b> — 3 oy uchun {threeMonths}.
         </li>
         <li>
           <b>Doimiy foydalansangiz</b> — 12 oylik eng tejamkor.
@@ -395,16 +395,16 @@ const uzFaq = [
   {
     question: "Telegram Premium O‘zbekistonda qancha turadi?",
     answer:
-      "Username orqali: 3 oy — 159 900, 6 oy — 216 000, 12 oy — 388 000 so‘m. Barcha muddat username orqali, parolsiz.",
+      `StarsPaymee’da Telegram Premium ${prices} turadi. Tanlangan muddat uchun to‘liq summa bir yo‘la to‘lanadi.`,
   },
-  { question: "Qaysi muddat oyiga eng arzon?", answer: "Username oqimida 12 oylik — oyiga ~32 300 so‘m." },
+  { question: "Qaysi muddat oyiga eng arzon?", answer: `12 oylik tarif oyiga taxminan ${monthly}ga tushadi. Yillik to‘lov ${year}.` },
   {
     question: "1 oylik Premium olish mumkinmi?",
-    answer: "StarsPaymee’da 1 oylik Premium hozircha sotuvda yo‘q. Eng qisqa tarif 3 oyga 159 900 so‘m.",
+    answer: `StarsPaymee’da 1 oylik Premium hozircha sotuvda yo‘q. Eng qisqa tarif 3 oyga ${threeMonths}.`,
   },
   {
     question: "Narxlar qachon oxirgi marta tekshirilgan?",
-    answer: `Maqoladagi jadval sayt narxlaridan avtomatik yig‘iladi; oxirgi sverka sanasi — ${PRICE_CHECKED}.`,
+    answer: `Narxlarni ${PRICE_CHECKED} kuni do‘kon bilan solishtirdik. Buyurtma berayotganda jami summani tekshiring.`,
   },
   {
     question: "Nega App Store’dan arzon?",
@@ -489,13 +489,13 @@ export const post: AeoPost = {
   ],
   locales: {
     uz: {
-      title: "Telegram Premium narxi O‘zbekistonda (2026)",
-      excerpt:
-        "Barcha amaldagi tariflar bir joyda: 3, 6 va 12 oy — hammasi username orqali, oyiga tushadigan hisob va oxirgi tekshirilgan sana.",
-      metaTitle: "Telegram Premium narxi O‘zbekistonda — 2026",
+      title: "O‘zbekistonda Telegram Premium narxi — 3, 6 va 12 oy",
+      excerpt: "Qaysi tarifda hozir kamroq to‘laysiz? Qaysi biri yil davomida arzonroq tushadi? Uchala muddatni jami to‘lov va oylik xarajat bo‘yicha solishtiring.",
+      metaTitle: { absolute: `Telegram Premium narxi — 3 oy ${formatAmount(premiumPrice(3), "uz")}, 12 oy ${year}` },
       metaDescription:
-        "Telegram Premium narxi O‘zbekistonda: 3 oy 159 900, 6 oy 216 000, 12 oy 388 000 so‘m. Oyiga hisob va to‘lov usullari.",
+        `O‘zbekistonda Telegram Premium ${prices} turadi. Jami to‘lov va oylik xarajatni solishtiring.`,
       answerTitle: "Qisqa javob",
+      answerPlans: "premium",
       Answer: UzAnswer,
       Body: UzBody,
       ctaHeading: "Premium’ni so‘mda oling",

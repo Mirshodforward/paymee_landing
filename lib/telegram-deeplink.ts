@@ -31,7 +31,7 @@
  * sifatida pastki chiziq ishlatiladi.
  */
 
-import { PREMIUM_PLANS } from "@/lib/products";
+import { PREMIUM_PLANS, type PremiumPlan } from "@/lib/products";
 import { getTelegramBotUrl } from "@/lib/site";
 
 /** Payloadda bo'sh qismni belgilash uchun. */
@@ -82,14 +82,19 @@ export type DeepLinkOptions = {
 type ArticleLinkOptions = {
   page: "blog";
   articleId: number;
-  placement: "mid" | "end";
-  product: DeepLinkProduct;
   recipient?: never;
-};
+} & (
+  | { placement: "mid" | "end"; product: DeepLinkProduct }
+  | { placement: "top"; locale: "uz" | "ru" | "en"; product: { kind: "premium"; months: PremiumPlan["months"] } }
+);
 
-function articleSource(id: number, placement: ArticleLinkOptions["placement"]): string {
+function articleSource(options: ArticleLinkOptions): string {
+  const { articleId: id, placement } = options;
   if (!Number.isSafeInteger(id) || id < 1) throw new Error("Blog articleId: " + id);
-  return "w_b" + id + "_" + placement;
+  const suffix = placement === "top" ? `top${options.product.months}_${options.locale}` : placement;
+  const source = `w_b${id}_${suffix}`;
+  if (source.length > 32) throw new Error("Blog manbasi 32 belgidan oshdi: " + source);
+  return source;
 }
 
 /** Telegram ruxsat bergan belgilardan tashqarisini olib tashlaydi. */
@@ -132,7 +137,7 @@ export function buildStartPayload(options: DeepLinkOptions | ArticleLinkOptions)
   const product = encodeProduct(options.product);
   const recipient = options.recipient ? sanitize(options.recipient.replace(/^@/, "")) : "";
   const source = "articleId" in options
-    ? articleSource(options.articleId, options.placement)
+    ? articleSource(options)
     : deepLinkSource(options.page, options.placement);
 
   const payload = [product, recipient || EMPTY, EMPTY, source].join("-");

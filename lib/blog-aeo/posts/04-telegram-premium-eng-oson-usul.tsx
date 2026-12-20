@@ -11,14 +11,19 @@ import {
 } from "@/components/blog/aeo-blocks";
 import { PremiumPlanBoard } from "@/components/blog/premium-plan-board";
 import type { AeoPost } from "@/lib/blog-aeo/types";
+import { formatUzs, premiumPrice } from "@/lib/products";
 
 const SLUG = "telegram-premium-eng-oson-usul";
+const threeMonths = formatUzs(premiumPrice(3), "uz");
 
 /* ---------------- UZ ---------------- */
 function UzAnswer() {
   return (
     <p>
-      @StarsPaymee_bot orqali do‘konni oching. 3, 6 yoki 12 oylik Premium tarifini tanlang, @username kiriting va UzCard yoki HUMO bilan to‘lang. StarsPaymee’da 1 oylik Premium hozircha sotuvda yo‘q. Eng qisqa tarif 3 oyga 159 900 so‘m.
+      <strong>Telegram Premium 3 oyga {threeMonths.replaceAll(" ", "\u00a0")} turadi.</strong>{" "}
+      Quyida muddatni tanlang va @StarsPaymee_bot yuborgan havola orqali do‘konga o‘ting.
+      Oluvchining @username’ini kiriting. Profil va jami summani tekshirib, UzCard yoki HUMO bilan to‘lang.
+      StarsPaymee’da 1 oylik Premium hozircha sotuvda yo‘q.
     </p>
   );
 }
@@ -52,7 +57,8 @@ function UzBody() {
 
       <h2 id="oqim">Username orqali qanday olinadi?</h2>
       <p>
-        O‘zingiz yoki sovg‘a oluvchi uchun @username kiriting. Akkaunt paroli va SMS-kod so‘ralmaydi. StarsPaymee’da 1 oylik Premium hozircha sotuvda yo‘q. Eng qisqa tarif 3 oyga 159 900 so‘m.{" "}
+        Premium o‘zingizga kerak bo‘lsa, o‘z @username’ingizni kiriting. Sovg‘a uchun oluvchining @username’ini yozing.
+        Telegram paroli va SMS orqali kelgan kirish kodi kerak emas.{" "}
         <Link href="/blog/ozbekistonda-oylik-premium-uza-humo">1 oylik Premium bo‘yicha savollar</Link>.
       </p>
 
@@ -623,11 +629,11 @@ const uzFaq = [
   {
     question: "Narxlar qanday?",
     answer:
-      "Username orqali: 3 oy — 159 900, 6 oy — 216 000, 12 oy — 388 000 so‘m. Barcha muddat username orqali, parolsiz.",
+      `3 oyga ${threeMonths}, 6 oyga ${formatUzs(premiumPrice(6), "uz")}, 12 oyga ${formatUzs(premiumPrice(12), "uz")}. Uchala tarifda ham oluvchining @username’i kerak.`,
   },
   {
     question: "1 oylik Premium olish mumkinmi?",
-    answer: "StarsPaymee’da 1 oylik Premium hozircha sotuvda yo‘q. Eng qisqa tarif 3 oyga 159 900 so‘m.",
+    answer: `StarsPaymee’da 1 oylik Premium hozircha sotuvda yo‘q. Eng qisqa tarif 3 oyga ${threeMonths}.`,
   },
   {
     question: "Qaysi to‘lov usullari qabul qilinadi?",
@@ -762,7 +768,7 @@ export const post: AeoPost = {
   category: "Premium",
   type: "howto",
   datePublished: "2026-06-22",
-  dateModified: "2026-12-19",
+  dateModified: "2026-12-20",
   keywords: [
     "telegram premium olish",
     "telegram premium uzbekistan",
@@ -791,13 +797,13 @@ export const post: AeoPost = {
   ],
   locales: {
     uz: {
-      title: "Telegram Premium sotib olishning eng oson usuli (2026)",
-      excerpt:
-        "Premium xaridi uchun @username va muddatni qanday tanlash, so‘mda to‘lash va obunani tekshirish bo‘yicha qo‘llanma.",
-      metaTitle: "Telegram Premium sotib olishning eng oson usuli — 2026",
+      title: "Telegram Premium sotib olish — UzCard yoki HUMO bilan 6 qadam",
+      excerpt: "O‘zingizga obuna olish yoki do‘stingizga Premium sovg‘a qilish uchun qaysi @username’ni kiritish va to‘lovdan keyin obunani qayerdan tekshirishni bilib oling.",
+      metaTitle: `Telegram Premium sotib olish — ${threeMonths}dan`,
       metaDescription:
-        "Telegram Premium’ni O‘zbekistonda eng oson olish: username oqimi, parol kerak emas, so‘mda to‘lov, to‘lov qadamlari va faollashuvni tekshirish.",
+        `Telegram Premium sotib olish uchun UzCard yoki HUMO yetarli. 3 oyga ${threeMonths} to‘laysiz. Muddatni tanlashdan obunani tekshirishgacha bo‘lgan 6 qadam.`,
       answerTitle: "Qisqa javob",
+      answerPlans: "premium",
       Answer: UzAnswer,
       Body: UzBody,
       ctaHeading: "Telegram Premium olmoqchimisiz?",

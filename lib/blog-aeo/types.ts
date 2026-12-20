@@ -20,13 +20,15 @@ export type AeoLocaleContent = {
   /** Kartochka tavsifi + meta description zaxirasi. */
   excerpt: string;
   /** <title> teg matni (≤60 belgi, kalit so‘z oldinda). */
-  metaTitle: string;
+  metaTitle: string | { absolute: string };
   /** Meta description (140–160 belgi). */
   metaDescription: string;
   /** AnswerBox yorlig‘i, masalan «Qisqa javob». */
   answerTitle: string;
   /** AnswerBox tanasi — to‘g‘ridan-to‘g‘ri 40–60 so‘zlik javob. */
   Answer: ComponentType;
+  /** Faqat tanlangan tarjimada qisqa javob tagida tariflar ochiladi. */
+  answerPlans?: "premium";
   /** Maqolaning to‘liq tanasi (H2/H3, jadval, kartochka, ichki CTA, manbalar). */
   Body: ComponentType;
   /** FAQ — FAQPage schema va ko‘rinadigan akkordeon uchun. */

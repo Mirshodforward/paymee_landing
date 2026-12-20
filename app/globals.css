@@ -2930,6 +2930,37 @@ html:not(.v2-js) .v2 .rv {
   color: var(--text);
 }
 
+.v2 .answer-plans {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 172px), 1fr));
+  gap: 10px;
+  margin-top: 18px;
+}
+.v2 .answer-plans a {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 3px 8px;
+  min-height: 48px;
+  padding: 12px 14px;
+  border: 1px solid #9367d9;
+  border-radius: 14px;
+  background: linear-gradient(115deg, #4b288c, #351b63);
+  color: #fff;
+  font: 600 14px/1.35 var(--body2);
+  text-decoration: none;
+  font-variant-numeric: tabular-nums;
+}
+.v2 .answer-plans a:hover { background: #5b30a4; }
+.v2 .answer-plans a:focus-visible { outline: 3px solid #78ebff; outline-offset: 3px; }
+.v2 .answer-plans strong { font-size: 16px; grid-column: 1; white-space: nowrap; }
+.v2 .answer-plans svg { grid-column: 2; grid-row: 1 / 3; width: 18px; height: 18px; fill: currentColor; }
+@media (max-width: 620px) {
+  .v2 .answer-plans { grid-template-columns: 1fr; gap: 8px; }
+  .v2 .answer-plans a { grid-template-columns: 1fr auto auto; padding: 10px 12px; }
+  .v2 .answer-plans strong, .v2 .answer-plans svg { grid-column: auto; grid-row: auto; }
+}
+
 .v2 a.btn.article-action,
 .v2 a.btn.article-action:hover {
   color: #fff;

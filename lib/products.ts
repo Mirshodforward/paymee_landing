@@ -124,11 +124,22 @@ export function steamPriceUzs(usd: number): number {
  */
 export const PAYMENT_METHODS = ["Click", "Payme", "Uzum", "Paynet", "UzCard", "HUMO"] as const;
 
-/** so‘m summasini joriy tilga mos bo‘sh joy bilan ajratib formatlash. */
-export function formatUzs(value: number, locale: string): string {
-  const grouped = new Intl.NumberFormat(locale === "ru" ? "ru-RU" : "en-US")
+export function premiumPrice(months: PremiumPlan["months"]): number {
+  const plan = PREMIUM_PLANS.find((p) => p.months === months);
+  if (!plan) throw new Error(`Premium tarifi mavjud emas: ${months} oy`);
+  return plan.priceUzs;
+}
+
+/** Sarlavhada bir nechta narxga bitta valyuta belgisi qo‘yish uchun. */
+export function formatAmount(value: number, locale: string): string {
+  return new Intl.NumberFormat(locale === "ru" ? "ru-RU" : "en-US")
     .format(value)
     .replace(/,/g, " ");
+}
+
+/** so‘m summasini joriy tilga mos bo‘sh joy bilan ajratib formatlash. */
+export function formatUzs(value: number, locale: string): string {
+  const grouped = formatAmount(value, locale);
   const suffix = locale === "ru" ? "сум" : locale === "en" ? "UZS" : "so‘m";
   return `${grouped} ${suffix}`;
 }

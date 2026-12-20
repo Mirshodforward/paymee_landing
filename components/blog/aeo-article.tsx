@@ -8,6 +8,7 @@ import { ArrowIcon, TelegramIcon } from "@/components/v2/icons";
 import { getSiteUrl, siteConfig } from "@/lib/site";
 import { articleContext, articleOffer } from "@/lib/blog/article-offer";
 import { ArticleScope } from "./inline-offer";
+import { AnswerPlans } from "./answer-plans";
 import type { RegisteredPost } from "@/lib/blog-aeo";
 import type { AeoUiLocale } from "@/lib/blog-aeo/types";
 import { resolveAeoContent } from "@/lib/blog-aeo/types";
@@ -159,6 +160,7 @@ export async function AeoArticle({
         <div style={{ marginTop: 26 }}>
           <AnswerBox label={c.answerTitle}>
             <Answer />
+            {c.answerPlans && <AnswerPlans articleId={post.articleId} locale={ui} />}
           </AnswerBox>
         </div>
 
