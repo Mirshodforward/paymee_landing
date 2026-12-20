@@ -28,7 +28,7 @@ export type AeoLocaleContent = {
   /** AnswerBox tanasi — to‘g‘ridan-to‘g‘ri 40–60 so‘zlik javob. */
   Answer: ComponentType;
   /** Faqat tanlangan tarjimada qisqa javob tagida tariflar ochiladi. */
-  answerPlans?: "premium";
+  answerPlans?: "premium" | "stars";
   /** Maqolaning to‘liq tanasi (H2/H3, jadval, kartochka, ichki CTA, manbalar). */
   Body: ComponentType;
   /** FAQ — FAQPage schema va ko‘rinadigan akkordeon uchun. */

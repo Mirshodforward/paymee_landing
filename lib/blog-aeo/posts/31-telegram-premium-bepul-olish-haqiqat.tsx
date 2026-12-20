@@ -7,11 +7,9 @@ const SLUG = "telegram-premium-bepul-olish-haqiqat";
 function UzAnswer() {
   return (
     <p>
-      Telegram Premium’ni <strong>rasmiy, doimiy va 100% bepul</strong> olishning yo‘li yo‘q — bu pullik obuna.
-      Lekin uni <strong>tekinga</strong> deb va’da qiluvchi bir nechta usul bor: rasmiy Boost giveaway’lar (haqiqiy,
-      lekin tasodifiy), «task bajarib Premium olish» botlari (ko‘pincha firibgarlik yoki shaxsiy ma’lumot yig‘ish) va
-      «bepul generator» saytlari (100% firibgarlik). Eng real va xavfsiz «arzon» yo‘l — narxni solishtirib, mahalliy
-      botdan so‘mda sotib olish.
+      <strong>Telegram Premium pullik obuna.</strong> Kimdir uni sizga sovg‘a qilsa, o‘zingiz pul to‘lamaysiz.
+      «Bepul Premium» uchun parol, Telegram kirish kodi yoki begona saytda akkauntga kirish so‘ralsa, to‘xtang.
+      Quyidagi tugmalar StarsPaymee’dagi pullik tariflarni ochadi. 1 oylik Premium hozircha sotuvda yo‘q.
     </p>
   );
 }
@@ -25,17 +23,15 @@ function UzBody() {
           { href: "#haqiqat", label: "Bepul Premium haqiqatan bormi?" },
           { href: "#usullar", label: "\"Bepul\" va'da qiluvchi usullar" },
           { href: "#giveaway", label: "Rasmiy giveaway qanday ishlaydi" },
-          { href: "#xavfli", label: "Qaysilaridan qochish kerak" },
-          { href: "#arzon", label: "Real eng arzon yo‘l" },
+          { href: "#xavfli", label: "Soxta taklifning 3 belgisi" },
+          { href: "#arzon", label: "Pullik tariflarni solishtirish" },
         ]}
       />
 
       <h2 id="haqiqat">Telegram Premium’ni bepul olish mumkinmi?</h2>
       <p>
-        To‘g‘ridan-to‘g‘ri javob — <strong>yo‘q</strong>, Telegram Premium doimiy va rasman bepul tarqatilmaydi; bu
-        Telegram’ning asosiy daromad manbalaridan biri. Lekin amalda uni «tekin» olishning bir nechta yo‘li mavjud:
-        kimdir sizga sovg‘a qiladi, kanal konkursida yutib olasiz yoki (juda kam holatda) rasmiy aksiya orqali olasiz.
-        Qolganlarining aksariyati — firibgarlik.
+        Sovg‘a sifatida kelgan Premium uchun obuna pulini yuboruvchi to‘laydi.
+        Taklif egasi sizdan kirish kodini so‘rasa, uni yubormang. Obuna holatini Telegram sozlamalarida tekshiring.
       </p>
 
       <h2 id="usullar">«Bepul Premium» va’da qiluvchi usullar — haqiqat va afsona</h2>
@@ -77,19 +73,11 @@ function UzBody() {
         </li>
       </KeyFacts>
 
-      <h2 id="xavfli">Nimalardan qochish kerak?</h2>
+      <h2 id="xavfli">Soxta taklifning 3 belgisi</h2>
       <ul>
-        <li>
-          <strong>Parol/2FA so‘raydigan botlar:</strong> Premium uchun bunday ma’lumot hech qachon kerak emas.
-        </li>
-        <li>
-          <strong>«Avval task, keyin Premium» sxemalari:</strong> ko‘pincha reklama ko‘rsatish yoki referal
-          yig‘ish uchun ishlatiladi, va’da qilingan Premium kelmaydi.
-        </li>
-        <li>
-          <strong>Tashqi saytlarga login qilish talabi:</strong> Telegram login’ini hech qachon uchinchi tomon
-          saytiga kiritmang.
-        </li>
+        <li><strong>Parol so‘raydi.</strong> Sovg‘ani olish uchun ikki bosqichli himoya parolini yubormang.</li>
+        <li><strong>Kirish kodini so‘raydi.</strong> Telegram yuborgan kodni botga yoki boshqa odamga bermang.</li>
+        <li><strong>Begona sahifaga yo‘naltiradi.</strong> Sovg‘ani tasdiqlash bahonasida yuborilgan saytda akkauntingizga kirmang.</li>
       </ul>
       <p>
         Umuman xavfsizlik belgilarini{" "}
@@ -97,13 +85,12 @@ function UzBody() {
         ko‘rish mumkin — u Stars uchun yozilgan bo‘lsa-da, mezonlar Premium uchun ham amal qiladi.
       </p>
 
-      <h2 id="arzon">Real eng arzon yo‘l qaysi?</h2>
+      <h2 id="arzon">Pullik tariflarni qanday solishtirish mumkin?</h2>
       <p>
-        Agar maqsad «kam xarajat bilan Premium» bo‘lsa, eng amaliy yo‘l — narxlarni solishtirib, ishonchli mahalliy
-        xizmatdan olish. O‘zbekistonda bu odatda xorijiy kartasiz, so‘mda ishlaydigan bot orqali eng arzon va tezkor.
-        To‘liq yo‘riqnoma —{" "}
-        <Link href="/blog/telegram-premium-eng-oson-usul">«Premium eng oson usul»</Link>, narxlar esa{" "}
-        <Link href="/blog/telegram-premium-narxi-ozbekistonda-2026">«Premium narxi O‘zbekistonda»</Link> maqolasida.
+        Tanlagan muddatingiz uchun jami to‘lovni tekshiring.
+        {" "}<Link href="/blog/telegram-premium-narxi-ozbekistonda-2026">Premium narxlari jadvalida</Link> har bir tarifning
+        oylik xarajatini, <Link href="/blog/telegram-premium-eng-oson-usul">xarid qo‘llanmasida</Link> esa obunani
+        qanday tekshirishni ko‘rishingiz mumkin.
       </p>
 
       <Sources
@@ -347,7 +334,7 @@ export const post: AeoPost = {
   category: "Premium",
   type: "problem",
   datePublished: "2026-07-05",
-  dateModified: "2026-09-20",
+  dateModified: "2026-12-20",
   keywords: [
     "telegram premium bepul",
     "telegram premium tekinga",
@@ -360,13 +347,12 @@ export const post: AeoPost = {
   ],
   locales: {
     uz: {
-      title: "Telegram Premium’ni bepul olish mumkinmi? Haqiqat va afsonalar (2026)",
-      excerpt:
-        "Telegram Premium’ni bepul olish haqiqatan mumkinmi? Rasmiy giveaway, firibgar botlar va soxta generatorlar tahlili hamda real eng arzon yo‘l.",
-      metaTitle: "Telegram Premium bepul olish — haqiqat va afsona 2026",
-      metaDescription:
-        "Telegram Premium’ni bepul olish mumkinmi: rasmiy Boost giveaway qanday ishlaydi, qaysi usullar firibgarlik va real eng arzon yo‘l qaysi.",
+      title: "Telegram Premium’ni bepul olish mumkinmi? Soxta taklifning 3 belgisi",
+      excerpt: "Do‘stingizdan kelgan sovg‘a bilan soxta havolani qanday farqlash mumkin? Qaysi ma’lumotlarni so‘rashsa, suhbatni to‘xtatish kerakligini ko‘rib chiqing.",
+      metaTitle: { absolute: "Telegram Premium bepulmi? Soxta taklifning 3 belgisi" },
+      metaDescription: "Telegram Premium’ni sovg‘a sifatida olsangiz, o‘zingiz to‘lamaysiz. Soxta taklifning 3 belgisini bilib oling va kirish kodini hech kimga bermang.",
       answerTitle: "Qisqa javob",
+      answerPlans: "premium",
       Answer: UzAnswer,
       Body: UzBody,
       ctaHeading: "Premium’ni hoziroq olasizmi?",
@@ -392,9 +378,9 @@ export const post: AeoPost = {
             "Darhol to‘xtating — Premium olish uchun hech qachon parol, SMS-kod yoki 2FA so‘ralmaydi. Bu 100% firibgarlik belgisi.",
         },
         {
-          question: "Eng arzon va xavfsiz yo‘l qaysi?",
+          question: "Sovg‘ani oluvchi ham pul to‘laydimi?",
           answer:
-            "Narxlarni solishtirib, ishonchli mahalliy bot orqali so‘mda sotib olish — vaqt yo‘qotmasdan va xavfsiz.",
+            "Premium sovg‘asini yuboruvchi to‘laydi. Qabul qiluvchidan sovg‘ani ochish uchun qo‘shimcha to‘lov talab qilinmaydi.",
         },
       ],
     },

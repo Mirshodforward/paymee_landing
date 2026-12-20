@@ -5,9 +5,13 @@ import { readFileSync } from "node:fs";
 const read = file => readFileSync(new URL("../.next/server/app/" + file, import.meta.url), "utf8");
 const urls = [...read("sitemap.xml.body").matchAll(/<loc>([^<]+\/blog\/[^<]+)<\/loc>/g)].map(m => new URL(m[1]));
 const premium = { p3: 159900, p6: 216000, p12: 388000 };
+const stars = { s50: 11000, s100: 22000 };
 const expected = new Map([
   ["/uz/blog/telegram-premium-eng-oson-usul", [4, premium]],
   ["/uz/blog/telegram-premium-narxi-ozbekistonda-2026", [11, premium]],
+  ["/uz/blog/telegram-premium-bepul-olish-haqiqat", [31, premium]],
+  ["/uz/blog/telegram-stars-narxi", [135, stars]],
+  ["/ru/blog/telegram-stars-narxi", [135, stars]],
 ]);
 const sources = new Set();
 const clean = html => html.replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
@@ -37,8 +41,15 @@ for (const url of urls) {
   const end = html.indexOf('class="prose-v2', start);
   assert.ok(start > 0 && end > start, path);
   const answer = clean(html.slice(start, end));
-  assert.match(answer, /1 oylik Premium hozircha sotuvda yo‘q/, path);
-  assert.match(title, /159 900/, path);
+  if (amounts === premium) {
+    assert.match(answer, /1 oylik Premium hozircha sotuvda yo‘q/, path);
+    if (id === 31) assert.match(answer, /pullik tariflarni/, path);
+    else assert.match(title, /159 900/, path);
+  } else {
+    assert.match(clean(title), /11 000/, path);
+    for (const price of ["11 000", "12 000", "22 000", "24 000"]) assert.ok(answer.includes(price), path);
+    for (const [, , body] of links) assert.match(clean(body), /Karta o‘tkazmasi|Перевод на карту/, path);
+  }
   if (id === 11) {
     assert.match(title, /388 000/);
     assert.match(answer, /32 333/);

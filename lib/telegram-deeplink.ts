@@ -85,13 +85,19 @@ type ArticleLinkOptions = {
   recipient?: never;
 } & (
   | { placement: "mid" | "end"; product: DeepLinkProduct }
-  | { placement: "top"; locale: "uz" | "ru" | "en"; product: { kind: "premium"; months: PremiumPlan["months"] } }
+  | {
+      placement: "top";
+      locale: "uz" | "ru" | "en";
+      product: { kind: "premium"; months: PremiumPlan["months"] } | { kind: "stars"; amount: 50 | 100 };
+    }
 );
 
 function articleSource(options: ArticleLinkOptions): string {
   const { articleId: id, placement } = options;
   if (!Number.isSafeInteger(id) || id < 1) throw new Error("Blog articleId: " + id);
-  const suffix = placement === "top" ? `top${options.product.months}_${options.locale}` : placement;
+  const suffix = placement === "top"
+    ? `top${options.product.kind === "premium" ? options.product.months : options.product.amount}_${options.locale}`
+    : placement;
   const source = `w_b${id}_${suffix}`;
   if (source.length > 32) throw new Error("Blog manbasi 32 belgidan oshdi: " + source);
   return source;

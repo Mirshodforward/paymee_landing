@@ -6,15 +6,19 @@ import { formatStarsPrice } from "@/lib/products";
 
 const SLUG = "telegram-stars-narxi";
 
+// Mobil ekranda summa va valyuta belgisi ajralib ketmasin.
+function answerPrice(amount: number, locale: "uz" | "ru", method: "card" | "gateway" = "card") {
+  return formatStarsPrice(amount, locale, method).replaceAll(" ", "\u00a0");
+}
+
 /* ---------------- UZ ---------------- */
 function UzAnswer() {
   return (
     <p>
-      StarsPaymee’da 1 dona Stars Uzcard/Humo kartaga o‘tkazmada <b>{formatStarsPrice(1, "uz")}</b> (50 ta —{" "}
-      <b>{formatStarsPrice(50, "uz")}</b>), Click, Payme, Uzum yoki Paynet orqali{" "}
-      <b>{formatStarsPrice(1, "uz", "gateway")}</b> (50 ta — <b>{formatStarsPrice(50, "uz", "gateway")}</b>). Rasmiy
-      oqimda esa ustiga valyuta konvertatsiyasi va do‘kon komissiyasi qo‘shiladi. Joriy summa buyurtma paytida botda
-      ko‘rsatiladi.
+      UzCard yoki HUMO kartasiga o‘tkazmada <strong>50 Stars {answerPrice(50, "uz")}</strong>,{" "}
+      <strong>100 Stars {answerPrice(100, "uz")}</strong> turadi. Click, Payme, Uzum yoki Paynet
+      tugmasi orqali to‘lasangiz, 50 Stars uchun {answerPrice(50, "uz", "gateway")}, 100 Stars uchun{" "}
+      {answerPrice(100, "uz", "gateway")} to‘laysiz. Tugma Stars miqdorini belgilaydi. To‘lov usulini do‘konda tanlaysiz.
     </p>
   );
 }
@@ -24,7 +28,7 @@ function UzBody() {
     <>
       <h2 id="omillar">Stars narxiga ta’sir qiluvchi omillar</h2>
       <KeyFacts label="Narx nimaga bog‘liq">
-        <li><b>Paket hajmi</b> — qancha ko‘p olsangiz, birlik narxi shuncha barqaror rejalashtiriladi.</li>
+        <li><b>Paket hajmi</b> — jami summa Stars soni va tanlangan to‘lov usuliga bog‘liq.</li>
         <li>
           <b>To‘lov usuli</b> — StarsPaymee’da karta o‘tkazmasida {formatStarsPrice(1, "uz")}/dona, Click, Payme, Uzum
           yoki Paynet orqali {formatStarsPrice(1, "uz", "gateway")}/dona; boshqa xizmatlarda ham usullar turlicha
@@ -122,10 +126,10 @@ function UzBody() {
 function RuAnswer() {
   return (
     <p>
-      В StarsPaymee 1 Stars стоит <b>{formatStarsPrice(1, "ru")}</b> при переводе на карту Uzcard/Humo (50 штук —{" "}
-      <b>{formatStarsPrice(50, "ru")}</b>) и <b>{formatStarsPrice(1, "ru", "gateway")}</b> через Click, Payme, Uzum или
-      Paynet (50 штук — <b>{formatStarsPrice(50, "ru", "gateway")}</b>). В официальном сценарии сверху добавляются
-      конвертация валюты и комиссия магазина. Актуальная сумма показывается в боте при заказе.
+      При переводе на карту UzCard или HUMO <strong>50 Stars стоят {answerPrice(50, "ru")}</strong>,{" "}
+      <strong>100 Stars — {answerPrice(100, "ru")}</strong>. При оплате через кнопку Click, Payme, Uzum
+      или Paynet за 50 Stars вы заплатите {answerPrice(50, "ru", "gateway")}, за 100 Stars —{" "}
+      {answerPrice(100, "ru", "gateway")}. Ниже выберите количество, а в магазине — способ оплаты.
     </p>
   );
 }
@@ -135,7 +139,7 @@ function RuBody() {
     <>
       <h2 id="omillar">Факторы, влияющие на цену Stars</h2>
       <KeyFacts label="От чего зависит цена">
-        <li><b>Размер пакета</b> — чем больше объём, тем предсказуемее планируется стоимость единицы.</li>
+        <li><b>Размер пакета</b> — итоговая сумма зависит от количества Stars и способа оплаты.</li>
         <li>
           <b>Способ оплаты</b> — в StarsPaymee переводом на карту {formatStarsPrice(1, "ru")} за штуку, через Click,
           Payme, Uzum или Paynet — {formatStarsPrice(1, "ru", "gateway")}; в других сервисах способы тоже могут
@@ -373,7 +377,7 @@ export const post: AeoPost = {
   category: "Stars",
   type: "info",
   datePublished: "2026-08-02",
-  dateModified: "2026-10-06",
+  dateModified: "2026-12-20",
   keywords: [
     "telegram stars narxi",
     "stars narxi qancha",
@@ -387,13 +391,12 @@ export const post: AeoPost = {
   ],
   locales: {
     uz: {
-      title: "Telegram Stars narxi qancha turadi (2026)",
-      excerpt:
-        "Telegram Stars narxi qanday shakllanadi: paket hajmi, to‘lov usuli va kurs ta’siri. Joriy narx jadvali va eng qulay narxni topish yo‘llari.",
-      metaTitle: "Telegram Stars narxi (2026) — to‘liq jadval",
-      metaDescription:
-        `Telegram Stars narxi qancha? 1 dona ${formatStarsPrice(1, "uz")} (karta o‘tkazmasi) yoki ${formatStarsPrice(1, "uz", "gateway")} (Click, Payme, Uzum, Paynet). Narxga ta’sir qiluvchi omillar va joriy narx jadvali.`,
+      title: "Telegram Stars narxi — 50 va 100 ta yulduz qancha turadi?",
+      excerpt: "Bir xil miqdordagi Stars uchun nega ikki xil narx chiqadi? Karta o‘tkazmasi bilan ilovadagi to‘lov tugmasi orasidagi farqni solishtiring.",
+      metaTitle: { absolute: `Telegram Stars narxi — 50 ta ${formatStarsPrice(50, "uz")} (karta o‘tkazmasi)` },
+      metaDescription: `Karta o‘tkazmasida 50 Stars ${formatStarsPrice(50, "uz")}, 100 Stars ${formatStarsPrice(100, "uz")} turadi. Click, Payme, Uzum yoki Paynet tugmasi orqali to‘lov narxlarini solishtiring.`,
       answerTitle: "Qisqa javob",
+      answerPlans: "stars",
       Answer: UzAnswer,
       Body: UzBody,
       ctaHeading: "Joriy narxni tekshiring",
@@ -401,13 +404,12 @@ export const post: AeoPost = {
       faq: uzFaq,
     },
     ru: {
-      title: "Сколько стоят Telegram Stars (2026)",
-      excerpt:
-        "Как формируется цена Telegram Stars: размер пакета, способ оплаты и влияние курса. Актуальная таблица цен и как найти выгодный вариант.",
-      metaTitle: "Цена Telegram Stars (2026) — полная таблица",
-      metaDescription:
-        `Сколько стоят Telegram Stars? 1 штука ${formatStarsPrice(1, "ru")} (перевод на карту) или ${formatStarsPrice(1, "ru", "gateway")} (Click, Payme, Uzum, Paynet). Факторы, влияющие на цену, и актуальная таблица.`,
+      title: "Сколько стоят 50 и 100 звёзд в Telegram в Узбекистане?",
+      excerpt: "Почему за одинаковое количество Stars можно заплатить по-разному? Сравните перевод на карту и оплату через кнопку в магазине.",
+      metaTitle: { absolute: `Сколько стоят звёзды в ТГ? 50 за ${formatStarsPrice(50, "ru")} переводом` },
+      metaDescription: `При переводе на карту 50 Stars стоят ${formatStarsPrice(50, "ru")}, 100 Stars — ${formatStarsPrice(100, "ru")}. Сравните цены в сумах при оплате через Click, Payme, Uzum или Paynet.`,
       answerTitle: "Краткий ответ",
+      answerPlans: "stars",
       Answer: RuAnswer,
       Body: RuBody,
       ctaHeading: "Проверьте актуальную цену",

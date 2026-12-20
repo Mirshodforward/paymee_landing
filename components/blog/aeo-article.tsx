@@ -160,7 +160,7 @@ export async function AeoArticle({
         <div style={{ marginTop: 26 }}>
           <AnswerBox label={c.answerTitle}>
             <Answer />
-            {c.answerPlans && <AnswerPlans articleId={post.articleId} locale={ui} />}
+            {c.answerPlans && <AnswerPlans kind={c.answerPlans} articleId={post.articleId} locale={ui} />}
           </AnswerBox>
         </div>
 
