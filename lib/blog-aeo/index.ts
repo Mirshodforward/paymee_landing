@@ -303,6 +303,8 @@ import { post as p281 } from "./posts/281-bigo-live-efirda-birinchi-sovga-yubori
 import { post as p282 } from "./posts/282-mobile-legends-id-qayerda-server-id";
 // 2026-12-20 (Avtoblogyoz): Steam balans yetmayapti — $12 qo‘shsam yetadimi?
 import { post as p283 } from "./posts/283-steam-balans-yetmayapti-qancha-dollar-kerak";
+// 2026-12-21 (Avtoblogyoz): Brawl Pass Plus farqi — mavsum skini uchun Plus shartmi?
+import { post as p284 } from "./posts/284-brawl-pass-plus-farqi";
 // Gift marketlar nomidan yozadigan soxta akkauntlar (Telegram ogohlantirishi)
 
 /** Barcha AEO-optimized maqolalar (sana bo‘yicha yangidan eskiga). */
@@ -516,6 +518,7 @@ export const aeoPosts: RegisteredPost[] = [
   legacy(281, p281),
   p282,
   p283,
+  p284,
 ].sort((a, b) => (a.datePublished < b.datePublished ? 1 : a.datePublished > b.datePublished ? -1 : 0));
 
 const bySlug = new Map(aeoPosts.map((p) => [p.slug, p]));
