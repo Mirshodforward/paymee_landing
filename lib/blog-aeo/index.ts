@@ -307,6 +307,8 @@ import { post as p283 } from "./posts/283-steam-balans-yetmayapti-qancha-dollar-
 import { post as p284 } from "./posts/284-tugilgan-kunga-nft-ijara-muddati";
 // 2026-12-21 (Avtoblogyoz): eSIM nima va plastik SIM kartasiz internet qanday ishlaydi?
 import { post as p285 } from "./posts/285-esim-nima-qanday-ishlaydi";
+// 2026-12-21 (Avtoblogyoz): Blood Strike donat Uzbekistan — Gold olishning 7 qadami
+import { post as p286 } from "./posts/286-blood-strike-gold-sotib-olish";
 // Gift marketlar nomidan yozadigan soxta akkauntlar (Telegram ogohlantirishi)
 
 /** Barcha AEO-optimized maqolalar (sana bo‘yicha yangidan eskiga). */
@@ -522,6 +524,7 @@ export const aeoPosts: RegisteredPost[] = [
   p283,
   p284,
   p285,
+  p286,
 ].sort((a, b) => (a.datePublished < b.datePublished ? 1 : a.datePublished > b.datePublished ? -1 : 0));
 
 const bySlug = new Map(aeoPosts.map((p) => [p.slug, p]));
