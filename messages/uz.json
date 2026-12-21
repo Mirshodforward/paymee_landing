@@ -175,7 +175,7 @@
       },
       {
         "question": "Narxlar qancha?",
-        "answer": "Telegram Stars donasi UzCard/HUMO kartaga o‘tkazmada 220 so‘m (50 yulduz — 11 000 so‘m), Click, Payme, Uzum yoki Paynet orqali 240 so‘m (50 yulduz — 12 000 so‘m). Telegram Premium: 3 oy 159 900 so‘m, 6 oy 216 000 so‘m, 12 oy 388 000 so‘m — Premium narxi barcha to‘lov usulida (karta, Click, Payme, Uzum, Paynet) bir xil. Bu bozordagi eng arzon narxlardan biri."
+        "answer": "Telegram Stars donasi UzCard/HUMO kartaga o‘tkazmada 220 so‘m (50 yulduz — 11 000 so‘m), Click, Payme, Uzum yoki Paynet orqali 240 so‘m (50 yulduz — 12 000 so‘m). Telegram Premium: 3 oy 159 900 so‘mdan, 6 oy 216 000 so‘mdan, 12 oy 388 000 so‘mdan boshlanadi. Jami summa tanlangan to‘lov usuliga bog‘liq."
       },
       {
         "question": "Telegram sovg‘alarini qanday yuboraman?",
@@ -777,20 +777,20 @@
       }
     ],
     "stepsKicker": "Qo‘llanma",
-    "stepsTitle": "Telegram Premium qanday sotib olinadi?",
-    "stepsSub": "Botda uch qadam — ro‘yxatdan o‘tish shart emas",
+    "stepsTitle": "UzCard yoki HUMO bilan Telegram Premium qanday olinadi?",
+    "stepsSub": "To‘lov uchun UzCard yoki HUMO kartangiz, obunani yuborish uchun esa qabul qiluvchining Telegram foydalanuvchi nomi kerak.",
     "steps": [
       {
-        "t": "Botni oching",
-        "d": "@StarsPaymee_bot ga kiring va «Premium» bo‘limini tanlang."
+        "t": "Botda Premium bo‘limini oching",
+        "d": "Telegram’da @StarsPaymee_bot manzilini oching. Premium bo‘limida 3, 6 yoki 12 oylik obunani tanlang."
       },
       {
-        "t": "Muddat va username",
-        "d": "3, 6 yoki 12 oyni tanlang. O‘zingizning yoki sovg‘a oluvchining @username’ini kiriting."
+        "t": "Qabul qiluvchini tekshiring",
+        "d": "O‘zingizning yoki sovg‘a oluvchining @username manzilini kiriting. Davom etishdan oldin ko‘rsatilgan profil va muddatni tekshiring."
       },
       {
-        "t": "To‘lang va oling",
-        "d": "Ko‘rsatilgan karta raqamiga aynan ko‘rsatilgan summani o‘tkazing — tizim tushumni avtomatik aniqlaydi va Premium 5 soniyada faollashadi."
+        "t": "UzCard yoki HUMO bilan to‘lang",
+        "d": "To‘lov usullaridan kartaga o‘tkazmani tanlang. Bank ilovangizda buyurtmada ko‘rsatilgan karta raqamiga aynan o‘sha summani yuboring."
       }
     ],
     "stepsCta": "{months} oyga olish — {price}",
@@ -829,7 +829,7 @@
       },
       {
         "q": "UzCard yoki HUMO bilan sotib olish mumkinmi?",
-        "a": "Ha. Ko‘rsatilgan UzCard/HUMO kartaga istalgan ilovadan (Click, Payme, Paynet, Uzum, Beepul, Alif) o‘tkazma qilasiz yoki botdagi Click, Payme, Uzum, Paynet tugmasi bilan ilovada onlayn to‘laysiz. Premium narxi ikkala yo‘lda bir xil."
+        "a": "Ha. Kartaga o‘tkazmani tanlasangiz, buyurtmada karta raqami va yuboriladigan summa ko‘rinadi. Onlayn to‘lov tugmasini tanlasangiz, ustama qo‘shilishi mumkin. Tasdiqlashdan oldin tanlagan usulingiz uchun jami summani tekshiring."
       },
       {
         "q": "Premium qancha vaqtda faollashadi?",
@@ -864,8 +864,8 @@
         "a": "Yo‘q, mustaqil reseller. Xizmat Telegram’ning rasmiy Gift Premium mexanizmi orqali ko‘rsatiladi, obuna sizning haqiqiy akkauntingizga rasmiy yo‘l bilan biriktiriladi."
       },
       {
-        "q": "Telegram Premium olish uchun qaysi bot ishonchli?",
-        "a": "@StarsPaymee_bot — 1,5 yildan ortiq ishlaydi, bajarilgan buyurtmalar hisoblagichi saytda ochiq, faqat @username so‘raydi. Premium bot orqali to‘lovdan keyin 5 soniyada faollashadi."
+        "q": "Telegram Premium qaysi bot orqali olinadi?",
+        "a": "StarsPaymee orqali obuna olish uchun Telegram’da @StarsPaymee_bot manzilini oching va Premium bo‘limini tanlang. 3, 6 va 12 oylik obuna qabul qiluvchining @username manziliga yuboriladi. Telegram paroli yoki kirish kodi kerak emas."
       },
       {
         "q": "1 yillik Telegram Premium narxi qancha?",
@@ -895,7 +895,7 @@
   "productPage": {
     "payKicker": "To‘lov",
     "payTitle": "UzCard, HUMO, Click, Payme, Paynet, Uzum, Beepul, Alif va naqd pul — hammasi so‘mda",
-    "paySub": "Ikki yo‘l bor. Onlayn to‘lov: botda Click, Payme, Uzum yoki Paynet tugmasini tanlaysiz — summa tayyor turadi, faqat tasdiqlaysiz va to‘lov avtomatik qabul qilinadi. Karta o‘tkazmasi: bot ko‘rsatgan UzCard/HUMO kartaga istalgan ilovadan aynan ko‘rsatilgan summani yuborasiz. Premium narxi ikkala yo‘lda bir xil; Stars va boshqa mahsulotlar onlayn to‘lovda biroz qimmatroq — yakuniy summa to‘lovdan oldin botda ko‘rsatiladi.",
+    "paySub": "Kartaga o‘tkazish uchun bank ilovangizda buyurtmada berilgan karta raqami va summani kiriting. Onlayn to‘lovni tanlasangiz, to‘lov sahifasida summa tayyor turadi. Usulga qarab jami summa farq qilishi mumkin.",
     "payMethods": [
       {
         "t": "UzCard",

@@ -166,7 +166,7 @@
       },
       {
         "question": "How much does it cost?",
-        "answer": "Telegram Stars cost 220 so‘m each by UzCard/HUMO card transfer (50 Stars for 11,000 so‘m) and 240 so‘m via Click, Payme, Uzum or Paynet (50 Stars for 12,000 so‘m). Telegram Premium: 3 months 159,900 so‘m, 6 months 216,000 so‘m, 12 months 388,000 so‘m, the same on every payment method (card, Click, Payme, Uzum, Paynet) — among the cheapest prices on the market."
+        "answer": "Telegram Stars cost 220 so‘m each by UzCard/HUMO card transfer (50 Stars for 11,000 so‘m) and 240 so‘m via Click, Payme, Uzum or Paynet (50 Stars for 12,000 so‘m). Telegram Premium: from 159,900 UZS for 3 months, 216,000 UZS for 6 months and 388,000 UZS for 12 months. The total depends on your payment method."
       },
       {
         "question": "How do I send Telegram gifts?",
@@ -768,20 +768,20 @@
       }
     ],
     "stepsKicker": "Guide",
-    "stepsTitle": "How to buy Telegram Premium?",
-    "stepsSub": "Three steps in the bot — no sign-up",
+    "stepsTitle": "How do I buy Telegram Premium with an UzCard or HUMO card?",
+    "stepsSub": "You’ll need an UzCard or HUMO card to pay and the recipient’s Telegram username to send the subscription.",
     "steps": [
       {
-        "t": "Open the bot",
-        "d": "Go to @StarsPaymee_bot and pick the “Premium” section."
+        "t": "Open Premium in the bot",
+        "d": "Open @StarsPaymee_bot in Telegram. In the Premium section, choose a 3-, 6- or 12-month subscription."
       },
       {
-        "t": "Term and username",
-        "d": "Choose 3, 6 or 12 months and enter your @username or the recipient’s."
+        "t": "Check the recipient",
+        "d": "Enter your own @username or the username of the person receiving the gift. Check the profile and subscription length before continuing."
       },
       {
-        "t": "Pay and receive",
-        "d": "Transfer exactly the shown amount to the shown card — the system detects the payment automatically and Premium activates in 5 seconds."
+        "t": "Pay with UzCard or HUMO",
+        "d": "Choose the card transfer option. In your banking app, send the exact amount shown in the order to the card number listed there."
       }
     ],
     "stepsCta": "Get {months} months — {price}",
@@ -820,7 +820,11 @@
       },
       {
         "q": "Can I buy with UzCard or HUMO?",
-        "a": "Yes. Transfer to the shown UzCard/HUMO card from any app (Click, Payme, Paynet, Uzum, Beepul, Alif), or pay online with the Click, Payme, Uzum or Paynet button in the bot. The Premium price is the same either way."
+        "a": "Yes. Choose card transfer to see the destination card number and the exact amount to send. An online payment button may include a markup. Check the total for your chosen method before confirming."
+      },
+      {
+        "q": "Which bot can I use to buy Telegram Premium?",
+        "a": "To buy from StarsPaymee, open @StarsPaymee_bot in Telegram and select Premium. The bot sends a 3-, 6- or 12-month subscription to the recipient’s Telegram username. You don’t need to share a Telegram password or login code."
       },
       {
         "q": "How fast does Premium activate?",
@@ -866,7 +870,7 @@
   "productPage": {
     "payKicker": "Payment",
     "payTitle": "UzCard, HUMO, Click, Payme, Paynet, Uzum, Beepul, Alif and cash — all in so'm",
-    "paySub": "There are two routes. Online payment: pick Click, Payme, Uzum or Paynet in the bot — the amount is pre-filled, you just confirm, and the payment is accepted automatically. Card transfer: from any app, send exactly the shown amount to the UzCard/HUMO card the bot displays. Premium costs the same either way; Stars and other products cost slightly more through online payment — the bot shows the final total before you pay.",
+    "paySub": "For a card transfer, enter the card number and exact amount from your order in your banking app. For an online payment, the amount is filled in on the payment page. Check the total for the method you choose.",
     "payMethods": [
       {
         "t": "UzCard",
