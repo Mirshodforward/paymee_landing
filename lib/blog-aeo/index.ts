@@ -305,6 +305,8 @@ import { post as p282 } from "./posts/282-mobile-legends-id-qayerda-server-id";
 import { post as p283 } from "./posts/283-steam-balans-yetmayapti-qancha-dollar-kerak";
 // 2026-12-21 (Avtoblogyoz): Tug‘ilgan kunga NFT ijara uchun 1 kun yetadimi?
 import { post as p284 } from "./posts/284-tugilgan-kunga-nft-ijara-muddati";
+// 2026-12-21 (Avtoblogyoz): eSIM nima va plastik SIM kartasiz internet qanday ishlaydi?
+import { post as p285 } from "./posts/285-esim-nima-qanday-ishlaydi";
 // Gift marketlar nomidan yozadigan soxta akkauntlar (Telegram ogohlantirishi)
 
 /** Barcha AEO-optimized maqolalar (sana bo‘yicha yangidan eskiga). */
@@ -519,6 +521,7 @@ export const aeoPosts: RegisteredPost[] = [
   p282,
   p283,
   p284,
+  p285,
 ].sort((a, b) => (a.datePublished < b.datePublished ? 1 : a.datePublished > b.datePublished ? -1 : 0));
 
 const bySlug = new Map(aeoPosts.map((p) => [p.slug, p]));
