@@ -309,6 +309,8 @@ import { post as p284 } from "./posts/284-tugilgan-kunga-nft-ijara-muddati";
 import { post as p285 } from "./posts/285-esim-nima-qanday-ishlaydi";
 // 2026-12-21 (Avtoblogyoz): Call of Duty: Mobile’da 80 CP necha so‘m? 420 CP-chi?
 import { post as p286 } from "./posts/286-codm-80-420-cp-narxi-somda";
+// 2026-12-22 (Avtoblogyoz): Roblox redeem kodini Android’da qayerga kiritaman?
+import { post as p287 } from "./posts/287-roblox-redeem-kod-telefonda-kiritish";
 // Gift marketlar nomidan yozadigan soxta akkauntlar (Telegram ogohlantirishi)
 
 /** Barcha AEO-optimized maqolalar (sana bo‘yicha yangidan eskiga). */
@@ -525,6 +527,7 @@ export const aeoPosts: RegisteredPost[] = [
   p284,
   p285,
   p286,
+  p287,
 ].sort((a, b) => (a.datePublished < b.datePublished ? 1 : a.datePublished > b.datePublished ? -1 : 0));
 
 const bySlug = new Map(aeoPosts.map((p) => [p.slug, p]));
