@@ -313,6 +313,8 @@ import { post as p286 } from "./posts/286-codm-80-420-cp-narxi-somda";
 import { post as p287 } from "./posts/287-standoff-2-avtomatik-donat-gold-muddati";
 // 2026-12-22 (Avtoblogyoz): Free Fire’da «100+10 almaz nima»? Jami 110 olmosmi?
 import { post as p288 } from "./posts/288-free-fire-100-10-olmos-nima";
+// 2026-12-22 (Avtoblogyoz): PUBG UC Click orqali qanday olinadi? 5 qadam
+import { post as p289 } from "./posts/289-pubg-uc-click-uzum-bank-orqali";
 // Gift marketlar nomidan yozadigan soxta akkauntlar (Telegram ogohlantirishi)
 
 /** Barcha AEO-optimized maqolalar (sana bo‘yicha yangidan eskiga). */
@@ -531,6 +533,7 @@ export const aeoPosts: RegisteredPost[] = [
   p286,
   p287,
   p288,
+  p289,
 ].sort((a, b) => (a.datePublished < b.datePublished ? 1 : a.datePublished > b.datePublished ? -1 : 0));
 
 const bySlug = new Map(aeoPosts.map((p) => [p.slug, p]));
