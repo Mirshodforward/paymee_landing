@@ -152,7 +152,7 @@ function UzBody() {
           ["Premium 12 oy", `${som(premium(12), "uz")}`],
         ]}
       />
-      <p>Stars bo‘yicha eng kam buyurtma — 50 ta. Premium narxi barcha to‘lov usulida bir xil. 1 oylik tarif hozircha sotuvda yo‘q.</p>
+      <p>Stars bo‘yicha eng kam buyurtma — 50 ta. Premium narxi tanlangan to‘lov usuliga bog‘liq. 1 oylik tarif hozircha sotuvda yo‘q.</p>
       <p>Bitta cheklovni oldindan biling. Faol Premium obunasi bor akkauntga bot yangi Premium buyurtmasini ochmaydi, muddat ustiga qo‘shilmaydi. Buyurtma odatda bir necha soniyada avtomatik yetkaziladi. Tariflar <Link href="/stars">Stars</Link> va <Link href="/premium">Premium</Link> sahifalarida jamlangan.</p>
       <Sources
         label={"Manbalar"}
@@ -306,7 +306,7 @@ function RuBody() {
           ["Premium на 12 месяцев", `${som(premium(12), "ru")}`],
         ]}
       />
-      <p>Минимальный заказ Stars — 50 штук. Цена Premium одинакова при любом способе оплаты. Тариф на 1 месяц пока недоступен.</p>
+      <p>Минимальный заказ Stars — 50 штук. Цена Premium зависит от способа оплаты. Тариф на 1 месяц пока недоступен.</p>
       <p>Одно ограничение стоит знать заранее. На аккаунт с активной подпиской Premium бот новый заказ Premium не откроет — срок поверх действующей подписки не добавляется. Обычно заказ доставляется автоматически за несколько секунд. Все тарифы собраны на страницах <Link href="/stars">Stars</Link> и <Link href="/premium">Premium</Link>.</p>
       <Sources
         label={"Источники"}
@@ -460,7 +460,7 @@ function EnBody() {
           ["Premium, 12 months", `${som(premium(12), "en")}`],
         ]}
       />
-      <p>The minimum Stars order is 50. Premium costs the same with every payment method. The one-month plan is currently unavailable.</p>
+      <p>The minimum Stars order is 50. The total for Premium depends on the payment method. The one-month plan is currently unavailable.</p>
       <p>One limitation to know in advance: the bot won’t open a new Premium order for an account that already has an active subscription, and time isn’t added on top. Orders are usually delivered automatically within a few seconds. All plans are listed on the <Link href="/stars">Stars</Link> and <Link href="/premium">Premium</Link> pages.</p>
       <Sources
         label={"Sources"}

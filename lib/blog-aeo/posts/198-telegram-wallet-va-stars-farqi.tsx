@@ -133,7 +133,7 @@ function UzBody() {
         <li>kolleksion sovg‘ani blokcheynga chiqarish uchun — hamyon kerak bo‘lishi mumkin;</li>
         <li>Telegram Premium uchun — hamyon shart emas.</li>
       </ul>
-      <p>Premium ham username orqali, Telegram’ning sovg‘a mexanizmi bilan ulanadi: 3 oy {som(premium(3), "uz")}, 6 oy {som(premium(6), "uz")}, 12 oy {som(premium(12), "uz")}. Narx hamma to‘lov usulida bir xil. Akkauntda Premium hali faol bo‘lsa, bot yangi buyurtma ochmaydi. Tariflar <Link href="/premium">Premium sahifasida</Link>.</p>
+      <p>Premium ham username orqali, Telegram’ning sovg‘a mexanizmi bilan ulanadi: 3 oy {som(premium(3), "uz")}, 6 oy {som(premium(6), "uz")}, 12 oy {som(premium(12), "uz")}. Narx tanlangan to‘lov usuliga bog‘liq. Akkauntda Premium hali faol bo‘lsa, bot yangi buyurtma ochmaydi. Tariflar <Link href="/premium">Premium sahifasida</Link>.</p>
       <p>Telegram’dan kundalik foydalanadiganlarning ko‘piga Stars yetadi. Wallet esa kripto bilan ataylab ishlaydigan va bu yo‘lning xavflarini tushunadigan odam uchun.</p>
       <Sources
         label={"Manbalar"}
@@ -268,7 +268,7 @@ function RuBody() {
         <li>вывод коллекционного подарка в блокчейн — кошелёк может понадобиться;</li>
         <li>Telegram Premium — кошелёк не обязателен.</li>
       </ul>
-      <p>Premium тоже подключается по username, через механизм подарков Telegram: 3 месяца {som(premium(3), "ru")}, 6 месяцев {som(premium(6), "ru")}, 12 месяцев {som(premium(12), "ru")}. Цена одинаковая при любом способе оплаты. Если на аккаунте Premium ещё активен, бот не откроет новый заказ. Тарифы — на <Link href="/premium">странице Premium</Link>.</p>
+      <p>Premium тоже подключается по username, через механизм подарков Telegram: 3 месяца {som(premium(3), "ru")}, 6 месяцев {som(premium(6), "ru")}, 12 месяцев {som(premium(12), "ru")}. Цена зависит от способа оплаты. Если на аккаунте Premium ещё активен, бот не откроет новый заказ. Тарифы — на <Link href="/premium">странице Premium</Link>.</p>
       <p>Большинству тех, кто пользуется Telegram каждый день, хватит Stars. Wallet — для тех, кто осознанно работает с криптой и понимает риски этого пути.</p>
       <Sources
         label={"Источники"}
@@ -403,7 +403,7 @@ function EnBody() {
         <li>moving a collectible gift onto the blockchain: you may need a wallet;</li>
         <li>Telegram Premium: no wallet needed.</li>
       </ul>
-      <p>Premium is also activated by username, through Telegram’s gifting mechanism: 3 months {som(premium(3), "en")}, 6 months {som(premium(6), "en")}, 12 months {som(premium(12), "en")}. The price is the same for every payment method. If Premium is still active on the account, the bot won’t open a new order. Plans are listed on the <Link href="/premium">Premium page</Link>.</p>
+      <p>Premium is also activated by username, through Telegram’s gifting mechanism: 3 months {som(premium(3), "en")}, 6 months {som(premium(6), "en")}, 12 months {som(premium(12), "en")}. The price depends on the payment method. If Premium is still active on the account, the bot won’t open a new order. Plans are listed on the <Link href="/premium">Premium page</Link>.</p>
       <p>For most people who use Telegram every day, Stars are enough. Wallet is for those who choose to work with crypto and understand the risks that come with it.</p>
       <Sources
         label={"Sources"}

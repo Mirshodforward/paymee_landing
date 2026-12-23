@@ -22,7 +22,7 @@ function UzBody() {
         <li><b>Obuna muddati</b> — 3, 6 yoki 12 oy.</li>
         <li><b>To‘lov platformasi</b> — App Store, Google Play yoki veb orqali narx farq qilishi mumkin.</li>
         <li><b>Mintaqa</b> — turli davlatlarda narx valyuta kursiga qarab o‘zgaradi.</li>
-        <li><b>To‘lov usuli</b> — ta’sir qilmaydi: karta, Click, Payme, Uzum yoki Paynet bilan summa bir xil.</li>
+        <li><b>To‘lov usuli</b> — yakuniy summaga ta’sir qiladi. Botda karta o‘tkazmasi va onlayn to‘lov narxini solishtiring.</li>
       </KeyFacts>
 
       <h2 id="jadval">Joriy tariflar</h2>
@@ -83,7 +83,7 @@ function RuBody() {
         <li><b>Срок подписки</b> — 3, 6 или 12 месяцев.</li>
         <li><b>Платформа оплаты</b> — цена может отличаться в App Store, Google Play или в вебе.</li>
         <li><b>Регион</b> — в разных странах цена меняется по курсу валюты.</li>
-        <li><b>Способ оплаты</b> — не влияет: картой, через Click, Payme, Uzum или Paynet сумма одинаковая.</li>
+        <li><b>Способ оплаты</b> — влияет на итог. Сравните в боте сумму при переводе на карту и при онлайн-оплате.</li>
       </KeyFacts>
 
       <h2 id="jadval">Актуальные тарифы</h2>
@@ -144,7 +144,7 @@ function EnBody() {
         <li><b>Subscription term</b> — 3, 6 or 12 months.</li>
         <li><b>Payment platform</b> — the price can differ on App Store, Google Play or the web.</li>
         <li><b>Region</b> — prices shift with the exchange rate across countries.</li>
-        <li><b>Payment method</b> — makes no difference: card, Click, Payme, Uzum or Paynet, the total is the same.</li>
+        <li><b>Payment method</b> — can affect the total. Compare the card transfer and online payment amounts in the bot.</li>
       </KeyFacts>
 
       <h2 id="jadval">Current plans</h2>

@@ -140,7 +140,7 @@ function UzBody() {
         <li>Do‘stga yulduz yoki Premium yuborish uchun havola tarqatish shart emas. <a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a>’da uning username’ini kiritasiz va so‘mda to‘laysiz.</li>
         <li>StarsPaymee — mustaqil xizmat, Telegram kompaniyasi emas.</li>
       </ul>
-      <p>Stars narxi to‘lov usuliga bog‘liq. 1 ta Stars karta o‘tkazmasi (UzCard/HUMO) yoki bot balansidan to‘lansa {som(STARS_PER_UNIT_UZS, "uz")}, Click, Payme, Uzum yoki Paynet orqali to‘lansa {som(STARS_PER_UNIT_GATEWAY_UZS, "uz")} turadi. Eng kam buyurtma — 50 Stars. Premium narxi hamma usulda bir xil: 3 oyga {som(premium(3), "uz")}, 6 oyga {som(premium(6), "uz")}, 12 oyga {som(premium(12), "uz")}. Batafsil ma’lumot <Link href="/stars">Stars</Link> va <Link href="/premium">Premium</Link> sahifalarida. Xavf belgilari esa <Link href="/blog/telegram-stars-xavfsizmi">Stars xavfsizligi</Link> maqolasida yoritilgan.</p>
+      <p>Stars narxi to‘lov usuliga bog‘liq. 1 ta Stars karta o‘tkazmasi (UzCard/HUMO) yoki bot balansidan to‘lansa {som(STARS_PER_UNIT_UZS, "uz")}, Click, Payme, Uzum yoki Paynet orqali to‘lansa {som(STARS_PER_UNIT_GATEWAY_UZS, "uz")} turadi. Eng kam buyurtma — 50 Stars. Premium narxi tanlangan to‘lov usuliga bog‘liq. Bazaviy tariflar: 3 oyga {som(premium(3), "uz")}, 6 oyga {som(premium(6), "uz")}, 12 oyga {som(premium(12), "uz")}. Batafsil ma’lumot <Link href="/stars">Stars</Link> va <Link href="/premium">Premium</Link> sahifalarida. Xavf belgilari esa <Link href="/blog/telegram-stars-xavfsizmi">Stars xavfsizligi</Link> maqolasida yoritilgan.</p>
       <Sources
         label={"Manbalar"}
         items={[
@@ -281,7 +281,7 @@ function RuBody() {
         <li>Чтобы отправить другу звёзды или Premium, не нужно рассылать ссылки. В <a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a> вы вводите его username и платите в сумах.</li>
         <li>StarsPaymee — независимый сервис, а не компания Telegram.</li>
       </ul>
-      <p>Цена Stars зависит от способа оплаты. 1 Stars стоит {som(STARS_PER_UNIT_UZS, "ru")} при переводе с карты (UzCard/HUMO) или с баланса бота и {som(STARS_PER_UNIT_GATEWAY_UZS, "ru")} при оплате через Click, Payme, Uzum или Paynet. Минимальный заказ — 50 Stars. Цена Premium одинакова при любом способе оплаты: 3 месяца — {som(premium(3), "ru")}, 6 месяцев — {som(premium(6), "ru")}, 12 месяцев — {som(premium(12), "ru")}. Подробности — на страницах <Link href="/stars">Stars</Link> и <Link href="/premium">Premium</Link>. Признаки опасности разобраны в статье <Link href="/blog/telegram-stars-xavfsizmi">о безопасности Stars</Link>.</p>
+      <p>Цена Stars зависит от способа оплаты. 1 Stars стоит {som(STARS_PER_UNIT_UZS, "ru")} при переводе с карты (UzCard/HUMO) или с баланса бота и {som(STARS_PER_UNIT_GATEWAY_UZS, "ru")} при оплате через Click, Payme, Uzum или Paynet. Минимальный заказ — 50 Stars. Цена Premium зависит от способа оплаты. Базовые тарифы: 3 месяца — {som(premium(3), "ru")}, 6 месяцев — {som(premium(6), "ru")}, 12 месяцев — {som(premium(12), "ru")}. Подробности — на страницах <Link href="/stars">Stars</Link> и <Link href="/premium">Premium</Link>. Признаки опасности разобраны в статье <Link href="/blog/telegram-stars-xavfsizmi">о безопасности Stars</Link>.</p>
       <Sources
         label={"Источники"}
         items={[
@@ -422,7 +422,7 @@ function EnBody() {
         <li>You don’t need to share links to send Stars or Premium to a friend. In <a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a>, you enter their username and pay in UZS.</li>
         <li>StarsPaymee is an independent service, not the Telegram company.</li>
       </ul>
-      <p>The price of Stars depends on the payment method. One Star costs {som(STARS_PER_UNIT_UZS, "en")} when paid by card transfer (UzCard/HUMO) or from the bot balance, and {som(STARS_PER_UNIT_GATEWAY_UZS, "en")} via Click, Payme, Uzum or Paynet. The minimum order is 50 Stars. Premium costs the same with every method: {som(premium(3), "en")} for 3 months, {som(premium(6), "en")} for 6 months, {som(premium(12), "en")} for 12 months. Details are on the <Link href="/stars">Stars</Link> and <Link href="/premium">Premium</Link> pages. Warning signs are covered in the article <Link href="/blog/telegram-stars-xavfsizmi">Is Telegram Stars safe?</Link>.</p>
+      <p>The price of Stars depends on the payment method. One Star costs {som(STARS_PER_UNIT_UZS, "en")} when paid by card transfer (UzCard/HUMO) or from the bot balance, and {som(STARS_PER_UNIT_GATEWAY_UZS, "en")} via Click, Payme, Uzum or Paynet. The minimum order is 50 Stars. The total for Premium depends on the payment method. Base prices: {som(premium(3), "en")} for 3 months, {som(premium(6), "en")} for 6 months, {som(premium(12), "en")} for 12 months. Details are on the <Link href="/stars">Stars</Link> and <Link href="/premium">Premium</Link> pages. Warning signs are covered in the article <Link href="/blog/telegram-stars-xavfsizmi">Is Telegram Stars safe?</Link>.</p>
       <Sources
         label={"Sources"}
         items={[

@@ -105,7 +105,7 @@ function UzBody() {
           ["To‘lov", "TON", "Click, Payme, Uzum, Paynet (ilova yoki terminalda naqd ham), UzCard/HUMO kartaga o‘tkazma yoki bot balansi"],
           ["1 ta Stars narxi", "TON’da; so‘mdagi qiymati kursga qarab o‘zgaradi", `Karta o‘tkazmasi yoki balansdan ${som(STARS_PER_UNIT_UZS, "uz")}, Click/Payme/Uzum/Paynet orqali ${som(STARS_PER_UNIT_GATEWAY_UZS, "uz")}`],
           ["Eng kam buyurtma", "Fragment sahifasida ko‘ring", "50 Stars"],
-          ["Premium", "TON’da", `3 oy ${som(premium(3), "uz")}, 6 oy ${som(premium(6), "uz")}, 12 oy ${som(premium(12), "uz")}, hamma usulda bir xil. 1 oylik tarif hozircha sotuvda yo‘q`],
+          ["Premium", "TON’da", `3 oy ${som(premium(3), "uz")}, 6 oy ${som(premium(6), "uz")}, 12 oy ${som(premium(12), "uz")}, tanlangan to‘lov usuliga bog‘liq. 1 oylik tarif hozircha sotuvda yo‘q`],
           ["Qo‘shimcha talab", "Hamyon ilovasi va zaxira so‘zlarini saqlash", "Xalqaro karta, kripto hamyon yoki VPN kerak emas"],
           ["Yetkazish", "Bu maqolada o‘lchanmagan", "Odatda bir necha soniya (~5 soniya), avtomatik"],
         ]}
@@ -168,7 +168,7 @@ const faqUz = [
   { question: "MyTonWallet nomi o‘zgarsa, zaxira so‘zlarim yaroqsiz bo‘lib qoladimi?", answer: "Nom o‘zgarishi hozircha taxmin. Non-custodial hamyonda kalit sizda turadi, shuning uchun zaxira so‘zlarini qog‘ozda saqlang va hech qanday «migratsiya» sahifasiga kiritmang." },
   { question: "Gram Wallet’ni Telegram ichidagi hamyon deb o‘ylab, unga TON o‘tkazsam bo‘ladimi?", answer: "Shoshilmang: ilovani kim chiqargani rasman tasdiqlanmagan, manbalar bir-biriga zid. Asosiy mablag‘ni ko‘chirmasdan oldin uni bo‘sh hamyon va kichik summa bilan sinang." },
   { question: "Yangi ilova Telegram 2FA parolimni so‘rasa, Stars xaridi uchun kiritish kerakmi?", answer: "Yo‘q. Stars yoki Premium xaridi uchun 2FA parol kerak emas. Rasmiy hujjatda u kolleksion sovg‘ani blokcheynga chiqarishda so‘ralishi aytilgan va Telegram’ning o‘zida kiritiladi." },
-  { question: "TON’im yo‘q bo‘lsa, Premium’ni qanday olaman?", answer: `@StarsPaymee_bot’da @username kiritib, so‘mda to‘laysiz. 3, 6 va 12 oylik tariflar hamma usulda bir xil: ${som(premium(3), "uz")}, ${som(premium(6), "uz")}, ${som(premium(12), "uz")}.` },
+  { question: "TON’im yo‘q bo‘lsa, Premium’ni qanday olaman?", answer: `@StarsPaymee_bot’da @username kiritib, so‘mda to‘laysiz. 3, 6 va 12 oylik tariflar tanlangan to‘lov usuliga bog‘liq. Bazaviy tariflar: ${som(premium(3), "uz")}, ${som(premium(6), "uz")}, ${som(premium(12), "uz")}.` },
   { question: "Do‘stimga Stars yubormoqchiman, unda hamyon bo‘lishi kerakmi?", answer: "Yo‘q, yulduzlar uning Telegram akkauntiga tushadi. Buyurtmada uning @username’ini profilidan nusxa olib yozsangiz kifoya." },
   { question: "Botda Stars narxi nega to‘lov usuliga qarab farq qiladi?", answer: `Narx to‘lov usuliga qarab belgilangan: UzCard/HUMO kartaga o‘tkazma yoki bot balansidan bir dona ${som(STARS_PER_UNIT_UZS, "uz")}, Click, Payme, Uzum yoki Paynet orqali ${som(STARS_PER_UNIT_GATEWAY_UZS, "uz")}. Aniq summa to‘lovdan oldin ekranda chiqadi.` },
   { question: "Kolleksion sovg‘ani blokcheynga chiqarish uchun Gram Wallet kerakmi?", answer: "Bunday talab rasman aytilmagan. Telegram hujjatiga ko‘ra chiqarishdan keyin NFT’ni Fragment’ga import qilish havolasi beriladi, Fragment esa TonKeeper va MyTonWallet’ni misol qiladi." },
@@ -254,7 +254,7 @@ function RuBody() {
           ["Оплата", "TON", "Click, Payme, Uzum, Paynet (в приложении или наличными через терминал), перевод на карту UzCard/HUMO или баланс бота"],
           ["Цена 1 Stars", "В TON; в сумах зависит от курса", `Переводом на карту или с баланса — ${som(STARS_PER_UNIT_UZS, "ru")}, через Click/Payme/Uzum/Paynet — ${som(STARS_PER_UNIT_GATEWAY_UZS, "ru")}`],
           ["Минимальный заказ", "Смотрите на странице Fragment", "50 Stars"],
-          ["Premium", "В TON", `3 месяца — ${som(premium(3), "ru")}, 6 месяцев — ${som(premium(6), "ru")}, 12 месяцев — ${som(premium(12), "ru")}, одинаково при любой оплате. Тариф на 1 месяц пока недоступен`],
+          ["Premium", "В TON", `3 месяца — ${som(premium(3), "ru")}, 6 месяцев — ${som(premium(6), "ru")}, 12 месяцев — ${som(premium(12), "ru")}, зависит от способа оплаты. Тариф на 1 месяц пока недоступен`],
           ["Дополнительно", "Приложение кошелька и хранение сид-фразы", "Не нужны зарубежная карта, криптокошелёк и VPN"],
           ["Доставка", "В этой статье не замерялась", "Обычно за несколько секунд (~5 секунд), автоматически"],
         ]}
@@ -317,7 +317,7 @@ const faqRu = [
   { question: "Если MyTonWallet переименуют, моя сид-фраза перестанет работать?", answer: "Переименование пока лишь догадка. В некастодиальном кошельке ключ хранится у вас, поэтому держите сид-фразу на бумаге и не вводите её ни на каких страницах «миграции»." },
   { question: "Gram Wallet — это кошелёк внутри Telegram? Можно перевести туда TON?", answer: "Не торопитесь: кто выпустил приложение, официально не подтверждено, а источники противоречат друг другу. Прежде чем переносить основные средства, проверьте его на пустом кошельке с небольшой суммой." },
   { question: "Новое приложение просит пароль 2FA от Telegram. Он нужен для покупки Stars?", answer: "Нет, для покупки Stars или Premium пароль 2FA не нужен. По официальной документации его запрашивают при выводе коллекционного подарка в блокчейн, и вводится он в самом Telegram." },
-  { question: "У меня нет TON. Как купить Premium?", answer: `Введите @username в @StarsPaymee_bot и оплатите в сумах. Тарифы на 3, 6 и 12 месяцев стоят одинаково при любой оплате: ${som(premium(3), "ru")}, ${som(premium(6), "ru")}, ${som(premium(12), "ru")}.` },
+  { question: "У меня нет TON. Как купить Premium?", answer: `Введите @username в @StarsPaymee_bot и оплатите в сумах. Итоговая стоимость подписки зависит от способа оплаты. Базовые тарифы: ${som(premium(3), "ru")}, ${som(premium(6), "ru")}, ${som(premium(12), "ru")}.` },
   { question: "Хочу отправить Stars другу. Ему нужен кошелёк?", answer: "Нет, звёзды придут на его аккаунт Telegram. Достаточно скопировать @username из его профиля и указать в заказе." },
   { question: "Почему цена Stars в боте зависит от способа оплаты?", answer: `Цена установлена отдельно для каждого способа: переводом на карту UzCard/HUMO или с баланса бота одна звезда стоит ${som(STARS_PER_UNIT_UZS, "ru")}, через Click, Payme, Uzum или Paynet — ${som(STARS_PER_UNIT_GATEWAY_UZS, "ru")}. Точная сумма появится на экране до оплаты.` },
   { question: "Нужен ли Gram Wallet, чтобы вывести коллекционный подарок в блокчейн?", answer: "Официально такого требования нет. По документации Telegram после вывода выдаётся ссылка для импорта NFT на Fragment, а Fragment в качестве примеров называет TonKeeper и MyTonWallet." },
@@ -403,14 +403,14 @@ function EnBody() {
           ["Payment", "TON", "Click, Payme, Uzum, Paynet (in the app, or cash at a terminal), a card transfer to UzCard/HUMO, or bot balance"],
           ["Price of 1 Star", "In TON; the soum value moves with the exchange rate", `${som(STARS_PER_UNIT_UZS, "en")} by card transfer or from balance, ${som(STARS_PER_UNIT_GATEWAY_UZS, "en")} via Click/Payme/Uzum/Paynet`],
           ["Minimum order", "See the Fragment page", "50 Stars"],
-          ["Premium", "In TON", `3 months ${som(premium(3), "en")}, 6 months ${som(premium(6), "en")}, 12 months ${som(premium(12), "en")}, the same with every method. The one-month plan is currently unavailable`],
+          ["Premium", "In TON", `3 months ${som(premium(3), "en")}, 6 months ${som(premium(6), "en")}, 12 months ${som(premium(12), "en")}, the total depends on the payment method. The one-month plan is currently unavailable`],
           ["Extra requirements", "A wallet app and a safely stored recovery phrase", "No international card, crypto wallet or VPN"],
           ["Delivery", "Not measured in this article", "Usually a few seconds (~5 seconds), automatic"],
         ]}
       />
       <p><b>When does the TON route make sense?</b> When you already have TON in your wallet and don’t plan to use it for anything else.</p>
       <p><b>When is paying in soums easier?</b> When you don’t want to bother buying TON, watching the rate and looking after a wallet. It’s also the simpler choice when you’re buying a gift for someone who has no wallet.</p>
-      <p>Say you have money in Click but could also send a card transfer. Before choosing how to pay for Stars, compare the two prices: {som(STARS_PER_UNIT_UZS, "en")} by card transfer or from balance, {som(STARS_PER_UNIT_GATEWAY_UZS, "en")} with online payment. Premium costs the same either way, so use whatever method is easiest.</p>
+      <p>Say you have money in Click but could also send a card transfer. Before choosing how to pay for Stars, compare the two prices: {som(STARS_PER_UNIT_UZS, "en")} by card transfer or from balance, {som(STARS_PER_UNIT_GATEWAY_UZS, "en")} with online payment. Check the Premium total for your chosen method before paying.</p>
       <p>All prices are on the <Link href="/stars">Stars</Link> and <Link href="/premium">Premium</Link> pages. If you’re weighing this against Gram in Telegram’s built-in wallet, see <Link href="/blog/macos-telegram-hamyoni-stars-gram-yoki-som">Pay with Gram or in soums?</Link></p>
       <h2 id="hamyonsiz-somda-stars-yoki-premium">How to get Stars or Premium in soums without a wallet</h2>
       <p>StarsPaymee is an independent service that has been running for 1.5 years. Everything happens inside Telegram.</p>
@@ -466,7 +466,7 @@ const faqEn = [
   { question: "If MyTonWallet changes its name, will my recovery phrase stop working?", answer: "The rename is still just a guess. In a non-custodial wallet, only you hold the key, so keep your recovery phrase on paper and never type it into any “migration” page." },
   { question: "Gram Wallet looks like Telegram’s own wallet. Can I move my TON into it?", answer: "Don’t rush. It isn’t officially confirmed who released the app, and sources contradict each other. Try it with an empty wallet and a small amount before moving your main funds." },
   { question: "The new app asks for my Telegram 2FA password. Do I need to enter it to buy Stars?", answer: "No. Buying Stars or Premium doesn’t require your 2FA password. According to the official docs, it’s needed to export a collectible gift to the blockchain, and you enter it in Telegram itself." },
-  { question: "I don’t have any TON. How do I get Premium?", answer: `Enter the @username in @StarsPaymee_bot and pay in soums. The 3-, 6- and 12-month plans cost the same with every payment method: ${som(premium(3), "en")}, ${som(premium(6), "en")}, ${som(premium(12), "en")}.` },
+  { question: "I don’t have any TON. How do I get Premium?", answer: `Enter the @username in @StarsPaymee_bot and pay in soums. The final price for each plan depends on the payment method. Base prices: ${som(premium(3), "en")}, ${som(premium(6), "en")}, ${som(premium(12), "en")}.` },
   { question: "I want to send Stars to a friend. Do they need a wallet?", answer: "No. The Stars go to their Telegram account. Just copy their @username from their profile and paste it into the order." },
   { question: "Why does the bot’s Stars price depend on how I pay?", answer: `Prices are set per payment method: one Star costs ${som(STARS_PER_UNIT_UZS, "en")} by UzCard/HUMO card transfer or from your bot balance, and ${som(STARS_PER_UNIT_GATEWAY_UZS, "en")} via Click, Payme, Uzum or Paynet. You see the exact total before you pay.` },
   { question: "Do I need Gram Wallet to export a collectible gift to the blockchain?", answer: "No official source says so. Telegram’s docs say that after export you get a link to import the NFT on Fragment, and Fragment gives TonKeeper and MyTonWallet as example wallets." },

@@ -185,7 +185,7 @@ function UzBody() {
         ]}
       />
       <p>Star reaksiyalari qanday ishlashi <Link href="/blog/telegram-star-reaksiyalari">Star reaksiyalari</Link> maqolasida yozilgan. Kanal boost ijarasi <a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a>’da bor.</p>
-      <p>Premium’ni kanal muallifiga sovg‘a qilsangiz, narxlar hamma to‘lov usulida bir xil: 3 oy — {som(premium(3), "uz")}, 6 oy — {som(premium(6), "uz")}, 12 oy — {som(premium(12), "uz")}. Muallifda faol Premium obunasi bo‘lsa, bot yangi buyurtma ochmaydi, chunki muddat faol obuna ustiga qo‘shilmaydi. Tariflar <Link href="/premium">/premium</Link> sahifasida, sovg‘alar va NFT Market esa <Link href="/gifts">/gifts</Link> sahifasida.</p>
+      <p>Premium’ni kanal muallifiga sovg‘a qilsangiz, narxlar tanlangan to‘lov usuliga bog‘liq. Bazaviy tariflar: 3 oy — {som(premium(3), "uz")}, 6 oy — {som(premium(6), "uz")}, 12 oy — {som(premium(12), "uz")}. Muallifda faol Premium obunasi bo‘lsa, bot yangi buyurtma ochmaydi, chunki muddat faol obuna ustiga qo‘shilmaydi. Tariflar <Link href="/premium">/premium</Link> sahifasida, sovg‘alar va NFT Market esa <Link href="/gifts">/gifts</Link> sahifasida.</p>
       <p>Bir martalik tabrik uchun sovg‘a, postlarni muntazam qo‘llab-quvvatlash uchun reaksiya mos. Muallifning o‘ziga minnatdorlik bildirmoqchi bo‘lsangiz, Premium sovg‘a qiling.</p>
       <Sources
         label={"Manbalar"}
@@ -294,7 +294,7 @@ function RuBody() {
       <p><b>Сообщение</b> добавлять не обязательно. Пишите коротко и по делу: за что благодарите или с какой датой поздравляете.</p>
       <h2 id="sovga-uchun-stars-yetmasa-somda">Не хватает Stars на подарок: как пополнить в сумах?</h2>
       <p>Подарок каналу оплачивается в Stars. Баланс можно пополнить в сумах через бот StarsPaymee. Нужен только @username: пароль, SMS-код или вход в аккаунт не запрашиваются. StarsPaymee — независимый сервис и не заявляет о партнёрстве с Telegram.</p>
-      <p>Цена одной звезды зависит от способа оплаты:</p>
+      <p>Цена одной звезды зависит от способа оплаты. Базовые тарифы:</p>
       <ul>
         <li>переводом на карту UzCard или HUMO либо с баланса бота — {som(STARS_PER_UNIT_UZS, "ru")};</li>
         <li>через Click, Payme, Uzum или Paynet — {som(STARS_PER_UNIT_GATEWAY_UZS, "ru")}.</li>
@@ -372,7 +372,7 @@ function RuBody() {
         ]}
       />
       <p>Как работают звёздные реакции, рассказано в статье <Link href="/blog/telegram-star-reaksiyalari">о Star-реакциях</Link>. Аренда бустов для канала есть в <a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a>.</p>
-      <p>Если дарите Premium автору канала, цены одинаковы при любом способе оплаты: 3 месяца — {som(premium(3), "ru")}, 6 месяцев — {som(premium(6), "ru")}, 12 месяцев — {som(premium(12), "ru")}. Если у автора уже активна подписка Premium, бот не откроет новый заказ: срок не добавляется поверх действующей подписки. Тарифы — на странице <Link href="/premium">/premium</Link>, подарки и NFT Market — на странице <Link href="/gifts">/gifts</Link>.</p>
+      <p>Если дарите Premium автору канала, цены зависят от способа оплаты: 3 месяца — {som(premium(3), "ru")}, 6 месяцев — {som(premium(6), "ru")}, 12 месяцев — {som(premium(12), "ru")}. Если у автора уже активна подписка Premium, бот не откроет новый заказ: срок не добавляется поверх действующей подписки. Тарифы — на странице <Link href="/premium">/premium</Link>, подарки и NFT Market — на странице <Link href="/gifts">/gifts</Link>.</p>
       <p>Для разового поздравления подойдёт подарок, для регулярной поддержки постов — реакции. А если хотите поблагодарить лично автора, подарите ему Premium.</p>
       <Sources
         label={"Источники"}
@@ -559,7 +559,7 @@ function EnBody() {
         ]}
       />
       <p>To learn how Star reactions work, see <Link href="/blog/telegram-star-reaksiyalari">Star reactions</Link>. Channel boost rental is available in <a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a>.</p>
-      <p>If you give Premium to the channel’s creator, the price is the same for every payment method: 3 months for {som(premium(3), "en")}, 6 months for {som(premium(6), "en")}, 12 months for {som(premium(12), "en")}. If the creator already has an active Premium subscription, the bot won’t open a new order, because the new term isn’t added on top of an active one. Plans are on the <Link href="/premium">/premium</Link> page, and gifts and the NFT Market are on the <Link href="/gifts">/gifts</Link> page.</p>
+      <p>If you give Premium to the channel’s creator, the price depends on the payment method. Base prices: 3 months for {som(premium(3), "en")}, 6 months for {som(premium(6), "en")}, 12 months for {som(premium(12), "en")}. If the creator already has an active Premium subscription, the bot won’t open a new order, because the new term isn’t added on top of an active one. Plans are on the <Link href="/premium">/premium</Link> page, and gifts and the NFT Market are on the <Link href="/gifts">/gifts</Link> page.</p>
       <p>For a one-off occasion, send a gift. To support posts regularly, use reactions. To thank the creator personally, give them Premium.</p>
       <Sources
         label={"Sources"}

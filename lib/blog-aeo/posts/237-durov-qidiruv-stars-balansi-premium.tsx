@@ -109,7 +109,7 @@ function UzBody() {
           ["12 oy", `${som(premium(12), "uz")}`],
         ]}
       />
-      <p>Bu narxlar hamma to‘lov usulida bir xil. 1 oylik tarif hozircha sotuvda yo‘q. Vaziyat sizga noaniq tuyulsa, uzun muddatni tanlashga shoshilmang: qisqa tarif bilan boshlab, keyin qaror qilsangiz ham bo‘ladi.</p>
+      <p>Bu narxlar tanlangan to‘lov usuliga bog‘liq. 1 oylik tarif hozircha sotuvda yo‘q. Vaziyat sizga noaniq tuyulsa, uzun muddatni tanlashga shoshilmang: qisqa tarif bilan boshlab, keyin qaror qilsangiz ham bo‘ladi.</p>
       <h2 id="yangi-stars-xaridini-keyinga-surish">Yangi Stars xaridini keyinga surish kerakmi?</h2>
       <p>Yangilik Stars narxiga qanday ta’sir qilishi noma’lum. Narx oshadi yoki tushadi degan har qanday gap taxmin xolos. Shuning uchun qarorni yangilikka emas, ehtiyojingizga qarab qiling.</p>
       <CompareTable
@@ -264,7 +264,7 @@ function RuBody() {
           ["12 месяцев", `${som(premium(12), "ru")}`],
         ]}
       />
-      <p>Цены одинаковы при любом способе оплаты. Тариф на 1 месяц пока недоступен. Если ситуация кажется вам неясной, не торопитесь брать длинный срок: можно начать с короткого тарифа и решить позже.</p>
+      <p>цены зависят от способа оплаты. Тариф на 1 месяц пока недоступен. Если ситуация кажется вам неясной, не торопитесь брать длинный срок: можно начать с короткого тарифа и решить позже.</p>
       <h2 id="yangi-stars-xaridini-keyinga-surish">Стоит ли отложить новую покупку Stars?</h2>
       <p>Как новость повлияет на цену Stars, неизвестно. Любые разговоры о том, что цена вырастет или упадёт, — догадки. Поэтому решайте, исходя из своих потребностей, а не из новостей.</p>
       <CompareTable
@@ -419,7 +419,7 @@ function EnBody() {
           ["12 months", `${som(premium(12), "en")}`],
         ]}
       />
-      <p>These prices are the same for every payment method. The one-month plan is currently unavailable. If things feel uncertain to you, you don’t have to commit to a long term: start with a shorter plan and decide later.</p>
+      <p>These prices depend on the payment method. The one-month plan is currently unavailable. If things feel uncertain to you, you don’t have to commit to a long term: start with a shorter plan and decide later.</p>
       <h2 id="yangi-stars-xaridini-keyinga-surish">Should you put off buying new Stars?</h2>
       <p>Nobody knows how this news will affect the price of Stars. Any claim that prices will rise or fall is a guess. So base your decision on what you need, not on the headlines.</p>
       <CompareTable

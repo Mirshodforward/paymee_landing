@@ -135,7 +135,7 @@ function UzBody() {
           ["Premium, 12 oy", `${som(premium(12), "uz")}`],
         ]}
       />
-      <p>Stars uchun eng kam buyurtma — 50 ta. Premium narxi hamma to‘lov usulida bir xil. Akkauntda faol Premium bo‘lsa, bot yangi Premium buyurtmasini ochmaydi.</p>
+      <p>Stars uchun eng kam buyurtma — 50 ta. Premium narxi tanlangan to‘lov usuliga bog‘liq. Akkauntda faol Premium bo‘lsa, bot yangi Premium buyurtmasini ochmaydi.</p>
       <p>StarsPaymee foydalanuvchilardan sovg‘a va Stars sotib olmaydi. Shuning uchun «StarsPaymee spam NFT’ingizni sotib oladi» degan xabar soxta. StarsPaymee Telegram’ga tegishli bo‘lmagan mustaqil xizmat. Savol tug‘ilsa, <a href={"https://t.me/StarsPaymeeSupport"} target="_blank" rel="noopener noreferrer">@StarsPaymeeSupport</a> ga yozing.</p>
       <Sources
         label={"Manbalar"}
@@ -272,7 +272,7 @@ function RuBody() {
           ["Premium, 12 месяцев", `${som(premium(12), "ru")}`],
         ]}
       />
-      <p>Минимальный заказ Stars — 50 штук. Цена Premium одинакова при любом способе оплаты. Если в аккаунте уже есть активный Premium, бот не откроет новый заказ на Premium.</p>
+      <p>Минимальный заказ Stars — 50 штук. Цена Premium зависит от способа оплаты. Если в аккаунте уже есть активный Premium, бот не откроет новый заказ на Premium.</p>
       <p>StarsPaymee не покупает подарки и Stars у пользователей. Поэтому сообщение «StarsPaymee выкупит ваш спам-NFT» — фальшивка. StarsPaymee — независимый сервис, не принадлежащий Telegram. Если остались вопросы, пишите в <a href={"https://t.me/StarsPaymeeSupport"} target="_blank" rel="noopener noreferrer">@StarsPaymeeSupport</a>.</p>
       <Sources
         label={"Источники"}
@@ -409,7 +409,7 @@ function EnBody() {
           ["Premium, 12 months", `${som(premium(12), "en")}`],
         ]}
       />
-      <p>The minimum Stars order is 50. Premium costs the same with every payment method. If the account already has active Premium, the bot won’t open a new Premium order.</p>
+      <p>The minimum Stars order is 50. The total for Premium depends on the payment method. If the account already has active Premium, the bot won’t open a new Premium order.</p>
       <p>StarsPaymee doesn’t buy gifts or Stars from users. So any message saying “StarsPaymee will buy your spam NFT” is fake. StarsPaymee is an independent service and isn’t part of Telegram. If you have questions, write to <a href={"https://t.me/StarsPaymeeSupport"} target="_blank" rel="noopener noreferrer">@StarsPaymeeSupport</a>.</p>
       <Sources
         label={"Sources"}

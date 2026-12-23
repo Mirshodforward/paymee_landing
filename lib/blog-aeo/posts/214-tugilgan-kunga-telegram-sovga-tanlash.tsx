@@ -77,7 +77,7 @@ function UzBody() {
       <p>Premium sovg‘asida bir nechta oddiy xato bor. To‘lashdan oldin uch narsani aniqlab oling.</p>
       <ul>
         <li><b>Oluvchida faol obuna bormi.</b> Premium hali tugamagan akkauntga bot yangi buyurtma ochmaydi: yangi muddat mavjud obuna ustiga qo‘shilmaydi. Do‘stingizdan bilvosita so‘rab oling yoki buyurtma paytida bot javobiga qarang.</li>
-        <li><b>Qaysi muddat.</b> 3 oy — {som(premium(3), "uz")}, 6 oy — {som(premium(6), "uz")}, 12 oy — {som(premium(12), "uz")}. 1 oylik tarif hozircha sotuvda yo‘q. Narx hamma to‘lov usulida bir xil, ustamasiz.</li>
+        <li><b>Qaysi muddat.</b> 3 oy — {som(premium(3), "uz")}, 6 oy — {som(premium(6), "uz")}, 12 oy — {som(premium(12), "uz")}. 1 oylik tarif hozircha sotuvda yo‘q. Narx tanlangan to‘lov usuliga bog‘liq.</li>
         <li><b>Username to‘g‘rimi.</b> Premium aynan siz yozgan @username egasiga ulanadi. Bitta harf xatosi sovg‘ani boshqa odamga jo‘natib yuboradi.</li>
       </ul>
       <Notice label={"Muhim"}>Premium Telegram’ning sovg‘a mexanizmi orqali ulanadi. Sizdan ham, do‘stingizdan ham parol, SMS kod yoki akkauntga kirish so‘ralmaydi. Kimdir shularni so‘rasa, u StarsPaymee emas.</Notice>
@@ -108,7 +108,7 @@ function UzBody() {
         <Step title={"Botni oching"}><a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a> yoki uning Mini App’ini ishga tushiring.</Step>
         <Step title={"Sovg‘a turini tanlang"}>gift, NFT Market’dagi kolleksion nusxa, Premium yoki Stars.</Step>
         <Step title={"Qabul qiluvchini kiriting"}>o‘zingizni emas, do‘stingizning @username’ini yozing. Bot uni tekshiradi. Ko‘rsatilgan akkaunt to‘g‘riligiga yana bir bor qarang.</Step>
-        <Step title={"To‘lov usulini tanlang"}>Click, Payme, Uzum, Paynet (ilovada yoki terminalda naqd ham), UzCard/HUMO kartaga o‘tkazma yoki bot balansi. Stars’da dona narxi usulga qarab farq qiladi, Premium narxi esa hamma usulda bir xil.</Step>
+        <Step title={"To‘lov usulini tanlang"}>Click, Payme, Uzum, Paynet (ilovada yoki terminalda naqd ham), UzCard/HUMO kartaga o‘tkazma yoki bot balansi. Stars’da dona narxi usulga qarab farq qiladi, Premium narxi esa tanlangan to‘lov usuliga bog‘liq.</Step>
         <Step title={"Yetkazilganini tekshiring"}>buyurtma odatda bir necha soniyada, taxminan 5 soniyada avtomatik yetadi. Do‘stingizdan sovg‘a kelganini so‘rang. Muammo bo‘lsa, <a href={"https://t.me/StarsPaymeeSupport"} target="_blank" rel="noopener noreferrer">@StarsPaymeeSupport</a>’ga yozing.</Step>
       </Steps>
       <p>Xalqaro karta, kripto hamyon yoki VPN kerak emas. Sovg‘ani Telegram ichidan Stars bilan yuborish yo‘li ham bor. Ikki usulning farqi <Link href="/blog/telegram-gifts-qanday-yuboriladi-qollanma">Telegram Gifts qanday yuboriladi</Link> qo‘llanmasida.</p>
@@ -209,14 +209,14 @@ function RuBody() {
       <p>В подарке Premium есть несколько типичных ошибок. До оплаты уточните три вещи.</p>
       <ul>
         <li><b>Есть ли у получателя активная подписка.</b> На аккаунт, где Premium ещё не закончился, бот не откроет новый заказ: новый срок не добавляется к действующей подписке. Аккуратно расспросите друга или посмотрите на ответ бота при оформлении.</li>
-        <li><b>Какой срок.</b> 3 месяца — {som(premium(3), "ru")}, 6 месяцев — {som(premium(6), "ru")}, 12 месяцев — {som(premium(12), "ru")}. Тариф на 1 месяц пока недоступен. Цена одинакова при любом способе оплаты, без наценки.</li>
+        <li><b>Какой срок.</b> 3 месяца — {som(premium(3), "ru")}, 6 месяцев — {som(premium(6), "ru")}, 12 месяцев — {som(premium(12), "ru")}. Тариф на 1 месяц пока недоступен. Цена зависит от способа оплаты.</li>
         <li><b>Правильный ли username.</b> Premium подключается именно владельцу того @username, который вы указали. Одна опечатка — и подарок уйдёт другому человеку.</li>
       </ul>
       <Notice label={"Важно"}>Premium подключается через механизм подарков Telegram. Ни у вас, ни у друга не спрашивают пароль, SMS-код или доступ к аккаунту. Если кто-то это просит — это не StarsPaymee.</Notice>
       <p>Если у друга уже есть Premium, выберите на день рождения gift или Stars. Эта ситуация отдельно разобрана в статье <Link href="/blog/premium-bor-odamga-premium-sovga">подарок тому, у кого уже есть Premium</Link>. Полный порядок — от проверки username до подтверждения доставки — в инструкции <Link href="/blog/telegram-premium-sovga-username-orqali">как подарить Premium по username</Link>.</p>
       <h2 id="stars-sovga-qilsam-nechta-olish">Сколько Stars подарить и сколько это стоит?</h2>
       <p>Минимальный заказ в StarsPaymee — 50 Stars. Можно взять больше, верхнюю границу вы определяете сами под свой бюджет.</p>
-      <p>Цена одной звезды зависит от способа оплаты:</p>
+      <p>Цена одной звезды зависит от способа оплаты. Базовые тарифы:</p>
       <ul>
         <li>переводом на карту UzCard или HUMO либо с баланса бота — {som(STARS_PER_UNIT_UZS, "ru")};</li>
         <li>через Click, Payme, Uzum или Paynet — {som(STARS_PER_UNIT_GATEWAY_UZS, "ru")}.</li>
@@ -240,7 +240,7 @@ function RuBody() {
         <Step title={"Откройте бота"}>запустите <a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a> или его Mini App.</Step>
         <Step title={"Выберите вид подарка"}>gift, коллекционный экземпляр из NFT Market, Premium или Stars.</Step>
         <Step title={"Укажите получателя"}>впишите @username друга, а не свой. Бот его проверит. Ещё раз убедитесь, что показан нужный аккаунт.</Step>
-        <Step title={"Выберите способ оплаты"}>Click, Payme, Uzum, Paynet (в приложении или наличными через терминал), перевод на карту UzCard/HUMO или баланс бота. У Stars цена за штуку зависит от способа, у Premium — одинакова везде.</Step>
+        <Step title={"Выберите способ оплаты"}>Click, Payme, Uzum, Paynet (в приложении или наличными через терминал), перевод на карту UzCard/HUMO или баланс бота. У Stars цена за штуку зависит от способа, для Premium итог тоже зависит от способа оплаты.</Step>
         <Step title={"Проверьте доставку"}>заказ обычно приходит автоматически за несколько секунд, примерно за 5. Спросите друга, получил ли он подарок. Если что-то пошло не так, напишите в <a href={"https://t.me/StarsPaymeeSupport"} target="_blank" rel="noopener noreferrer">@StarsPaymeeSupport</a>.</Step>
       </Steps>
       <p>Международная карта, криптокошелёк или VPN не нужны. Отправить подарок можно и внутри Telegram за Stars. Чем отличаются эти два способа, рассказано в инструкции <Link href="/blog/telegram-gifts-qanday-yuboriladi-qollanma">как отправить Telegram Gifts</Link>.</p>
@@ -341,7 +341,7 @@ function EnBody() {
       <p>A few easy mistakes come up with Premium gifts. Confirm three things before you pay.</p>
       <ul>
         <li><b>Does the recipient already have an active subscription?</b> The bot won’t open a new order for an account whose Premium hasn’t expired: a new term isn’t added on top of an existing one. Ask your friend casually, or watch the bot’s response when you place the order.</li>
-        <li><b>Which term?</b> 3 months — {som(premium(3), "en")}, 6 months — {som(premium(6), "en")}, 12 months — {som(premium(12), "en")}. The one-month plan is currently unavailable. The price is the same for every payment method, with no markup.</li>
+        <li><b>Which term?</b> 3 months — {som(premium(3), "en")}, 6 months — {som(premium(6), "en")}, 12 months — {som(premium(12), "en")}. The one-month plan is currently unavailable. The price depends on the payment method.</li>
         <li><b>Is the username correct?</b> Premium goes to whoever owns the exact @username you enter. One wrong letter sends the gift to someone else.</li>
       </ul>
       <Notice label={"Important"}>Premium is activated through Telegram’s own gifting mechanism. Neither you nor your friend will be asked for a password, SMS code or account access. If someone asks for these, it isn’t StarsPaymee.</Notice>
@@ -372,7 +372,7 @@ function EnBody() {
         <Step title={"Open the bot"}>launch <a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a> or its Mini App.</Step>
         <Step title={"Choose the gift type"}>a gift, a collectible copy from the NFT Market, Premium or Stars.</Step>
         <Step title={"Enter the recipient"}>type your friend’s @username, not your own. The bot checks it; take one more look to make sure the account shown is the right one.</Step>
-        <Step title={"Choose a payment method"}>Click, Payme, Uzum, Paynet (in the app, or cash at a terminal), UzCard/HUMO card transfer or bot balance. For Stars the per-Star price depends on the method; Premium costs the same with every method.</Step>
+        <Step title={"Choose a payment method"}>Click, Payme, Uzum, Paynet (in the app, or cash at a terminal), UzCard/HUMO card transfer or bot balance. For Stars the per-Star price depends on the method; the total for Premium depends on the payment method.</Step>
         <Step title={"Confirm delivery"}>orders are usually delivered automatically within a few seconds, around 5. Ask your friend whether the gift arrived. If anything goes wrong, message <a href={"https://t.me/StarsPaymeeSupport"} target="_blank" rel="noopener noreferrer">@StarsPaymeeSupport</a>.</Step>
       </Steps>
       <p>You don’t need an international card, a crypto wallet or a VPN. You can also send gifts from inside Telegram using Stars; the difference between the two routes is explained in <Link href="/blog/telegram-gifts-qanday-yuboriladi-qollanma">how to send Telegram Gifts</Link>.</p>
@@ -431,7 +431,7 @@ export const post: AeoPost = {
     { name: "Botni oching", text: "@StarsPaymee_bot yoki uning Mini App’ini ishga tushiring." },
     { name: "Sovg‘a turini tanlang", text: "gift, NFT Market’dagi kolleksion nusxa, Premium yoki Stars." },
     { name: "Qabul qiluvchini kiriting", text: "o‘zingizni emas, do‘stingizning @username’ini yozing. Bot uni tekshiradi. Ko‘rsatilgan akkaunt to‘g‘riligiga yana bir bor qarang." },
-    { name: "To‘lov usulini tanlang", text: "Click, Payme, Uzum, Paynet (ilovada yoki terminalda naqd ham), UzCard/HUMO kartaga o‘tkazma yoki bot balansi. Stars’da dona narxi usulga qarab farq qiladi, Premium narxi esa hamma usulda bir xil." },
+    { name: "To‘lov usulini tanlang", text: "Click, Payme, Uzum, Paynet (ilovada yoki terminalda naqd ham), UzCard/HUMO kartaga o‘tkazma yoki bot balansi. Stars’da dona narxi usulga qarab farq qiladi, Premium narxi esa tanlangan to‘lov usuliga bog‘liq." },
     { name: "Yetkazilganini tekshiring", text: "buyurtma odatda bir necha soniyada, taxminan 5 soniyada avtomatik yetadi. Do‘stingizdan sovg‘a kelganini so‘rang. Muammo bo‘lsa, @StarsPaymeeSupport’ga yozing." },
   ],
   locales: {

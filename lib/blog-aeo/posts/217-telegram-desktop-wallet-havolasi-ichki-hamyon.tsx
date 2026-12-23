@@ -102,7 +102,7 @@ function UzBody() {
       <h2 id="premiumni-desktop-orqali-olish-tort">Premium’ni Desktop orqali olish: to‘rt shart</h2>
       <p>Premium ham hamyonsiz ulanadi. Bot uni @username orqali, Telegram’ning sovg‘a mexanizmi bilan faollashtiradi. Parol, SMS kod yoki akkauntga kirish so‘ralmaydi.</p>
       <ul>
-        <li><b>Narx</b> — hamma to‘lov usulida bir xil, ustamasiz: 3 oy {som(premium(3), "uz")}, 6 oy {som(premium(6), "uz")}, 12 oy {som(premium(12), "uz")}. 1 oylik tarif hozircha sotuvda yo‘q.</li>
+        <li><b>Narx</b> — tanlangan to‘lov usuliga bog‘liq. Bazaviy tariflar: 3 oy {som(premium(3), "uz")}, 6 oy {som(premium(6), "uz")}, 12 oy {som(premium(12), "uz")}. 1 oylik tarif hozircha sotuvda yo‘q.</li>
         <li><b>Faol obuna yo‘qligi</b> — akkauntda Premium hali tugamagan bo‘lsa, bot yangi buyurtma ochmaydi, muddat ustiga qo‘shilmaydi. Avval <Link href="/blog/telegram-premium-tugash-sanasini-tekshirish">Premium tugash sanasini tekshiring</Link>.</li>
         <li><b>To‘g‘ri username</b> — boshqa odamga olayotgan bo‘lsangiz, username’ni undan yozma ravishda so‘rang. Ovozli xabardagi yoki rasmdagi nomdan ko‘chirmang.</li>
         <li><b>Hamyon menyusi ahamiyatsiz</b> — Desktop’da u borligi yoki yo‘qligi Premium ishlashiga ta’sir qilmaydi.</li>
@@ -242,7 +242,7 @@ function RuBody() {
         <Step title={"Оплатите и проверьте баланс"}>звёзды появятся на балансе Stars получателя.</Step>
       </Steps>
       <p>Если не знаете, где посмотреть username, загляните в статью <Link href="/blog/telegram-stars-username-qanday-topiladi">как найти и проверить username</Link>.</p>
-      <p>Цена 1 Stars зависит от способа оплаты:</p>
+      <p>Цена 1 Stars зависит от способа оплаты. Базовые тарифы:</p>
       <ul>
         <li>переводом на карту UzCard/HUMO или с баланса бота — {som(STARS_PER_UNIT_UZS, "ru")};</li>
         <li>через Click, Payme, Uzum или Paynet — {som(STARS_PER_UNIT_GATEWAY_UZS, "ru")}.</li>
@@ -252,7 +252,7 @@ function RuBody() {
       <h2 id="premiumni-desktop-orqali-olish-tort">Premium через Desktop: четыре условия</h2>
       <p>Premium тоже подключается без кошелька. Бот активирует его по @username через механизм подарков Telegram. Пароль, SMS-код или вход в аккаунт не запрашиваются.</p>
       <ul>
-        <li><b>Цена</b> — одинаковая при любом способе оплаты, без наценки: 3 месяца {som(premium(3), "ru")}, 6 месяцев {som(premium(6), "ru")}, 12 месяцев {som(premium(12), "ru")}. Тариф на 1 месяц пока недоступен.</li>
+        <li><b>Цена</b> — зависит от способа оплаты. Базовые тарифы: 3 месяца {som(premium(3), "ru")}, 6 месяцев {som(premium(6), "ru")}, 12 месяцев {som(premium(12), "ru")}. Тариф на 1 месяц пока недоступен.</li>
         <li><b>Нет активной подписки</b> — если Premium на аккаунте ещё не закончился, бот не откроет новый заказ, срок поверх не добавится. Сначала <Link href="/blog/telegram-premium-tugash-sanasini-tekshirish">проверьте дату окончания Premium</Link>.</li>
         <li><b>Правильный username</b> — если покупаете для другого человека, попросите прислать username текстом. Не переписывайте его из голосового сообщения или со скриншота.</li>
         <li><b>Меню кошелька не важно</b> — есть оно в Desktop или нет, на работу Premium это не влияет.</li>
@@ -402,7 +402,7 @@ function EnBody() {
       <h2 id="premiumni-desktop-orqali-olish-tort">Buying Premium via Desktop: four conditions</h2>
       <p>Premium also activates without a wallet. The bot connects it through the @username, using Telegram’s gifting mechanism. No password, SMS code or account login is ever requested.</p>
       <ul>
-        <li><b>Price</b> — the same for every payment method, with no markup: 3 months {som(premium(3), "en")}, 6 months {som(premium(6), "en")}, 12 months {som(premium(12), "en")}. The one-month plan is currently unavailable.</li>
+        <li><b>Price</b> — the total depends on the payment method. Base prices: 3 months {som(premium(3), "en")}, 6 months {som(premium(6), "en")}, 12 months {som(premium(12), "en")}. The one-month plan is currently unavailable.</li>
         <li><b>No active subscription</b> — if the account still has Premium running, the bot won’t open a new order, and the time isn’t added on top. First, <Link href="/blog/telegram-premium-tugash-sanasini-tekshirish">check when Premium expires</Link>.</li>
         <li><b>Correct username</b> — if you’re buying for someone else, ask them to send their username in writing. Don’t copy it from a voice message or a screenshot.</li>
         <li><b>The wallet menu doesn’t matter</b> — whether it appears in Desktop or not has no effect on how Premium works.</li>

@@ -141,7 +141,7 @@ function UzBody() {
         <Step title={"Username’ni nusxalang"}>Premium kimga ulansa, o‘sha odamning @username’i. Parol, SMS kod yoki akkauntga kirish so‘ralmaydi.</Step>
         <Step title={"Botni oching"}>Desktop’da <a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a>ni ishga tushiring.</Step>
         <Step title={"Muddatni tanlang"}>3 oy {som(premium(3), "uz")}, 6 oy {som(premium(6), "uz")}, 12 oy {som(premium(12), "uz")}. 1 oylik tarif hozircha sotuvda yo‘q.</Step>
-        <Step title={"So‘mda to‘lang"}>Click, Payme, Uzum, Paynet, UzCard/HUMO kartaga o‘tkazma yoki bot balansi. Premium narxi hamma usulda bir xil, xalqaro karta va VPN kerak emas.</Step>
+        <Step title={"So‘mda to‘lang"}>Click, Payme, Uzum, Paynet, UzCard/HUMO kartaga o‘tkazma yoki bot balansi. Premium narxi tanlangan to‘lov usuliga bog‘liq, xalqaro karta va VPN kerak emas.</Step>
         <Step title={"Faollashuvni tekshiring"}>Premium Telegram’ning sovg‘a mexanizmi orqali ulanadi, buyurtma odatda bir necha soniyada yetkaziladi.</Step>
       </Steps>
       <p>Bitta istisno bor: faol Premium obunasi bor akkauntga bot yangi Premium buyurtmasini ochmaydi, muddat faol obuna ustiga qo‘shilmaydi. Tariflar <Link href="/premium">/premium</Link> sahifasida, kompyuterdan xarid tafsilotlari <Link href="/blog/telegram-premium-kompyuterdan-sotib-olish">Premium’ni kompyuterdan sotib olish</Link> maqolasida. Savol chiqsa, <a href={"https://t.me/StarsPaymeeSupport"} target="_blank" rel="noopener noreferrer">@StarsPaymeeSupport</a>ga yozing. StarsPaymee — Telegram’dan alohida ishlaydigan mustaqil xizmat.</p>
@@ -286,7 +286,7 @@ function RuBody() {
         <Step title={"Скопируйте username"}>@username того, кому подключается Premium. Пароль, SMS-код или вход в аккаунт не нужны.</Step>
         <Step title={"Откройте бота"}>запустите <a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a> в Desktop.</Step>
         <Step title={"Выберите срок"}>3 месяца {som(premium(3), "ru")}, 6 месяцев {som(premium(6), "ru")}, 12 месяцев {som(premium(12), "ru")}. Тариф на 1 месяц пока недоступен.</Step>
-        <Step title={"Оплатите в сумах"}>Click, Payme, Uzum, Paynet, перевод на карту UzCard/HUMO или баланс бота. Цена Premium одинакова при любом способе оплаты, международная карта и VPN не нужны.</Step>
+        <Step title={"Оплатите в сумах"}>Click, Payme, Uzum, Paynet, перевод на карту UzCard/HUMO или баланс бота. Цена Premium зависит от способа оплаты, международная карта и VPN не нужны.</Step>
         <Step title={"Проверьте активацию"}>Premium подключается через механизм подарков Telegram, заказ обычно доставляется за несколько секунд.</Step>
       </Steps>
       <p>Есть одно исключение: на аккаунт с активной подпиской Premium бот новый заказ Premium не оформит — срок не добавляется поверх действующей подписки. Тарифы — на странице <Link href="/premium">/premium</Link>, подробности о покупке с компьютера — в статье <Link href="/blog/telegram-premium-kompyuterdan-sotib-olish">как купить Premium с компьютера</Link>. Если возникнут вопросы, пишите в <a href={"https://t.me/StarsPaymeeSupport"} target="_blank" rel="noopener noreferrer">@StarsPaymeeSupport</a>. StarsPaymee — независимый сервис, работающий отдельно от Telegram.</p>
@@ -431,7 +431,7 @@ function EnBody() {
         <Step title={"Copy the username"}>the @username of the person who should get Premium. You won’t be asked for a password, SMS code or account access.</Step>
         <Step title={"Open the bot"}>launch <a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a> in Desktop.</Step>
         <Step title={"Choose a plan"}>3 months for {som(premium(3), "en")}, 6 months for {som(premium(6), "en")}, 12 months for {som(premium(12), "en")}. The one-month plan is currently unavailable.</Step>
-        <Step title={"Pay in soums"}>use Click, Payme, Uzum, Paynet, a UzCard/HUMO card transfer or your bot balance. Premium costs the same with every method. You don’t need an international card or a VPN.</Step>
+        <Step title={"Pay in soums"}>use Click, Payme, Uzum, Paynet, a UzCard/HUMO card transfer or your bot balance. The total for Premium depends on the payment method. You don’t need an international card or a VPN.</Step>
         <Step title={"Check that it’s active"}>Premium arrives through Telegram’s gift mechanism, and orders usually go through within a few seconds.</Step>
       </Steps>
       <p>One exception: the bot won’t open a new Premium order for an account that already has an active Premium subscription. Extra time isn’t added on top of an active subscription. Plans are on the <Link href="/premium">/premium</Link> page, and the steps for buying from a computer are in <Link href="/blog/telegram-premium-eng-oson-usul#bosqichlar">the Premium ordering guide</Link>. If you have questions, message <a href={"https://t.me/StarsPaymeeSupport"} target="_blank" rel="noopener noreferrer">@StarsPaymeeSupport</a>. StarsPaymee is an independent service, not part of Telegram.</p>

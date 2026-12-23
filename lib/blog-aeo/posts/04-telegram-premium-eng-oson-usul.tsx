@@ -89,7 +89,7 @@ function UzBody() {
           Rossiyadan to‘laydiganlar uchun — <b>SBP</b> orqali rublda.
         </li>
         <li>
-          <b>Premium narxi</b> to‘lov usuliga bog‘liq emas: karta, Click, Payme, Uzum yoki Paynet — summa bir xil.
+          <b>Premium narxi</b> tanlangan to‘lov usuliga bog‘liq.
         </li>
       </KeyFacts>
       <p>To‘lovning o‘zi qanday kechadi:</p>
@@ -291,7 +291,7 @@ function RuBody() {
           Для тех, кто платит из России, — <b>СБП</b> в рублях.
         </li>
         <li>
-          <b>Цена Premium</b> не зависит от способа: картой, через Click, Payme, Uzum или Paynet — сумма одинаковая.
+          <b>Цена Premium</b> зависит от выбранного способа оплаты.
         </li>
       </KeyFacts>
       <p>Как проходит сам платёж:</p>
@@ -486,8 +486,7 @@ function EnBody() {
           For anyone paying from Russia — <b>SBP</b> in roubles.
         </li>
         <li>
-          <b>The Premium price</b> does not depend on the method: card, Click, Payme, Uzum or Paynet — the total is
-          the same.
+          <b>The Premium price</b> depends on the payment method.
         </li>
       </KeyFacts>
       <p>How the payment itself goes:</p>

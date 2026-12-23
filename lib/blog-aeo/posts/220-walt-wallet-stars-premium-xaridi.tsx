@@ -96,7 +96,7 @@ function UzBody() {
         <li>karta o‘tkazmasi yoki bot balansidan — 1 ta Stars {som(STARS_PER_UNIT_UZS, "uz")};</li>
         <li>Click, Payme, Uzum yoki Paynet orqali — 1 ta Stars {som(STARS_PER_UNIT_GATEWAY_UZS, "uz")}.</li>
       </ul>
-      <p>Premium narxi hamma usulda bir xil, ustamasiz: 3 oy — {som(premium(3), "uz")}, 6 oy — {som(premium(6), "uz")}, 12 oy — {som(premium(12), "uz")}. 1 oylik tarif hozircha sotuvda yo‘q. Joriy shartlar <Link href="/stars">Stars</Link> va <Link href="/premium">Premium</Link> sahifalarida jamlangan.</p>
+      <p>Premium narxi tanlangan to‘lov usuliga bog‘liq. Bazaviy tariflar: 3 oy — {som(premium(3), "uz")}, 6 oy — {som(premium(6), "uz")}, 12 oy — {som(premium(12), "uz")}. 1 oylik tarif hozircha sotuvda yo‘q. Joriy shartlar <Link href="/stars">Stars</Link> va <Link href="/premium">Premium</Link> sahifalarida jamlangan.</p>
       <h2 id="somda-stars-yoki-premium-olish">So‘mda Stars yoki Premium olish: 5 qadam</h2>
       <Steps>
         <Step title={"Botni oching"}><a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a> yoki uning Mini App’ini.</Step>
@@ -174,7 +174,7 @@ const faqUz = [
   { question: "Stars olish uchun avval Telegram Money hamyonini yoqishim kerakmi?", answer: "Yo‘q. @StarsPaymee_bot’da to‘lov Click, Payme, Uzum, Paynet, UzCard/HUMO o‘tkazmasi yoki bot balansi orqali so‘mda qilinadi." },
   { question: "Menyuda Wallet ham, Money ham ko‘rinmayapti. Premium ola olamanmi?", answer: "Ha. «Money» bandi faqat Telegram hamyonni yoqqan akkauntlarda chiqadi, Premium esa username orqali, Telegram’ning sovg‘a mexanizmi bilan ulanadi." },
   { question: "Hamyondagi Gram qoldig‘imni StarsPaymee’ga sotib, evaziga Stars olsam bo‘ladimi?", answer: "Bunday xizmat yo‘q: xaridlar so‘mda to‘lanadi, StarsPaymee foydalanuvchidan Stars va sovg‘alarni ham sotib olmaydi. Shunday taklif bilan kelganlardan ehtiyot bo‘ling." },
-  { question: "Payme bilan to‘lasam, kartadan o‘tkazgandagidan qimmatroq chiqadimi?", answer: `Stars uchun ha: onlayn to‘lovda 1 ta Stars ${som(STARS_PER_UNIT_GATEWAY_UZS, "uz")}, karta o‘tkazmasi yoki bot balansidan ${som(STARS_PER_UNIT_UZS, "uz")}. Premium narxi esa barcha usulda bir xil.` },
+  { question: "Payme bilan to‘lasam, kartadan o‘tkazgandagidan qimmatroq chiqadimi?", answer: `Stars uchun ha: onlayn to‘lovda 1 ta Stars ${som(STARS_PER_UNIT_GATEWAY_UZS, "uz")}, karta o‘tkazmasi yoki bot balansidan ${som(STARS_PER_UNIT_UZS, "uz")}. Premium narxi esa tanlangan to‘lov usuliga bog‘liq.` },
   { question: "Premium’im hali tugamagan, oldindan yana 12 oyni qo‘shib qo‘ysam bo‘ladimi?", answer: "Bo‘lmaydi: faol obunasi bor akkauntga bot yangi Premium buyurtmasini ochmaydi. Obuna tugagach, kerakli muddatni tanlab qayta olasiz." },
   { question: "Kimdir o‘zini hamyon xodimi deb tanishtirib, 24 ta so‘zli iborani so‘rayapti. Nima qilay?", answer: "Hech narsa yubormang, bu aldov belgisi. Tiklash iborasini bilgan odam hamyon va undagi mablag‘ni boshqara oladi, shuning uchun suhbatdoshni bloklang." },
   { question: "Kompyuterdagi Telegram’dan buyurtma bersa ishlaydimi?", answer: "Ha, @StarsPaymee_bot Telegram Desktop’da ham ochiladi. Biror havola hamyon oynasini ochib yuborsa ham, so‘mdagi buyurtmaga bu xalaqit qilmaydi." },
@@ -247,12 +247,12 @@ function RuBody() {
         <li><b>перевод на карту UzCard или HUMO</b>;</li>
         <li><b>баланс бота</b> — если он пополнен заранее.</li>
       </ul>
-      <p>Цена Stars зависит от способа оплаты:</p>
+      <p>Цена Stars зависит от способа оплаты. Базовые тарифы:</p>
       <ul>
         <li>переводом на карту или с баланса бота — 1 Stars {som(STARS_PER_UNIT_UZS, "ru")};</li>
         <li>через Click, Payme, Uzum или Paynet — 1 Stars {som(STARS_PER_UNIT_GATEWAY_UZS, "ru")}.</li>
       </ul>
-      <p>Цена Premium одинакова при любом способе, без наценки: 3 месяца — {som(premium(3), "ru")}, 6 месяцев — {som(premium(6), "ru")}, 12 месяцев — {som(premium(12), "ru")}. Подписка на 1 месяц пока недоступна. Актуальные условия собраны на страницах <Link href="/stars">Stars</Link> и <Link href="/premium">Premium</Link>.</p>
+      <p>Цена Premium зависит от способа оплаты. Базовые тарифы: 3 месяца — {som(premium(3), "ru")}, 6 месяцев — {som(premium(6), "ru")}, 12 месяцев — {som(premium(12), "ru")}. Подписка на 1 месяц пока недоступна. Актуальные условия собраны на страницах <Link href="/stars">Stars</Link> и <Link href="/premium">Premium</Link>.</p>
       <h2 id="somda-stars-yoki-premium-olish">Как купить Stars или Premium за сумы: 5 шагов</h2>
       <Steps>
         <Step title={"Откройте бота"}><a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a> или его Mini App.</Step>
@@ -330,7 +330,7 @@ const faqRu = [
   { question: "Нужно ли сначала включить кошелёк Telegram Money, чтобы купить Stars?", answer: "Нет. В @StarsPaymee_bot оплата идёт в сумах — через Click, Payme, Uzum, Paynet, перевод на UzCard/HUMO или с баланса бота." },
   { question: "В меню нет ни Wallet, ни Money. Получится оформить Premium?", answer: "Да. Пункт «Money» появляется только на аккаунтах, где Telegram включил кошелёк, а Premium подключается по username через механизм подарков Telegram." },
   { question: "Можно продать StarsPaymee остаток Gram из кошелька и получить взамен Stars?", answer: "Такой услуги нет: покупки оплачиваются в сумах, а Stars и подарки StarsPaymee у пользователей не выкупает. Будьте осторожны с теми, кто предлагает подобное." },
-  { question: "Если платить через Payme, выйдет дороже, чем переводом на карту?", answer: `Для Stars — да: при онлайн-оплате 1 Stars стоит ${som(STARS_PER_UNIT_GATEWAY_UZS, "ru")}, переводом на карту или с баланса бота — ${som(STARS_PER_UNIT_UZS, "ru")}. Цена Premium при любом способе одинакова.` },
+  { question: "Если платить через Payme, выйдет дороже, чем переводом на карту?", answer: `Для Stars — да: при онлайн-оплате 1 Stars стоит ${som(STARS_PER_UNIT_GATEWAY_UZS, "ru")}, переводом на карту или с баланса бота — ${som(STARS_PER_UNIT_UZS, "ru")}. итоговая цена Premium зависит от способа оплаты.` },
   { question: "Мой Premium ещё не закончился. Можно заранее докупить 12 месяцев?", answer: "Нельзя: на аккаунт с активной подпиской бот не открывает новый заказ Premium. Когда подписка закончится, выберите нужный срок и оформите заново." },
   { question: "Кто-то представляется сотрудником кошелька и просит фразу из 24 слов. Что делать?", answer: "Ничего не отправляйте — это признак мошенничества. Тот, кто знает фразу восстановления, может распоряжаться кошельком и деньгами в нём, поэтому собеседника лучше заблокировать." },
   { question: "Сработает ли заказ, если оформлять его из Telegram на компьютере?", answer: "Да, @StarsPaymee_bot открывается и в Telegram Desktop. Даже если какая-то ссылка открыла окно кошелька, заказу за сумы это не помешает." },
@@ -408,7 +408,7 @@ function EnBody() {
         <li>card transfer or bot balance — 1 Star costs {som(STARS_PER_UNIT_UZS, "en")};</li>
         <li>Click, Payme, Uzum or Paynet — 1 Star costs {som(STARS_PER_UNIT_GATEWAY_UZS, "en")}.</li>
       </ul>
-      <p>Premium costs the same with every method, with no markup: 3 months — {som(premium(3), "en")}, 6 months — {som(premium(6), "en")}, 12 months — {som(premium(12), "en")}. The one-month plan is currently unavailable. Current terms are collected on the <Link href="/stars">Stars</Link> and <Link href="/premium">Premium</Link> pages.</p>
+      <p>The total for Premium depends on the payment method. Base prices: 3 months — {som(premium(3), "en")}, 6 months — {som(premium(6), "en")}, 12 months — {som(premium(12), "en")}. The one-month plan is currently unavailable. Current terms are collected on the <Link href="/stars">Stars</Link> and <Link href="/premium">Premium</Link> pages.</p>
       <h2 id="somda-stars-yoki-premium-olish">Buying Stars or Premium in UZS: 5 steps</h2>
       <Steps>
         <Step title={"Open the bot"}><a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a> or its Mini App.</Step>
@@ -486,7 +486,7 @@ const faqEn = [
   { question: "Do I have to turn on the Telegram Money wallet before buying Stars?", answer: "No. In @StarsPaymee_bot you pay in UZS via Click, Payme, Uzum, Paynet, a UzCard/HUMO transfer or the bot balance." },
   { question: "I see neither Wallet nor Money in the menu. Can I still get Premium?", answer: "Yes. The “Money” item only appears on accounts where Telegram has enabled the wallet, while Premium is activated via username through Telegram’s gifting mechanism." },
   { question: "Can I sell my Gram balance to StarsPaymee and get Stars in return?", answer: "No such service exists: purchases are paid in UZS, and StarsPaymee doesn’t buy Stars or gifts from users either. Be wary of anyone offering this." },
-  { question: "Is paying with Payme more expensive than a card transfer?", answer: `For Stars, yes: with online payment 1 Star costs ${som(STARS_PER_UNIT_GATEWAY_UZS, "en")}, via card transfer or bot balance ${som(STARS_PER_UNIT_UZS, "en")}. Premium costs the same with every method.` },
+  { question: "Is paying with Payme more expensive than a card transfer?", answer: `For Stars, yes: with online payment 1 Star costs ${som(STARS_PER_UNIT_GATEWAY_UZS, "en")}, via card transfer or bot balance ${som(STARS_PER_UNIT_UZS, "en")}. The total for Premium depends on the payment method.` },
   { question: "My Premium hasn’t expired yet. Can I add another 12 months in advance?", answer: "No: the bot doesn’t open a new Premium order for an account with an active subscription. Once it ends, pick the period you want and buy again." },
   { question: "Someone claiming to be wallet staff is asking for my 24-word phrase. What should I do?", answer: "Send nothing — this is a scam sign. Whoever knows the recovery phrase can control the wallet and its funds, so block the person." },
   { question: "Does ordering from Telegram on a computer work?", answer: "Yes, @StarsPaymee_bot opens in Telegram Desktop too. Even if some link pops up a wallet window, it won’t interfere with an order paid in UZS." },

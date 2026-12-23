@@ -108,7 +108,7 @@ function UzBody() {
         <li>
           Uch muddatdan birini tanlang — 3, 6 yoki 12 oy.
         </li>
-        <li>To‘lov so‘mda: Click, Payme, Uzum, Paynet, Uzcard va HUMO — Premium narxi hammasida bir xil.</li>
+        <li>To‘lov so‘mda: Click, Payme, Uzum, Paynet, Uzcard va HUMO — Premium narxi tanlangan to‘lov usuliga bog‘liq.</li>
       </KeyFacts>
 
       <h2 id="nega">Premium’ni tez olish nimaga qulay?</h2>
@@ -343,7 +343,7 @@ function RuBody() {
         <li>
           Выберите срок подписки — 3, 6 или 12 месяцев.
         </li>
-        <li>Оплата в сумах: Click, Payme, Uzum, Paynet, Uzcard и HUMO — цена Premium везде одинаковая.</li>
+        <li>Оплата в сумах: Click, Payme, Uzum, Paynet, Uzcard и HUMO — итоговая цена Premium зависит от способа оплаты.</li>
       </KeyFacts>
 
       <h2 id="nega">Зачем быстрая покупка Premium?</h2>
@@ -569,7 +569,7 @@ function EnBody() {
         <li>
           Choose a term of 3, 6 or 12 months.
         </li>
-        <li>Payment in som: Click, Payme, Uzum, Paynet, Uzcard and HUMO — the Premium price is the same on all of them.</li>
+        <li>Payment in som: Click, Payme, Uzum, Paynet, Uzcard and HUMO — the final Premium price depends on the method.</li>
       </KeyFacts>
 
       <h2 id="nega">Why speed matters here</h2>

@@ -83,7 +83,7 @@ function UzBody() {
           ["Eng faol mijozlarga", "5", "500", "2 500", `2 500 × ${som(STARS_PER_UNIT_UZS, "uz")}`, `2 500 × ${som(STARS_PER_UNIT_GATEWAY_UZS, "uz")}`],
         ]}
       />
-      <p>Rejaga Premium ham kirsa, uning narxi to‘lov usuliga qarab o‘zgarmaydi: 3 oy {som(premium(3), "uz")}, 6 oy {som(premium(6), "uz")}, 12 oy {som(premium(12), "uz")}. 1 oylik tarif hozircha sotuvda yo‘q.</p>
+      <p>Rejaga Premium ham kirsa, uning narxi tanlangan to‘lov usuliga bog‘liq. Bazaviy tariflar: 3 oy {som(premium(3), "uz")}, 6 oy {som(premium(6), "uz")}, 12 oy {som(premium(12), "uz")}. 1 oylik tarif hozircha sotuvda yo‘q.</p>
       <p>Bu maqolada ulgurji chegirma yoki kompaniya nomiga hisob-faktura va’da qilinmaydi. Yakuniy summa botda to‘lovdan oldin ko‘rinadi. Joriy narxlar <Link href="/stars">Stars sahifasida</Link> ham bor.</p>
       <p>Byudjetga bir-ikki oluvchiga yetadigan zaxira qo‘shing. Kechikib aniqlangan g‘olib yoki tuzatilgan ro‘yxat uchun qo‘shimcha pul so‘rab yurmaysiz. Bitta oluvchiga buyurtma qilish tartibi <Link href="/blog/boshqa-odamga-telegram-stars-sotib-olish">Stars’ni boshqa odamga olish</Link> maqolasida batafsil yozilgan.</p>
       <h2 id="username-royxatidagi-xatolarni-tolovdan-oldin">@username ro‘yxatidagi xatolarni to‘lovdan oldin qanday topasiz?</h2>
@@ -127,7 +127,7 @@ function UzBody() {
         headers={["Mezon", "Stars", "Premium", "Telegram sovg‘asi"]}
         rows={[
           ["Qachon mos", "Konkurs sovrini, bir martalik rag‘bat", "Telegram’dan ko‘p foydalanadigan jamoa a’zosi", "Bayram tabrigi, esdalik"],
-          ["Narx", "To‘lov usuliga bog‘liq", "3, 6, 12 oy — hamma usulda bir xil", "Botda ko‘rsatiladi"],
+          ["Narx", "To‘lov usuliga bog‘liq", "3, 6, 12 oy — tanlangan to‘lov usuliga bog‘liq", "Botda ko‘rsatiladi"],
           ["Bot orqali cheklov", "Bitta buyurtma kamida 50 Stars", "Faol obunasi bor akkauntga ochilmaydi", "Sotuvdan olingan limited sovg‘alar yuborilmaydi"],
           ["Batafsil", <span key="r3c1"><Link href="/stars">Stars</Link></span>, <span key="r3c2"><Link href="/premium">Premium</Link></span>, <span key="r3c3"><Link href="/gifts">Sovg‘alar</Link></span>],
         ]}
@@ -247,7 +247,7 @@ function RuBody() {
           ["Самым активным клиентам", "5", "500", "2 500", `2 500 × ${som(STARS_PER_UNIT_UZS, "ru")}`, `2 500 × ${som(STARS_PER_UNIT_GATEWAY_UZS, "ru")}`],
         ]}
       />
-      <p>Если в план входит Premium, его цена от способа оплаты не зависит: 3 месяца — {som(premium(3), "ru")}, 6 месяцев — {som(premium(6), "ru")}, 12 месяцев — {som(premium(12), "ru")}. Тариф на 1 месяц пока недоступен.</p>
+      <p>Если в план входит Premium, его итоговая цена зависит от способа оплаты. Базовые тарифы: 3 месяца — {som(premium(3), "ru")}, 6 месяцев — {som(premium(6), "ru")}, 12 месяцев — {som(premium(12), "ru")}. Тариф на 1 месяц пока недоступен.</p>
       <p>Оптовых скидок и счёта-фактуры на компанию эта статья не обещает. Итоговая сумма видна в боте до оплаты. Актуальные цены есть и на <Link href="/stars">странице Stars</Link>.</p>
       <p>Добавьте в бюджет запас на одного-двух получателей. Тогда не придётся заново согласовывать деньги ради победителя, определённого с опозданием, или исправленного списка. Как оформить заказ на одного получателя, подробно описано в статье <Link href="/blog/boshqa-odamga-telegram-stars-sotib-olish">как купить Stars другому человеку</Link>.</p>
       <h2 id="username-royxatidagi-xatolarni-tolovdan-oldin">Как найти ошибки в списке @username до оплаты?</h2>
@@ -291,7 +291,7 @@ function RuBody() {
         headers={["Критерий", "Stars", "Premium", "Подарок Telegram"]}
         rows={[
           ["Когда подходит", "Приз конкурса, разовое поощрение", "Член команды, который много пользуется Telegram", "Поздравление с праздником, памятный знак"],
-          ["Цена", "Зависит от способа оплаты", "3, 6, 12 месяцев — одинаково при любом способе", "Указана в боте"],
+          ["Цена", "Зависит от способа оплаты", "3, 6, 12 месяцев. Итог зависит от способа оплаты", "Указана в боте"],
           ["Ограничение при заказе через бот", "Минимум 50 Stars в заказе", "Не оформляется на аккаунт с активной подпиской", "Снятые с продажи лимитированные подарки не отправляются"],
           ["Подробнее", <span key="r3c1"><Link href="/stars">Stars</Link></span>, <span key="r3c2"><Link href="/premium">Premium</Link></span>, <span key="r3c3"><Link href="/gifts">Подарки</Link></span>],
         ]}
@@ -411,7 +411,7 @@ function EnBody() {
           ["Most active customers", "5", "500", "2 500", `2 500 × ${som(STARS_PER_UNIT_UZS, "en")}`, `2 500 × ${som(STARS_PER_UNIT_GATEWAY_UZS, "en")}`],
         ]}
       />
-      <p>If your plan includes Premium, its price is the same for every payment method: 3 months {som(premium(3), "en")}, 6 months {som(premium(6), "en")}, 12 months {som(premium(12), "en")}. The one-month plan is currently unavailable.</p>
+      <p>If your plan includes Premium, its price depends on the payment method. Base prices: 3 months {som(premium(3), "en")}, 6 months {som(premium(6), "en")}, 12 months {som(premium(12), "en")}. The one-month plan is currently unavailable.</p>
       <p>This guide doesn’t promise a bulk discount or an invoice in your company’s name. The bot shows the final amount before you pay. You’ll also find current prices on the <Link href="/stars">Stars page</Link>.</p>
       <p>Add a reserve to the budget that covers one or two extra recipients. Then a late winner or a fixed list won’t mean asking for more money. To see how one order for another person works, read <Link href="/blog/boshqa-odamga-telegram-stars-sotib-olish">buying Stars for someone else</Link>.</p>
       <h2 id="username-royxatidagi-xatolarni-tolovdan-oldin">How do you catch @username mistakes before you pay?</h2>
@@ -455,7 +455,7 @@ function EnBody() {
         headers={["Criterion", "Stars", "Premium", "Telegram gift"]}
         rows={[
           ["Best for", "Contest prizes, one-off rewards", "Team members who use Telegram a lot", "Holiday greetings, keepsakes"],
-          ["Price", "Depends on payment method", "3, 6, 12 months — the same for every method", "Shown in the bot"],
+          ["Price", "Depends on payment method", "3, 6, 12 months — the total depends on the payment method", "Shown in the bot"],
           ["Bot limitation", "Minimum 50 Stars per order", "Not available for an account with an active subscription", "Limited gifts removed from sale can’t be sent"],
           ["Learn more", <span key="r3c1"><Link href="/stars">Stars</Link></span>, <span key="r3c2"><Link href="/premium">Premium</Link></span>, <span key="r3c3"><Link href="/gifts">Gifts</Link></span>],
         ]}

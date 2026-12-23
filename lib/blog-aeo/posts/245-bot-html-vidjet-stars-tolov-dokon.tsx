@@ -131,7 +131,7 @@ function UzBody() {
       <h2 id="sinov-xaridi-uchun-stars-yoki">Sinov xaridi uchun Stars yoki Premium’ni so‘mda qanday olasiz?</h2>
       <p>Invoice’ni sinash uchun o‘z akkauntingizda Stars bo‘lishi kerak. Ularni @StarsPaymee_bot orqali so‘mda, faqat @username bilan olasiz. Buyurtma odatda bir necha soniyada avtomatik yetkaziladi. Parol, SMS kod, xalqaro karta, kripto hamyon yoki VPN kerak emas.</p>
       <p>Bir dona Stars narxi to‘lov usuliga bog‘liq: UzCard/HUMO kartaga o‘tkazma yoki bot balansidan {som(STARS_PER_UNIT_UZS, "uz")}, Click, Payme, Uzum yoki Paynet orqali {som(STARS_PER_UNIT_GATEWAY_UZS, "uz")}. Eng kam buyurtma — 50 Stars. Tafsilotlar <Link href="/stars">Stars sahifasida</Link>.</p>
-      <p>O‘z akkauntingiz uchun Premium kerak bo‘lsa, narxlar: 3 oy {som(premium(3), "uz")}, 6 oy {som(premium(6), "uz")}, 12 oy {som(premium(12), "uz")}. Narx hamma to‘lov usulida bir xil. Akkauntda faol Premium bo‘lsa, bot yangi buyurtma ochmaydi, chunki muddat faol obuna ustiga qo‘shilmaydi. Batafsil: <Link href="/premium">Premium sahifasi</Link>.</p>
+      <p>O‘z akkauntingiz uchun Premium kerak bo‘lsa, narxlar: 3 oy {som(premium(3), "uz")}, 6 oy {som(premium(6), "uz")}, 12 oy {som(premium(12), "uz")}. Narx tanlangan to‘lov usuliga bog‘liq. Akkauntda faol Premium bo‘lsa, bot yangi buyurtma ochmaydi, chunki muddat faol obuna ustiga qo‘shilmaydi. Batafsil: <Link href="/premium">Premium sahifasi</Link>.</p>
       <p>Kanal va bot egalari uchun qo‘shimcha xizmatlar <Link href="/business">biznes sahifasida</Link>. StarsPaymee mustaqil xizmat va Telegram bilan rasmiy aloqasi borligini da’vo qilmaydi.</p>
       <Sources
         label={"Manbalar"}
@@ -264,7 +264,7 @@ function RuBody() {
       <h2 id="sinov-xaridi-uchun-stars-yoki">Как купить Stars или Premium в сумах для тестовой покупки?</h2>
       <p>Чтобы проверить инвойс, на вашем аккаунте должны быть Stars. Их можно купить в сумах через @StarsPaymee_bot, указав только @username. Заказ обычно доставляется автоматически за несколько секунд. Пароль, SMS-код, иностранная карта, криптокошелёк или VPN не нужны.</p>
       <p>Цена одной звезды зависит от способа оплаты: переводом на карту UzCard/HUMO или с баланса бота — {som(STARS_PER_UNIT_UZS, "ru")}, через Click, Payme, Uzum или Paynet — {som(STARS_PER_UNIT_GATEWAY_UZS, "ru")}. Минимальный заказ — 50 Stars. Подробности — на <Link href="/stars">странице Stars</Link>.</p>
-      <p>Если Premium нужен для вашего аккаунта, цены такие: 3 месяца — {som(premium(3), "ru")}, 6 месяцев — {som(premium(6), "ru")}, 12 месяцев — {som(premium(12), "ru")}. Цена одинакова при любом способе оплаты. Если на аккаунте уже есть активный Premium, бот не откроет новый заказ: срок не добавляется поверх действующей подписки. Подробнее — на <Link href="/premium">странице Premium</Link>.</p>
+      <p>Если Premium нужен для вашего аккаунта, цены такие: 3 месяца — {som(premium(3), "ru")}, 6 месяцев — {som(premium(6), "ru")}, 12 месяцев — {som(premium(12), "ru")}. Цена зависит от способа оплаты. Если на аккаунте уже есть активный Premium, бот не откроет новый заказ: срок не добавляется поверх действующей подписки. Подробнее — на <Link href="/premium">странице Premium</Link>.</p>
       <p>Дополнительные услуги для владельцев каналов и ботов — на <Link href="/business">странице для бизнеса</Link>. StarsPaymee — независимый сервис и не заявляет об официальной связи с Telegram.</p>
       <Sources
         label={"Источники"}
@@ -397,7 +397,7 @@ function EnBody() {
       <h2 id="sinov-xaridi-uchun-stars-yoki">How can you get Stars or Premium in som for a test purchase?</h2>
       <p>To test an invoice, you need Stars on your own account. You can buy them in som through @StarsPaymee_bot with just your @username. Orders are usually delivered automatically within a few seconds. You don’t need a password, SMS code, international card, crypto wallet or VPN.</p>
       <p>The price per Star depends on how you pay: {som(STARS_PER_UNIT_UZS, "en")} by UzCard/HUMO card transfer or from your bot balance, and {som(STARS_PER_UNIT_GATEWAY_UZS, "en")} through Click, Payme, Uzum or Paynet. The minimum order is 50 Stars. See the <Link href="/stars">Stars page</Link> for details.</p>
-      <p>If you need Premium on your own account, it costs {som(premium(3), "en")} for 3 months, {som(premium(6), "en")} for 6 months and {som(premium(12), "en")} for 12 months. The price is the same for every payment method. If your account already has active Premium, the bot won’t open a new order, because time isn’t added on top of an active subscription. More on the <Link href="/premium">Premium page</Link>.</p>
+      <p>If you need Premium on your own account, it costs {som(premium(3), "en")} for 3 months, {som(premium(6), "en")} for 6 months and {som(premium(12), "en")} for 12 months. The price depends on the payment method. If your account already has active Premium, the bot won’t open a new order, because time isn’t added on top of an active subscription. More on the <Link href="/premium">Premium page</Link>.</p>
       <p>Extra services for channel and bot owners are on the <Link href="/business">business page</Link>. StarsPaymee is an independent service and doesn’t claim any official link to Telegram.</p>
       <Sources
         label={"Sources"}

@@ -124,7 +124,7 @@ function UzBody() {
           ["Telegram Stars", "Sovg‘ani o‘zi tanlashni xohlaydigan odam uchun", `UzCard/HUMO o‘tkazma yoki bot balansidan ${som(STARS_PER_UNIT_UZS, "uz")}, Click/Payme/Uzum/Paynet orqali ${som(STARS_PER_UNIT_GATEWAY_UZS, "uz")} (1 dona)`, "@username bo‘yicha, kamida 50 Stars"],
         ]}
       />
-      <p>Premium narxi hamma to‘lov usulida bir xil. Faqat oluvchida faol Premium obunasi bo‘lsa, bot yangi buyurtma ochmaydi: muddat faol obuna ustiga qo‘shilmaydi. Premium tariflari haqida batafsil — <Link href="/premium">/premium</Link>, Stars haqida — <Link href="/stars">/stars</Link>.</p>
+      <p>Premium narxi tanlangan to‘lov usuliga bog‘liq. Faqat oluvchida faol Premium obunasi bo‘lsa, bot yangi buyurtma ochmaydi: muddat faol obuna ustiga qo‘shilmaydi. Premium tariflari haqida batafsil — <Link href="/premium">/premium</Link>, Stars haqida — <Link href="/stars">/stars</Link>.</p>
       <p>Oddiy sovg‘aning yana bir qulayligi bor. <a href={"https://telegram.org/blog/gifts-verification-platform"} target="_blank" rel="noopener noreferrer">Telegram blogiga</a> ko‘ra, sovg‘ani olgan kishi undan voz kechib, uning Stars’ining bir qismini boshqa narsaga sarflashi mumkin. Dizayn yoqmasa ham sovg‘a qiymatining bir qismi oluvchida qoladi.</p>
       <p>Oddiy va kolleksion sovg‘alarning farqi va so‘mdagi to‘lov yo‘llari: <Link href="/blog/telegram-sovga-va-nft-sovga-sotib-olish">Telegram sovg‘alari va NFT sovg‘alarni so‘mda olish</Link>.</p>
       <h2 id="starspaymee-botida-muqobil-sovgani-qanday">StarsPaymee botida muqobil sovg‘ani qanday olaman?</h2>
@@ -262,7 +262,7 @@ function RuBody() {
           ["Telegram Stars", "Тому, кто хочет выбрать подарок сам", `Переводом на UzCard/HUMO или с баланса бота ${som(STARS_PER_UNIT_UZS, "ru")}, через Click/Payme/Uzum/Paynet ${som(STARS_PER_UNIT_GATEWAY_UZS, "ru")} (за 1 шт.)`, "По @username, от 50 Stars"],
         ]}
       />
-      <p>Цена Premium одинакова при любом способе оплаты. Но если у получателя уже есть активная подписка Premium, бот не откроет новый заказ: срок не добавляется к действующей подписке. Подробнее о тарифах Premium — на странице <Link href="/premium">/premium</Link>, о Stars — на <Link href="/stars">/stars</Link>.</p>
+      <p>Цена Premium зависит от способа оплаты. Но если у получателя уже есть активная подписка Premium, бот не откроет новый заказ: срок не добавляется к действующей подписке. Подробнее о тарифах Premium — на странице <Link href="/premium">/premium</Link>, о Stars — на <Link href="/stars">/stars</Link>.</p>
       <p>У обычного подарка есть ещё один плюс. По данным <a href={"https://telegram.org/blog/gifts-verification-platform"} target="_blank" rel="noopener noreferrer">блога Telegram</a>, получатель может отказаться от подарка и получить часть его Stars, чтобы потратить их на что-то другое. Даже если дизайн не понравился, часть стоимости останется у получателя.</p>
       <p>Чем обычные подарки отличаются от коллекционных и как оплатить их в сумах: <Link href="/blog/telegram-sovga-va-nft-sovga-sotib-olish">подарки и NFT-подарки Telegram за сумы</Link>.</p>
       <h2 id="starspaymee-botida-muqobil-sovgani-qanday">Как купить замену в боте StarsPaymee?</h2>
@@ -400,7 +400,7 @@ function EnBody() {
           ["Telegram Stars", "Someone who’d rather choose a gift themselves", `${som(STARS_PER_UNIT_UZS, "en")} by UzCard/HUMO transfer or bot balance, ${som(STARS_PER_UNIT_GATEWAY_UZS, "en")} via Click/Payme/Uzum/Paynet (per Star)`, "By @username, minimum 50 Stars"],
         ]}
       />
-      <p>Premium costs the same with every payment method. One catch: if the recipient already has an active Premium subscription, the bot won’t open a new order, because time isn’t added on top of an active subscription. More on Premium plans at <Link href="/premium">/premium</Link>, and on Stars at <Link href="/stars">/stars</Link>.</p>
+      <p>The total for Premium depends on the payment method. One catch: if the recipient already has an active Premium subscription, the bot won’t open a new order, because time isn’t added on top of an active subscription. More on Premium plans at <Link href="/premium">/premium</Link>, and on Stars at <Link href="/stars">/stars</Link>.</p>
       <p>Regular gifts have one more advantage. According to the <a href={"https://telegram.org/blog/gifts-verification-platform"} target="_blank" rel="noopener noreferrer">Telegram blog</a>, the recipient can discard a gift and get some of its Stars back to spend on something else. Even if they don’t like the design, they keep part of its value.</p>
       <p>For the difference between regular and collectible gifts and ways to pay in so‘m, see <Link href="/blog/telegram-sovga-va-nft-sovga-sotib-olish">buying Telegram gifts and NFT gifts in so‘m</Link>.</p>
       <h2 id="starspaymee-botida-muqobil-sovgani-qanday">How do I get an alternative gift through the StarsPaymee bot?</h2>

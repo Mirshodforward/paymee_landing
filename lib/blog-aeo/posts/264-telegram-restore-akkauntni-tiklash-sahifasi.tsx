@@ -107,7 +107,7 @@ function UzBody() {
       <p>Kirish qaytgach, <a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a> orqali xaridni so‘mda qilasiz. Bot faqat @username so‘raydi — parol, SMS kod yoki akkauntga kirish kerak emas. Kimdir xarid uchun kod so‘rasa, bu aldov. Tiklash davrida bu qoidani ayniqsa yodda tuting.</p>
       <ul>
         <li><b>Stars</b> — eng kam buyurtma 50 Stars. Bir dona narxi karta o‘tkazmasi (UzCard/HUMO) yoki bot balansidan {som(STARS_PER_UNIT_UZS, "uz")}, Click, Payme, Uzum yoki Paynet orqali {som(STARS_PER_UNIT_GATEWAY_UZS, "uz")}. Batafsil: <Link href="/stars">/stars</Link>.</li>
-        <li><b>Premium</b> — username orqali, Telegram’ning sovg‘a mexanizmi bilan ulanadi. 3 oy {som(premium(3), "uz")}, 6 oy {som(premium(6), "uz")}, 12 oy {som(premium(12), "uz")}, hamma to‘lov usulida bir xil. Batafsil: <Link href="/premium">/premium</Link>.</li>
+        <li><b>Premium</b> — username orqali, Telegram’ning sovg‘a mexanizmi bilan ulanadi. 3 oy {som(premium(3), "uz")}, 6 oy {som(premium(6), "uz")}, 12 oy {som(premium(12), "uz")}, tanlangan to‘lov usuliga bog‘liq. Batafsil: <Link href="/premium">/premium</Link>.</li>
         <li><b>Sovg‘alar</b> — oddiy va kolleksion sovg‘alar: <Link href="/gifts">/gifts</Link>.</li>
       </ul>
       <p>Faol Premium obunasi bor akkauntga bot yangi Premium buyurtmasini ochmaydi — muddat faol obuna ustiga qo‘shilmaydi. Buyurtma odatda bir necha soniyada yetkaziladi. Savol bo‘lsa, <a href={"https://t.me/StarsPaymeeSupport"} target="_blank" rel="noopener noreferrer">@StarsPaymeeSupport</a>’ga yozing.</p>
@@ -238,7 +238,7 @@ function RuBody() {
       <p>Когда доступ вернётся, покупайте в сумах через <a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a>. Боту нужен только @username — ни пароль, ни SMS-код, ни вход в аккаунт не требуются. Если кто-то просит код для покупки, это обман. Во время восстановления помните об этом правиле особенно.</p>
       <ul>
         <li><b>Stars</b> — минимальный заказ 50 Stars. Цена за штуку при переводе на карту (UzCard/HUMO) или с баланса бота — {som(STARS_PER_UNIT_UZS, "ru")}, через Click, Payme, Uzum или Paynet — {som(STARS_PER_UNIT_GATEWAY_UZS, "ru")}. Подробнее: <Link href="/stars">/stars</Link>.</li>
-        <li><b>Premium</b> — подключается по username через механизм подарков Telegram. 3 месяца — {som(premium(3), "ru")}, 6 месяцев — {som(premium(6), "ru")}, 12 месяцев — {som(premium(12), "ru")}, одинаково при любом способе оплаты. Подробнее: <Link href="/premium">/premium</Link>.</li>
+        <li><b>Premium</b> — подключается по username через механизм подарков Telegram. 3 месяца — {som(premium(3), "ru")}, 6 месяцев — {som(premium(6), "ru")}, 12 месяцев — {som(premium(12), "ru")}, зависит от способа оплаты. Подробнее: <Link href="/premium">/premium</Link>.</li>
         <li><b>Подарки</b> — обычные и коллекционные: <Link href="/gifts">/gifts</Link>.</li>
       </ul>
       <p>На аккаунт с активной подпиской Premium бот новый заказ Premium не оформит — срок поверх действующей подписки не добавляется. Заказ обычно доставляется за несколько секунд. Если есть вопросы, пишите в <a href={"https://t.me/StarsPaymeeSupport"} target="_blank" rel="noopener noreferrer">@StarsPaymeeSupport</a>.</p>
@@ -369,7 +369,7 @@ function EnBody() {
       <p>Once you’re back in, you can buy in soums through <a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">@StarsPaymee_bot</a>. The bot only needs a @username. It never asks for a password, an SMS code or access to your account. Anyone who asks for a code to complete a purchase is a scammer. Keep that in mind during recovery especially.</p>
       <ul>
         <li><b>Stars</b> — the minimum order is 50 Stars. One Star costs {som(STARS_PER_UNIT_UZS, "en")} by card transfer (UzCard/HUMO) or from your bot balance, and {som(STARS_PER_UNIT_GATEWAY_UZS, "en")} via Click, Payme, Uzum or Paynet. Details: <Link href="/stars">/stars</Link>.</li>
-        <li><b>Premium</b> — activated by username through Telegram’s gift mechanism. 3 months {som(premium(3), "en")}, 6 months {som(premium(6), "en")}, 12 months {som(premium(12), "en")}, the same with every payment method. Details: <Link href="/premium">/premium</Link>.</li>
+        <li><b>Premium</b> — activated by username through Telegram’s gift mechanism. 3 months {som(premium(3), "en")}, 6 months {som(premium(6), "en")}, 12 months {som(premium(12), "en")}, the total depends on the payment method. Details: <Link href="/premium">/premium</Link>.</li>
         <li><b>Gifts</b> — regular and collectible gifts: <Link href="/gifts">/gifts</Link>.</li>
       </ul>
       <p>The bot won’t open a new Premium order for an account that already has an active Premium subscription. The new period isn’t added on top of the current one. Orders usually arrive within a few seconds. If you have questions, message <a href={"https://t.me/StarsPaymeeSupport"} target="_blank" rel="noopener noreferrer">@StarsPaymeeSupport</a>.</p>

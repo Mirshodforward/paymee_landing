@@ -72,10 +72,8 @@ export const STARS_PACKS: StarsPack[] = STARS_PACK_AMOUNTS.map((amount) => ({
 export type PremiumPlan = { months: 3 | 6 | 12; priceUzs: number; popular?: boolean };
 
 /**
- * 3/6/12 oy — botdagi narx bilan aynan bir xil: server .env `VITE_PREMIUM_3/6/12`
- * (2026-10-05 da tekshirildi: 159 900 / 216 000 / 388 000) va `pricing.js` dagi
- * `FLAT_PRICED_TYPES` — Premium HAMMA to'lov usulida (karta, Click, Payme, Uzum, Paynet)
- * bir xil narxda, ustamasiz. Bot narxi o'zgarsa — shu yerni ham.
+ * Username orqali olinadigan Premium uchun bazaviy tariflar. Bot tanlangan
+ * to‘lov usuli bo‘yicha jami summani tasdiqlashdan oldin hisoblaydi.
  */
 export const PREMIUM_PLANS: PremiumPlan[] = [
   { months: 3, priceUzs: 159_900 },

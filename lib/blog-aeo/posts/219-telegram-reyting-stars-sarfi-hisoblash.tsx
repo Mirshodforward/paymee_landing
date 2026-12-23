@@ -81,7 +81,7 @@ function UzBody() {
       <h2 id="premiumni-somda-olish-reytingga-yoziladimi">Premium’ni so‘mda olish reytingga yoziladimi?</h2>
       <p>StarsPaymee’da Premium Telegram’ning sovg‘a mexanizmi orqali, faqat @username bilan ulanadi. To‘lov so‘mda bo‘ladi, Stars balansingizdan hech narsa yechilmaydi.</p>
       <p>Rasmiy manba reytingni Stars tranzaksiyalariga bog‘laydi. So‘mdagi Premium xaridi u yerda tilga olinmagan. Demak, Premium olish reytingingizni o‘zgartirishi bu maqolada tasdiqlanmagan. Premium’ni o‘z imkoniyatlari uchun olgan ma’qul.</p>
-      <p>Narxlar hamma to‘lov usulida bir xil, ustamasiz:</p>
+      <p>Narxlar tanlangan to‘lov usuliga bog‘liq. Bazaviy tariflar:</p>
       <ul>
         <li>3 oy — {som(premium(3), "uz")}</li>
         <li>6 oy — {som(premium(6), "uz")}</li>
@@ -232,7 +232,7 @@ function RuBody() {
       <h2 id="premiumni-somda-olish-reytingga-yoziladimi">Засчитывается ли в рейтинг Premium, купленный в сумах?</h2>
       <p>В StarsPaymee Premium подключается через механизм подарков Telegram, только по @username. Оплата в сумах, с вашего баланса Stars ничего не списывается.</p>
       <p>Официальный источник связывает рейтинг с транзакциями Stars. Покупка Premium в сумах там не упоминается. Значит, то, что Premium меняет ваш рейтинг, в этой статье не подтверждено. Premium разумнее брать ради его собственных возможностей.</p>
-      <p>Цены одинаковы для всех способов оплаты, без наценки:</p>
+      <p>цены зависят от способа оплаты:</p>
       <ul>
         <li>3 месяца — {som(premium(3), "ru")}</li>
         <li>6 месяцев — {som(premium(6), "ru")}</li>
@@ -293,7 +293,7 @@ function RuBody() {
         <Step title={"Выберите способ оплаты"}>Click, Payme, Uzum, Paynet (в приложении или наличными через терминал), перевод на карту UzCard/HUMO или баланс бота.</Step>
         <Step title={"Проверьте зачисление"}>заказ обычно приходит автоматически за несколько секунд, примерно за 5 секунд.</Step>
       </Steps>
-      <p>Цена за штуку зависит от способа оплаты:</p>
+      <p>Цена за штуку зависит от способа оплаты. Базовые тарифы:</p>
       <CompareTable
         headers={["Способ оплаты", "Цена 1 Star"]}
         rows={[
@@ -383,7 +383,7 @@ function EnBody() {
       <h2 id="premiumni-somda-olish-reytingga-yoziladimi">Does buying Premium in UZS count toward the rating?</h2>
       <p>At StarsPaymee, Premium is activated through Telegram’s gifting mechanism using only your @username. You pay in UZS, and nothing is deducted from your Stars balance.</p>
       <p>The official source links the rating to Stars transactions. Premium bought in UZS isn’t mentioned there. So whether Premium changes your rating is unconfirmed in this article. Buy Premium for its features, not for the badge.</p>
-      <p>Prices are the same for every payment method, with no markup:</p>
+      <p>prices depend on the payment method:</p>
       <ul>
         <li>3 months — {som(premium(3), "en")}</li>
         <li>6 months — {som(premium(6), "en")}</li>
@@ -444,7 +444,7 @@ function EnBody() {
         <Step title={"Choose a payment method"}>Click, Payme, Uzum, Paynet (in the app or with cash at a terminal), a UzCard/HUMO card transfer or your bot balance.</Step>
         <Step title={"Check delivery"}>orders usually arrive automatically within a few seconds, about 5 seconds.</Step>
       </Steps>
-      <p>The price per Star depends on the payment method:</p>
+      <p>The price per Star depends on the payment method. Base prices:</p>
       <CompareTable
         headers={["Payment method", "Price per Star"]}
         rows={[

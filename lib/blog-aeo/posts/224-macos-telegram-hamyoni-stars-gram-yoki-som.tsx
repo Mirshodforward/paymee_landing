@@ -120,7 +120,7 @@ function UzBody() {
       <p>Kompyuterda ba’zan bot o‘rniga hamyon oynasi ochilib qoladi va odam adashadi. Bu oynalarni qanday farqlash <Link href="/blog/telegram-desktop-wallet-havolasi-ichki-hamyon">Telegram Desktop’da @wallet havolasi hamyon ochsa</Link> maqolasida tushuntirilgan.</p>
       <h2 id="premiumni-ham-hamyonsiz-olsa-boladimi">Premium’ni ham hamyonsiz olsa bo‘ladimi?</h2>
       <p>Ha. Premium @username orqali, Telegram’ning sovg‘a mexanizmi bilan ulanadi. Botga Gram, hamyon manzili yoki karta ma’lumotini berishingiz shart emas.</p>
-      <p>Narx hamma to‘lov usulida bir xil, ustamasiz:</p>
+      <p>Narx tanlangan to‘lov usuliga bog‘liq. Bazaviy tariflar:</p>
       <ul>
         <li>3 oy — {som(premium(3), "uz")};</li>
         <li>6 oy — {som(premium(6), "uz")};</li>
@@ -270,7 +270,7 @@ function RuBody() {
       <p>На компьютере вместо бота иногда открывается окно кошелька, и люди путаются. Как отличить одно от другого, объясняем в статье <Link href="/blog/telegram-desktop-wallet-havolasi-ichki-hamyon">Ссылка @wallet в Telegram Desktop открывает кошелёк</Link>.</p>
       <h2 id="premiumni-ham-hamyonsiz-olsa-boladimi">Можно ли так же без кошелька получить Premium?</h2>
       <p>Да. Premium подключается по @username через механизм подарков Telegram. Ни Gram, ни адрес кошелька, ни данные карты боту передавать не нужно.</p>
-      <p>Цена одинакова при любом способе оплаты, без наценки:</p>
+      <p>Цена зависит от способа оплаты. Базовые тарифы:</p>
       <ul>
         <li>3 месяца — {som(premium(3), "ru")};</li>
         <li>6 месяцев — {som(premium(6), "ru")};</li>
@@ -420,7 +420,7 @@ function EnBody() {
       <p>On desktop, a wallet window sometimes opens instead of the bot, which can be confusing. For how to tell the two windows apart, see <Link href="/blog/telegram-desktop-wallet-havolasi-ichki-hamyon">When an @wallet link opens a wallet in Telegram Desktop</Link>.</p>
       <h2 id="premiumni-ham-hamyonsiz-olsa-boladimi">Can you get Premium without a wallet too?</h2>
       <p>Yes. Premium is activated by @username through Telegram’s gifting feature. You don’t give the bot any Gram, wallet address or card details.</p>
-      <p>The price is the same for every payment method, with no markup:</p>
+      <p>The price depends on the payment method. Base prices:</p>
       <ul>
         <li>3 months — {som(premium(3), "en")};</li>
         <li>6 months — {som(premium(6), "en")};</li>

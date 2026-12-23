@@ -83,7 +83,7 @@ function UzBody() {
       <p>Narxlar:</p>
       <ul>
         <li><b>Stars</b> — 1 donasi UzCard/HUMO kartaga o‘tkazma yoki bot balansidan to‘lansa {som(STARS_PER_UNIT_UZS, "uz")}, Click, Payme, Uzum yoki Paynet orqali to‘lansa {som(STARS_PER_UNIT_GATEWAY_UZS, "uz")}. Eng kam buyurtma — 50 Stars.</li>
-        <li><b>Premium</b> — 3 oy {som(premium(3), "uz")}, 6 oy {som(premium(6), "uz")}, 12 oy {som(premium(12), "uz")}. Narx barcha to‘lov usullarida bir xil. 1 oylik tarif hozircha sotuvda yo‘q.</li>
+        <li><b>Premium</b> — 3 oy {som(premium(3), "uz")}, 6 oy {som(premium(6), "uz")}, 12 oy {som(premium(12), "uz")}. Narx tanlangan to‘lov usuliga bog‘liq. 1 oylik tarif hozircha sotuvda yo‘q.</li>
       </ul>
       <p>Batafsil ma’lumot <Link href="/stars">Stars</Link> va <Link href="/premium">Premium</Link> sahifalarida. Telegram Desktop’da ishlayotgan bo‘lsangiz, <Link href="/blog/telegram-desktop-wallet-havolasi-ichki-hamyon">kompyuterdan buyurtma berish</Link> haqidagi maqolani ham o‘qing. StarsPaymee — mustaqil xizmat, Telegram nomidan ish yuritmaydi.</p>
       <h2 id="hamyonsiz-somda-stars-yoki-premium">Hamyonsiz, so‘mda Stars yoki Premium qanday olinadi?</h2>
@@ -227,7 +227,7 @@ function RuBody() {
       <p>Цены:</p>
       <ul>
         <li><b>Stars</b> — {som(STARS_PER_UNIT_UZS, "ru")} за штуку при переводе на карту UzCard/HUMO или оплате с баланса бота, {som(STARS_PER_UNIT_GATEWAY_UZS, "ru")} за штуку при оплате через Click, Payme, Uzum или Paynet. Минимальный заказ — 50 Stars.</li>
-        <li><b>Premium</b> — 3 месяца {som(premium(3), "ru")}, 6 месяцев {som(premium(6), "ru")}, 12 месяцев {som(premium(12), "ru")}. Цена одинакова при любом способе оплаты. Тариф на 1 месяц пока недоступен.</li>
+        <li><b>Premium</b> — 3 месяца {som(premium(3), "ru")}, 6 месяцев {som(premium(6), "ru")}, 12 месяцев {som(premium(12), "ru")}. Цена зависит от способа оплаты. Тариф на 1 месяц пока недоступен.</li>
       </ul>
       <p>Подробности — на страницах <Link href="/stars">Stars</Link> и <Link href="/premium">Premium</Link>. Если вы сидите в Telegram Desktop, прочитайте также статью о том, <Link href="/blog/telegram-desktop-wallet-havolasi-ichki-hamyon">как заказать с компьютера</Link>. StarsPaymee — независимый сервис и не действует от имени Telegram.</p>
       <h2 id="hamyonsiz-somda-stars-yoki-premium">Как купить Stars или Premium в сумах без кошелька?</h2>
@@ -371,7 +371,7 @@ function EnBody() {
       <p>Prices:</p>
       <ul>
         <li><b>Stars</b>: one Star costs {som(STARS_PER_UNIT_UZS, "en")} by UzCard/HUMO card transfer or from your bot balance, and {som(STARS_PER_UNIT_GATEWAY_UZS, "en")} via Click, Payme, Uzum or Paynet. The minimum order is 50 Stars.</li>
-        <li><b>Premium</b>: {som(premium(3), "en")} for 3 months, {som(premium(6), "en")} for 6 months, {som(premium(12), "en")} for 12 months. The price is the same for every payment method. The one-month plan is currently unavailable.</li>
+        <li><b>Premium</b>: {som(premium(3), "en")} for 3 months, {som(premium(6), "en")} for 6 months, {som(premium(12), "en")} for 12 months. The price depends on the payment method. The one-month plan is currently unavailable.</li>
       </ul>
       <p>See the <Link href="/stars">Stars</Link> and <Link href="/premium">Premium</Link> pages for details. If you use Telegram Desktop, see our article on <Link href="/blog/telegram-desktop-wallet-havolasi-ichki-hamyon">ordering from a computer</Link>. StarsPaymee is an independent service and doesn’t act on Telegram’s behalf.</p>
       <h2 id="hamyonsiz-somda-stars-yoki-premium">How to buy Stars or Premium in soums without a wallet</h2>

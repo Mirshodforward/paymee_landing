@@ -136,7 +136,7 @@ function UzBody() {
         <Step title={"To‘lov usulini tanlang"}>Click, Payme, Uzum, Paynet (ilovada yoki terminalda naqd), UzCard/HUMO kartaga o‘tkazma yoki bot balansi. Yakuniy summa to‘lovdan oldin ko‘rinadi.</Step>
         <Step title={"To‘lang va tekshiring"}>buyurtma odatda bir necha soniyada, taxminan 5 soniyada avtomatik yetkaziladi.</Step>
       </Steps>
-      <p>Xalqaro karta, kripto hamyon yoki VPN kerak emas. Premium username orqali, Telegram’ning sovg‘a mexanizmi bilan ulanadi. Premium narxi qaysi to‘lov usulini tanlasangiz ham bir xil. Boshqa odamga olayotganda ham tartib o‘zgarmaydi: 3-qadamda uning @username’ini yozasiz, xolos.</p>
+      <p>Xalqaro karta, kripto hamyon yoki VPN kerak emas. Premium username orqali, Telegram’ning sovg‘a mexanizmi bilan ulanadi. Premium narxi tanlangan to‘lov usuliga bog‘liq. Boshqa odamga olayotganda ham tartib o‘zgarmaydi: 3-qadamda uning @username’ini yozasiz, xolos.</p>
       <p>Bitta istisno bor: faol Premium obunasi bor akkauntga bot yangi Premium buyurtmasini ochmaydi, muddat faol obuna ustiga qo‘shilmaydi. Bu holatda nima qilish mumkinligi haqida — <Link href="/blog/premium-bor-odamga-premium-sovga">Premium bor odamga Premium sovg‘a</Link>.</p>
       <p>Tariflar: <Link href="/stars">Stars</Link> va <Link href="/premium">Premium</Link> sahifalari. Umumiy qo‘llanma: <Link href="/blog/ozbekistonda-telegram-stars-sotib-olish">O‘zbekistonda Telegram Stars sotib olish</Link>.</p>
       <h2 id="fragmentda-usdt-beta-ochildi-deb">«Fragment’da USDT beta ochildi» deb yozishsa, qanday tekshirasiz?</h2>
@@ -284,7 +284,7 @@ function RuBody() {
         <Step title={"Выберите способ оплаты"}>Click, Payme, Uzum, Paynet (в приложении или наличными в терминале), перевод на карту UzCard/HUMO или баланс бота. Итоговая сумма видна до оплаты.</Step>
         <Step title={"Оплатите и проверьте"}>заказ обычно доставляется автоматически за несколько секунд, примерно за 5.</Step>
       </Steps>
-      <p>Зарубежная карта, криптокошелёк или VPN не нужны. Premium подключается по username через механизм подарков Telegram. Цена Premium одинакова при любом способе оплаты. Если покупаете другому человеку, порядок тот же: на 3-м шаге просто укажите его @username.</p>
+      <p>Зарубежная карта, криптокошелёк или VPN не нужны. Premium подключается по username через механизм подарков Telegram. Цена Premium зависит от способа оплаты. Если покупаете другому человеку, порядок тот же: на 3-м шаге просто укажите его @username.</p>
       <p>Есть одно исключение: на аккаунт с действующей подпиской Premium бот новый заказ Premium не оформит — срок поверх активной подписки не добавляется. Что делать в этом случае, читайте в статье <Link href="/blog/premium-bor-odamga-premium-sovga">о подарке Premium тому, у кого он уже есть</Link>.</p>
       <p>Тарифы — на страницах <Link href="/stars">Stars</Link> и <Link href="/premium">Premium</Link>. Общее руководство: <Link href="/blog/ozbekistonda-telegram-stars-sotib-olish">как купить Telegram Stars в Узбекистане</Link>.</p>
       <h2 id="fragmentda-usdt-beta-ochildi-deb">Пишут «на Fragment открыли бету USDT» — как это проверить?</h2>
@@ -432,7 +432,7 @@ function EnBody() {
         <Step title={"Choose a payment method"}>Click, Payme, Uzum, Paynet (in the app or in cash at a terminal), a UzCard/HUMO card transfer or your bot balance. You see the final amount before paying.</Step>
         <Step title={"Pay and check"}>orders usually arrive automatically within a few seconds, around 5.</Step>
       </Steps>
-      <p>You don’t need an international card, a crypto wallet or a VPN. Premium is activated by username through Telegram’s gifting system. The Premium price is the same whichever payment method you choose. The steps don’t change when you buy for someone else either: just enter their @username in step 3.</p>
+      <p>You don’t need an international card, a crypto wallet or a VPN. Premium is activated by username through Telegram’s gifting system. The Premium total depends on the payment method. The steps don’t change when you buy for someone else either: just enter their @username in step 3.</p>
       <p>There’s one exception. The bot won’t open a new Premium order for an account that already has an active subscription, because extra time isn’t added on top of an active plan. For what you can do in that case, see <Link href="/blog/premium-bor-odamga-premium-sovga">gifting Premium to someone who already has it</Link>.</p>
       <p>Plans and prices: the <Link href="/stars">Stars</Link> and <Link href="/premium">Premium</Link> pages. Full guide: <Link href="/blog/ozbekistonda-telegram-stars-sotib-olish">buying Telegram Stars in Uzbekistan</Link>.</p>
       <h2 id="fragmentda-usdt-beta-ochildi-deb">How do you check a message saying “Fragment opened a USDT beta”?</h2>

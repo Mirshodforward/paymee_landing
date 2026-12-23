@@ -124,8 +124,7 @@ function UzBody() {
         </li>
       </ul>
       <p>
-        Premium narxi to‘lov usuliga bog‘liq emas: karta, Click, Payme, Uzum yoki Paynet bilan to‘lasangiz ham summa
-        bir xil. Narx aksiya davrlarida o‘zgarishi mumkin, shuning uchun yakuniy summani buyurtma paytida botda ko‘rib
+        Premium narxi tanlangan to‘lov usuliga bog‘liq. Narx aksiya davrlarida o‘zgarishi mumkin, shuning uchun yakuniy summani buyurtma paytida botda ko‘rib
         oling — ko‘rsatilgan raqam yakuniy bo‘ladi.
       </p>
 
@@ -236,7 +235,7 @@ function RuBody() {
         </li>
       </ul>
       <p>
-        Цена Premium не зависит от способа оплаты: картой, через Click, Payme, Uzum или Paynet — сумма одинаковая.
+        Итоговая стоимость Premium зависит от способа оплаты.
         В периоды акций цена может меняться, поэтому итоговую сумму смотрите в боте при заказе — показанное число и
         есть окончательное.
       </p>
@@ -348,8 +347,7 @@ function EnBody() {
         </li>
       </ul>
       <p>
-        The Premium price does not depend on the payment method: card, Click, Payme, Uzum or Paynet — the total is the
-        same. Prices can move during promotions, so check the final total in the bot when you order — the number shown
+        The Premium price depends on the payment method. Prices can move during promotions, so check the final total in the bot when you order — the number shown
         is the one you pay.
       </p>
 

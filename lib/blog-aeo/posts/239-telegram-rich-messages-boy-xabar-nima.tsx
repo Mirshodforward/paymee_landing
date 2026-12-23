@@ -135,7 +135,7 @@ function UzBody() {
       <p>Kanalingizda uzun matn muntazam chiqsa — haftalik qo‘llanma, sharh, dars konspekti — Premium o‘zini oqlashi mumkin. Kanal asosan qisqa yangilik va bir-ikki qatorli e’lonlardan iborat bo‘lsa, faqat muharrir uchun obuna olish shart emas.</p>
       <p>Muharrir Premium imkoniyatlarining faqat bittasi. Qolganlari haqida <Link href="/blog/telegram-premium-arziydimi-foydalari">Premium arziydimi</Link> va <Link href="/blog/telegram-premium-yashirin-funksiyalari">Premium’ning kam ma’lum funksiyalari</Link> maqolalarida yozilgan. Kanalda video darslar va katta arxivlar ham ulashsangiz, <Link href="/blog/telegramda-4gb-fayl-yuborish">katta fayllarni yuborish bo‘yicha qo‘llanma</Link> ham kerak bo‘ladi.</p>
       <CompareTable
-        headers={["Muddat", "Narx (hamma to‘lov usulida bir xil)"]}
+        headers={["Muddat", "Bazaviy narx"]}
         rows={[
           ["3 oy", `${som(premium(3), "uz")}`],
           ["6 oy", `${som(premium(6), "uz")}`],
@@ -286,7 +286,7 @@ function RuBody() {
       <p>Если в канале регулярно выходят длинные тексты — еженедельные инструкции, обзоры, конспекты уроков, — Premium может окупиться. Если канал в основном состоит из коротких новостей и объявлений в пару строк, оформлять подписку только ради редактора не обязательно.</p>
       <p>Редактор — лишь одна из возможностей Premium. Об остальных читайте в статьях <Link href="/blog/telegram-premium-arziydimi-foydalari">Стоит ли брать Premium</Link> и <Link href="/blog/telegram-premium-yashirin-funksiyalari">малоизвестные функции Premium</Link>. Если вы делитесь в канале видеоуроками и большими архивами, пригодится и <Link href="/blog/telegramda-4gb-fayl-yuborish">инструкция по отправке больших файлов</Link>.</p>
       <CompareTable
-        headers={["Срок", "Цена (одинаковая при любом способе оплаты)"]}
+        headers={["Срок", "Базовая цена"]}
         rows={[
           ["3 месяца", `${som(premium(3), "ru")}`],
           ["6 месяцев", `${som(premium(6), "ru")}`],
