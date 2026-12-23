@@ -28,6 +28,8 @@ function defaultProduct(category: BlogCategory, slug: string): DeepLinkProduct {
       : /eng-kam-nechta|xabar-yuborish-stars/.test(slug) ? 50 : 100;
     return { kind: "stars", amount };
   }
+  // NFT bozorida ijara yo‘q: ijara uchun do‘konning bosh sahifasi ochiladi.
+  if (slug === "nft-ijara-click-payme-orqali-tolash") return { kind: "open" };
   if (category === "Gifts") {
     return { kind: "section", key: /(?:^|-)nft(?:-|$)|kolleksion/.test(slug) ? "nft" : "gifts" };
   }

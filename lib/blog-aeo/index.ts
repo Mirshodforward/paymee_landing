@@ -319,6 +319,10 @@ import { post as p289 } from "./posts/289-pubg-uc-click-uzum-bank-orqali";
 import { post as p290 } from "./posts/290-bigo-gift-uchun-qancha-olmos-yetishmayapti";
 // 2026-12-23 (Avtoblogyoz): UzCard bilan Steam balansini $5 ga qanday to‘ldiraman?
 import { post as p291 } from "./posts/291-uzcard-humo-steam-balans-toldirish";
+// 2026-12-24 (qo‘lda yozilgan): Roblox kodi, xorijiy raqam (eSIM), NFT gift ijarasi to‘lovi
+import { post as p292 } from "./posts/292-roblox-redeem-kod-telefonda-kiritish";
+import { post as p293 } from "./posts/293-xorijiy-raqam-sotib-olish-esim";
+import { post as p294 } from "./posts/294-nft-ijara-click-payme-orqali-tolash";
 // Gift marketlar nomidan yozadigan soxta akkauntlar (Telegram ogohlantirishi)
 
 /** Barcha AEO-optimized maqolalar (sana bo‘yicha yangidan eskiga). */
@@ -540,6 +544,9 @@ export const aeoPosts: RegisteredPost[] = [
   p289,
   p290,
   p291,
+  p292,
+  p293,
+  p294,
 ].sort((a, b) => (a.datePublished < b.datePublished ? 1 : a.datePublished > b.datePublished ? -1 : 0));
 
 const bySlug = new Map(aeoPosts.map((p) => [p.slug, p]));
