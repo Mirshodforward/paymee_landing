@@ -317,8 +317,6 @@ import { post as p288 } from "./posts/288-free-fire-100-10-olmos-nima";
 import { post as p289 } from "./posts/289-pubg-uc-click-uzum-bank-orqali";
 // 2026-12-22 (Avtoblogyoz): BIGO LIVE sovg‘asi qancha olmos turadi? 500 olmos misoli
 import { post as p290 } from "./posts/290-bigo-gift-uchun-qancha-olmos-yetishmayapti";
-// 2026-12-23 (Avtoblogyoz): Skin uchun olmos hisoblash — 899 ga qancha yetmaydi?
-import { post as p291 } from "./posts/291-mobile-legends-skin-uchun-olmos-hisoblash";
 // Gift marketlar nomidan yozadigan soxta akkauntlar (Telegram ogohlantirishi)
 
 /** Barcha AEO-optimized maqolalar (sana bo‘yicha yangidan eskiga). */
@@ -539,7 +537,6 @@ export const aeoPosts: RegisteredPost[] = [
   p288,
   p289,
   p290,
-  p291,
 ].sort((a, b) => (a.datePublished < b.datePublished ? 1 : a.datePublished > b.datePublished ? -1 : 0));
 
 const bySlug = new Map(aeoPosts.map((p) => [p.slug, p]));
