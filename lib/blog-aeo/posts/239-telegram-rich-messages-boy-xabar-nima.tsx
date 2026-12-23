@@ -437,7 +437,7 @@ function EnBody() {
       <p>If your channel regularly publishes long text, such as weekly guides, reviews or lesson notes, Premium may well pay for itself. If your channel is mostly short news and one- or two-line announcements, you don’t need a subscription just for the editor.</p>
       <p>The editor is only one Premium feature. You can read about the rest in <Link href="/blog/telegram-premium-arziydimi-foydalari">Is Premium worth it</Link> and <Link href="/blog/telegram-premium-kerak">who benefits from Premium</Link>. If you also share video lessons and large archives, the <Link href="/blog/telegram-premium-arziydimi-foydalari#foydalar">overview of the 4 GB file limit</Link> will come in handy.</p>
       <CompareTable
-        headers={["Duration", "Price (same for all payment methods)"]}
+        headers={["Duration", "Base price"]}
         rows={[
           ["3 months", `${som(premium(3), "en")}`],
           ["6 months", `${som(premium(6), "en")}`],
