@@ -39,8 +39,19 @@ export type AeoLocaleContent = {
   ctaBody: string;
 };
 
+/**
+ * Maqola surati (bepul litsenziyali fotosurat). Fayllar slug nomida: public/covers/<slug>.webp —
+ * sahifada, <slug>.jpg — ulashish rasmining foni (next/og WebP o‘qimaydi). Ikkalasi 1200×630.
+ */
+export type ArticleCover = {
+  alt: Record<AeoUiLocale, string>;
+  credit?: { label: string; href: string };
+};
+
 export type AeoPost = {
   slug: string;
+  /** Berilmasa — muqovani sarlavhadan `opengraph-image.tsx` chizadi. */
+  cover?: ArticleCover;
   category: BlogCategory;
   type: AeoType;
   /** ISO yyyy-mm-dd */

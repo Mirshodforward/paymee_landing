@@ -37,20 +37,77 @@ function loadIcon(key: CoverKey): Promise<string> {
   return p;
 }
 
-function resolveCover(locale: string, slug: string): { title: string; keywords: readonly string[] } {
+/** Maqola surati — ulashish rasmining foni. */
+const loadPhoto = (slug: string) =>
+  readFile(path.join(process.cwd(), "public/covers", `${slug}.jpg`)).then(
+    (b) => `data:image/jpeg;base64,${b.toString("base64")}`,
+  );
+
+function resolveCover(locale: string, slug: string): { title: string; keywords: readonly string[]; photo?: boolean } {
   const aeo = getAeoPostBySlug(slug);
   if (aeo) {
     const c = resolveAeoContent(aeo, locale === "ru" ? "ru" : locale === "en" ? "en" : "uz");
-    return { title: c.title, keywords: aeo.keywords };
+    return { title: c.title, keywords: aeo.keywords, photo: !!aeo.cover };
   }
   const post = getPostBySlug(slug);
   if (post) return { title: localizeBlogPost(post, locale).title, keywords: post.seoKeywords ?? [] };
   return notFound();
 }
 
+/** Suratli maqola: suratning chap yarmi ochiq qoladi, sarlavha o‘ngdagi qoramtir qismda. */
+function PhotoCard({ photo, title }: { photo: string; title: string }) {
+  // «3 rasmiy yo‘l» — raqam qator oxirida yolg‘iz qolmasin
+  const text = title.replace(/(\d) (?=\p{L})/gu, "$1\u00a0");
+  return (
+    <div style={{ width: "100%", height: "100%", display: "flex", position: "relative", fontFamily: "DejaVu Sans" }}>
+      <img src={photo} width={1200} height={630} alt="" style={{ position: "absolute", top: 0, left: 0 }} />
+      <div
+        style={{
+          position: "absolute",
+          top: 0,
+          left: 0,
+          width: 1200,
+          height: 630,
+          display: "flex",
+          background:
+            "linear-gradient(90deg, rgba(24,8,56,0) 36%, rgba(24,8,56,0.9) 55%, rgba(24,8,56,0.96) 100%)",
+        }}
+      />
+      <div
+        style={{
+          position: "absolute",
+          top: 0,
+          right: 0,
+          width: 540,
+          height: 630,
+          display: "flex",
+          flexDirection: "column",
+          justifyContent: "space-between",
+          padding: "60px 40px 60px 0",
+        }}
+      >
+        <div style={{ display: "flex", fontSize: 28, fontWeight: 700, color: "rgba(255,255,255,0.88)" }}>
+          Starstg.uz
+        </div>
+        <div style={{ display: "block", fontSize: 46, fontWeight: 700, lineHeight: 1.22, color: "#fff", lineClamp: 6 }}>
+          {text}
+        </div>
+        <div style={{ display: "flex", height: 28 }} />
+      </div>
+    </div>
+  );
+}
+
 export default async function Image({ params }: Props) {
   const { locale, slug } = await params;
-  const { title, keywords } = resolveCover(locale, slug);
+  const { title, keywords, photo } = resolveCover(locale, slug);
+  if (photo) {
+    const [font, src] = await Promise.all([loadFont(), loadPhoto(slug)]);
+    return new ImageResponse(<PhotoCard photo={src} title={coverTitle(title)} />, {
+      ...size,
+      fonts: [{ name: "DejaVu Sans", data: font, style: "normal", weight: 700 }],
+    });
+  }
   const key = coverKeyOf(slug, keywords);
 
   const [font, icon] = await Promise.all([loadFont(), key ? loadIcon(key) : null]);

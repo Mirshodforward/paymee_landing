@@ -151,7 +151,7 @@ export async function AeoArticle({
           >
             {c.title}
           </h1>
-          <BlogCover locale={locale} slug={post.slug} title={c.title} />
+          <BlogCover locale={locale} slug={post.slug} title={c.title} cover={post.cover} />
           <p className="sec-sub" style={{ marginTop: 18 }}>
             {c.excerpt}
           </p>
