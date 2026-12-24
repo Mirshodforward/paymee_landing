@@ -46,9 +46,11 @@ function blogAlternatesAndRobots(slug: string, locale: string): Pick<Metadata, "
       canonical: `/${locale}/blog/${slug}`,
       languages: blogHreflangAlternates(slug, translated),
     },
-    robots: indexable
-      ? undefined
-      : { index: false, follow: true, googleBot: { index: false, follow: true } },
+    // `robots: undefined` ham layout'dagi qiymatni o'chirib yuboradi va maqola
+    // `max-image-preview:large` siz qoladi — shuning uchun kalit umuman qo'shilmaydi.
+    ...(indexable
+      ? {}
+      : { robots: { index: false, follow: true, googleBot: { index: false, follow: true } } }),
   };
 }
 

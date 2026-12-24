@@ -16,6 +16,8 @@ const unavailable = {
   ru: /пока недоступ/i,
   en: /currently unavailable|doesn.t currently offer/i,
 };
+/** Qidiruvda eng ko‘p so‘raladigan xarid so‘zlari — sarlavhadan tushib qolmasin. */
+const buyWords = { uz: /Telegram Premium olish/, ru: /Купить Телеграм Премиум/, en: /Buy Telegram Premium/ };
 const monthly = "ozbekistonda-oylik-premium-uza-humo";
 const strip = (s) => s.replace(/<[^>]*>/g, "").replace(/[\s,]+/g, "");
 const jsonLd = (s) => Array.from(
@@ -58,7 +60,9 @@ for (const [locale, message] of Object.entries(unavailable)) {
   assert.equal(offers.highPrice, Math.max(...prices.values()));
   assert.deepEqual(offers.offers.map((o) => o.price), [...prices.values()]);
   assert.match(JSON.stringify(schema.find((d) => d["@type"] === "FAQPage")), message);
-  assert.match(strip(premium.match(/<title>(.*?)<\/title>/s)[1]), /159900/);
+  const title = premium.match(/<title>(.*?)<\/title>/s)[1];
+  assert.match(strip(title), /159900/);
+  assert.match(title, buyWords[locale], locale + " sarlavhasida xarid so‘zi yo‘q");
   for (const [months, price] of prices) {
     const offer = offers.offers.find((o) => o.price === price);
     assert.equal(new URL(offer.url).searchParams.get("start"), "p" + months + "-0-0-w_premium_price");
@@ -69,7 +73,9 @@ for (const [locale, message] of Object.entries(unavailable)) {
     }
   }
   const hero = premium.split('?start=p3-0-0-w_premium_hero"')[1]?.split("</a>")[0];
-  assert.ok(hero && strip(hero).includes("159900"), locale + " hero");
+  // Tugmaga narx yozilganda botga o‘tish keskin tushgan (2026-12-20): narx gapda, tugma neytral.
+  assert.ok(hero && !/\d/.test(strip(hero)), locale + " hero tugmasida narx bor");
+  assert.match(strip(premium.match(/<p class="pp-lead[^"]*">(.*?)<\/p>/s)[1]), /159900.*388000.*32333/, locale + " lead");
   assert.match(article, /\?start=p3-0-0-w_b164_mid/);
   assert.match(article, /\?start=p3-0-0-w_b164_end/);
   assert.match(JSON.stringify(jsonLd(article).find((d) => d["@type"] === "FAQPage")), /159[ ,]900/);

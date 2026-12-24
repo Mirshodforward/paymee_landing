@@ -35,7 +35,6 @@ export type ProductPageProps = {
   /** Hero tugmasi — mahsulot bilan deep link. */
   primaryHref: string;
   ctaProduct?: DeepLinkProduct;
-  ctaValues?: Record<string, string | number>;
 };
 
 /** To'lov usullari ranglari — `messages.productPage.payMethods` tartibida. */
@@ -63,7 +62,6 @@ export async function ProductPage({
   offers,
   primaryHref,
   ctaProduct,
-  ctaValues,
 }: ProductPageProps) {
   const [t, tp, stats, reviews] = await Promise.all([
     getTranslations({ locale, namespace: ns }),
@@ -178,7 +176,7 @@ export async function ProductPage({
           </div>
           <div className="pp-actions rv">
             <a className="btn btn-grad mag" href={primaryHref} target="_blank" rel="noopener noreferrer">
-              {t("ctaPrimary", ctaValues)}
+              {t("ctaPrimary")}
               <ArrowIcon style={{ stroke: "#fff" }} />
             </a>
             <a className="btn btn-ghost mag" href="#narxlar">
@@ -246,7 +244,7 @@ export async function ProductPage({
           </div>
           <div className="pp-actions rv">
             <a className="btn btn-grad mag" href={ctaHref} target="_blank" rel="noopener noreferrer">
-              {t("stepsCta", ctaValues)}
+              {t("stepsCta")}
               <ArrowIcon style={{ stroke: "#fff" }} />
             </a>
           </div>
@@ -366,7 +364,7 @@ export async function ProductPage({
           </p>
           <div className="pp-actions rv" style={{ justifyContent: "center" }}>
             <a className="btn btn-grad mag" href={ctaHref} target="_blank" rel="noopener noreferrer">
-              {t("finalCta", ctaValues)}
+              {t("finalCta")}
               <ArrowIcon style={{ stroke: "#fff" }} />
             </a>
           </div>

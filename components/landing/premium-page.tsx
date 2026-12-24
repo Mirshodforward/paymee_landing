@@ -23,6 +23,10 @@ function num(n: number): string {
 /**
  * /premium — umumiy `ProductPage` skeleti + Premium'ga xos narx jadvali
  * (muddat / oyiga / jami, «eng foydali» belgisi) va Offer ro'yxati.
+ *
+ * Tugmaga narx yozilmaydi: 2026-12-20 dan «3 oyga olish — 159 900 so'm»
+ * tugmasi bilan Google'dan kelganlarning botga o'tishi 78% dan 27% ga
+ * tushgan. Narx tugma ustidagi gapda va jadvalda turadi.
  */
 export async function PremiumPage({ locale }: { locale: string }) {
   const t = await getTranslations({ locale, namespace: "premiumPage" });
@@ -82,7 +86,6 @@ export async function PremiumPage({ locale }: { locale: string }) {
       }))}
       primaryHref={botDeepLink({ page: "premium", placement: "hero", product })}
       ctaProduct={product}
-      ctaValues={{ months: entry.months, price: formatUzs(entry.priceUzs, locale) }}
     />
   );
 }

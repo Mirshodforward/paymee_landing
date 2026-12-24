@@ -11,6 +11,8 @@ import { getSiteUrl } from "@/lib/site";
  * to‘xtatadi — shuning uchun qo‘lda boshqariladi.
  */
 const LANDING_LAST_MODIFIED = new Date("2026-08-07");
+/** /premium: sarlavha, birinchi gap va tugmalar shu kuni yangilandi. */
+const PREMIUM_LAST_MODIFIED = new Date("2026-12-24");
 
 export default function sitemap(): MetadataRoute.Sitemap {
   // URL muzlatish: mavjud maqola yo'qolsa yoki birlashtirilsa, build shu yerda yiqiladi.
@@ -33,7 +35,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     });
     out.push({
       url: `${base}/${locale}/premium`,
-      lastModified: LANDING_LAST_MODIFIED,
+      lastModified: PREMIUM_LAST_MODIFIED,
       changeFrequency: "weekly",
       priority: 0.95,
     });
