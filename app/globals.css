@@ -1912,6 +1912,11 @@ html:not(.v2-js) .v2 .rv {
 .v2 .prose-v2 > p:first-child {
   margin-top: 0;
 }
+/* Ketma-ket xatboshilar bir-biriga yopishib qolmasin (oldin oraliq 0 edi). */
+.v2 .prose-v2 > p + p,
+.v2 .prose-v2 > ul + p {
+  margin-top: 0.85em;
+}
 .v2 .prose-v2 a {
   color: var(--fuch);
   font-weight: 600;

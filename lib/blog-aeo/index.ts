@@ -310,6 +310,8 @@ import { post as p292 } from "./posts/292-roblox-redeem-kod-telefonda-kiritish";
 import { post as p293 } from "./posts/293-xorijiy-raqam-sotib-olish-esim";
 import { post as p294 } from "./posts/294-nft-ijara-click-payme-orqali-tolash";
 import { post as p295 } from "./posts/295-yangi-yilga-telegram-premium-sovga";
+import { post as p296 } from "./posts/296-telegram-premium-3-oylik-yoki-6-oylik";
+import { post as p297 } from "./posts/297-rossiyadan-telegram-premium-sbp";
 // Gift marketlar nomidan yozadigan soxta akkauntlar (Telegram ogohlantirishi)
 
 /** Barcha AEO-optimized maqolalar (sana bo‘yicha yangidan eskiga). */
@@ -528,6 +530,8 @@ export const aeoPosts: RegisteredPost[] = [
   p293,
   p294,
   p295,
+  p296,
+  p297,
 ].sort((a, b) => (a.datePublished < b.datePublished ? 1 : a.datePublished > b.datePublished ? -1 : 0));
 
 const bySlug = new Map(aeoPosts.map((p) => [p.slug, p]));

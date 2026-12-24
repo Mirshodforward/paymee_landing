@@ -95,7 +95,7 @@ function UzBody() {
         <li><b>Kanal yuritadigan yoki katta fayl yuboradigan do‘stga:</b> 6 oylik. Farqi {sum(P6 - P3, "uz")}.</li>
         <li><b>Eng yaqin odamingizga:</b> 12 oylik. U keyingi Yangi yilgacha yetadi.</li>
       </ul>
-      <p>Sovg‘a uchun 1 oylik muddat yo‘q. Telegram’ning o‘zi ham Premium’ni <a href={TG_PREMIUM_FAQ} target="_blank" rel="noopener noreferrer">faqat 3, 6 yoki 12 oyga</a> sovg‘a qilishga ruxsat beradi.</p>
+      <p>Sovg‘a uchun 1 oylik muddat yo‘q. Telegram’ning o‘zi ham Premium’ni <a href={TG_PREMIUM_FAQ} target="_blank" rel="noopener noreferrer">faqat 3, 6 yoki 12 oyga</a> sovg‘a qilishga ruxsat beradi. 3 va 6 oylik orasida ikkilansangiz, <Link href="/blog/telegram-premium-3-oylik-yoki-6-oylik">ikkalasining hisobi</Link>ni ko‘ring.</p>
 
       <h2 id="yarim-tun">Sovg‘a 1-yanvar soat 00:00 da borishi uchun nima qilaman?</h2>
       <p>StarsPaymee do‘konida «Rejalashtirilgan sovg‘a» bo‘limi bor. Pulni hozir to‘laysiz, sovg‘a esa siz qo‘ygan daqiqada o‘zi ketadi. Yarim tunda telefon poylab o‘tirmaysiz.</p>
@@ -180,7 +180,7 @@ function UzBody() {
       <p>Tabrik sizning akkauntingizdan emas, do‘konning xizmat akkauntidan keladi. U «Sizga sovg‘a keldi» degan qator bilan boshlanadi, oxirida @username’ingiz turgani uchun kimdanligi bilinadi. «Anonim yuborish»ni belgilasangiz, tabrik yuborilmaydi va kim sovg‘a qilgani sir qoladi. Do‘stingiz notanishlardan xabar olishni yopgan bo‘lsa, tabrik bormasligi mumkin, lekin Premium baribir yetadi.</p>
 
       <h2 id="oxirgi-kun">31-dekabrda ulguramanmi?</h2>
-      <p>Ha, lekin uchinchi buyurtma ham Toshkent vaqti bilan 23:45 gacha ochilishi kerak, shuning uchun 23:00 dan kechikmay boshlang. Do‘kon rejani kamida 15 daqiqa oldin qabul qiladi. Undan keyin Premium’ni oddiy yo‘l bilan yuboring: to‘lovdan keyin u odatda 5 soniyadan 2 daqiqagacha yetadi.</p>
+      <p>Ha, lekin uchinchi buyurtma ham Toshkent vaqti bilan 23:45 gacha ochilishi kerak, shuning uchun 23:00 dan kechikmay boshlang. Do‘kon rejani kamida 15 daqiqa oldin qabul qiladi. Undan keyin Premium’ni oddiy yo‘l bilan yuboring: to‘lovdan keyin u odatda 5 soniyadan 2 daqiqagacha bo‘lgan vaqtda yetib boradi.</p>
       <p>Lekin oxirgi soatga qoldirmang. 24-dekabrda yangi sovg‘a chiqib, Telegram haddan tashqari band bo‘lgan va Stars bilan Premium <a href={DELAY_POST} target="_blank" rel="noopener noreferrer">5–10 daqiqa kechikib</a> tushgan edi. Bayram kechasi ham shunday bo‘lishi mumkin.</p>
 
       <h2 id="bekor">Fikrimdan qaytsam, pul qaytadimi?</h2>
@@ -252,7 +252,7 @@ function RuBody() {
         <li><b>Тому, кто ведёт канал или пересылает большие файлы:</b> 6 месяцев. Разница — {sum(P6 - P3, "ru")}.</li>
         <li><b>Самому близкому человеку:</b> 12 месяцев. Хватит до следующего Нового года.</li>
       </ul>
-      <p>Подарить Premium на 1 месяц нельзя. Сам Telegram тоже разрешает дарить подписку <a href={TG_PREMIUM_FAQ} target="_blank" rel="noopener noreferrer">только на 3, 6 или 12 месяцев</a>.</p>
+      <p>Подарить Premium на 1 месяц нельзя. Сам Telegram тоже разрешает дарить подписку <a href={TG_PREMIUM_FAQ} target="_blank" rel="noopener noreferrer">только на 3, 6 или 12 месяцев</a>. Не можете выбрать между 3 и 6 месяцами? Посмотрите <Link href="/blog/telegram-premium-3-oylik-yoki-6-oylik">сравнение этих двух сроков</Link>.</p>
 
       <h2 id="yarim-tun">Как сделать, чтобы подарок пришёл 1 января в 00:00?</h2>
       <p>В магазине StarsPaymee есть раздел «Отложенный подарок». Вы платите сейчас, а подарок уходит сам в назначенную минуту. Караулить полночь с телефоном не придётся.</p>
@@ -409,7 +409,7 @@ function EnBody() {
         <li><b>Someone who runs a channel or sends large files:</b> 6 months. It costs {sum(P6 - P3, "en")} more.</li>
         <li><b>The person closest to you:</b> 12 months. It lasts until next New Year.</li>
       </ul>
-      <p>There is no 1-month gift. Telegram itself also offers gifted Premium <a href={TG_PREMIUM_FAQ} target="_blank" rel="noopener noreferrer">for 3, 6 or 12 months only</a>.</p>
+      <p>There is no 1-month gift. Telegram itself also offers gifted Premium <a href={TG_PREMIUM_FAQ} target="_blank" rel="noopener noreferrer">for 3, 6 or 12 months only</a>. If you cannot decide between 3 and 6 months, see <Link href="/blog/telegram-premium-3-oylik-yoki-6-oylik">how the two plans compare</Link>.</p>
 
       <h2 id="yarim-tun">How do I make the gift arrive on 1 January at 00:00?</h2>
       <p>The StarsPaymee store has a “Scheduled gift” section. You pay now, and the gift leaves on its own at the minute you set. You do not have to wait up with your phone.</p>

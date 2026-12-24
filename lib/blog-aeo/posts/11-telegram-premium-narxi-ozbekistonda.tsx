@@ -146,6 +146,9 @@ function UzBody() {
           <b>Doimiy foydalansangiz</b> — 12 oylik eng tejamkor.
         </li>
         <li>
+          <b>3 va 6 oylik orasida ikkilansangiz</b> — <Link href="/blog/telegram-premium-3-oylik-yoki-6-oylik">ikkalasining farqi va hisobi</Link>.
+        </li>
+        <li>
           <b>Sovg‘a qilmoqchi bo‘lsangiz</b> — username oqimi ideal: akkaunt ma’lumoti kerak emas.
         </li>
       </KeyFacts>
@@ -258,6 +261,9 @@ function RuBody() {
           <b>Пользуетесь постоянно</b> — 12 месяцев выгоднее всего.
         </li>
         <li>
+          <b>Выбираете между 3 и 6 месяцами</b> — <Link href="/blog/telegram-premium-3-oylik-yoki-6-oylik">разница и расчёт</Link>.
+        </li>
+        <li>
           <b>Дарите</b> — идеален сценарий по username: данные аккаунта не нужны.
         </li>
       </KeyFacts>
@@ -366,6 +372,9 @@ function EnBody() {
         </li>
         <li>
           <b>Using it permanently</b> — 12 months is the best value.
+        </li>
+        <li>
+          <b>Choosing between 3 and 6 months</b> — <Link href="/blog/telegram-premium-3-oylik-yoki-6-oylik">the difference, worked out</Link>.
         </li>
         <li>
           <b>Buying a gift</b> — the username flow is ideal: no account details needed.

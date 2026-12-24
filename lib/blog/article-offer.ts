@@ -22,6 +22,8 @@ export function articleContext(
 
 function defaultProduct(category: BlogCategory, slug: string): DeepLinkProduct {
   if (category === "Xavfsizlik") return { kind: "open" };
+  // Maqola 6 oylikni maslahat beradi, tugma ham o‘shani ochsin.
+  if (slug === "telegram-premium-3-oylik-yoki-6-oylik") return { kind: "premium", months: 6 };
   if (category === "Premium") return { kind: "premium", months: PREMIUM_PLANS[0].months };
   if (category === "Stars") {
     const amount = slug.includes("1000-stars") ? 1000
