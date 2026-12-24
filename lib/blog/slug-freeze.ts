@@ -24,11 +24,12 @@ import { blogRedirects, redirectedBlogSlugs } from "@/lib/blog/redirects";
 export const FREEZE_UNTIL = "2026-11-20";
 
 /**
- * Bugungi holat: 113 ta redirect. Yangi birlashtirish = ongli ravishda shu sonni oshirish.
+ * Bugungi holat: 120 ta redirect. Yangi birlashtirish = ongli ravishda shu sonni oshirish.
+ * 2026-12-24: +7 — 20–22-dekabrdagi tor maqolalar asosiylariga qo‘shildi.
  * 2026-12-19: +5 — 404 qaytargan Premium, Gifts va Mini App manzillari.
  * 2026-10-20: +4 — 404/500 qaytargan eski Stars URL'lari (redirects.ts oxiri).
  */
-export const FROZEN_REDIRECT_COUNT = 113;
+export const FROZEN_REDIRECT_COUNT = 120;
 
 /** 2026-09-21 dagi barcha jonli blog slug'lari (101). */
 export const FROZEN_BLOG_SLUGS: readonly string[] = [

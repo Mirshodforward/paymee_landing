@@ -140,7 +140,7 @@ function UzBody() {
       <p>U to‘lov sahifasining tepasida # belgisi bilan turadi. Sahifani yopib qo‘ygan bo‘lsangiz, do‘kon menyusidan «Buyurtmalar»ni oching: gift ijarasi u yerda boshqa xaridlaringiz bilan birga ko‘rinadi. Eng qulayi, to‘lashdan oldin sahifani skrinshot qilib qo‘ying. Unda raqam ham, summa ham bo‘ladi.</p>
       <h2 id="uzaytirish">Muddat tugayapti: ijarani uzaytirsa bo‘ladimi?</h2>
       <p>Ha. Muddat tugashiga oz qolganda bot eslatadi. Ijara sahifasida «Tarix»ni oching, giftni toping, «Uzaytirish»ni bosing va qo‘shimcha kunlar uchun to‘lang. Gift profilingizda turaveradi, faqat tugash vaqti suriladi.</p>
-      <p>Kartangizdan pul o‘z-o‘zidan yechilmaydi. Hech narsa qilmasangiz, ijara vaqtida tugaydi. Uzaytirish ba’zan vaqtincha yopiq bo‘lishi mumkin, shuning uchun uni oxirgi soatga qoldirmang. Bayram uchun necha kun olish kerakligini <Link href="/blog/tugilgan-kunga-nft-ijara-muddati">tug‘ilgan kunga NFT ijara</Link> maqolasida hisoblab berganmiz.</p>
+      <p>Kartangizdan pul o‘z-o‘zidan yechilmaydi. Hech narsa qilmasangiz, ijara vaqtida tugaydi. Uzaytirish ba’zan vaqtincha yopiq bo‘lishi mumkin, shuning uchun uni oxirgi soatga qoldirmang. Bayram uchun necha kun olish kerakligini <Link href="/blog/telegram-nft-sovga-ijarasi#tugilgan-kun">tug‘ilgan kunga NFT ijara</Link> maqolasida hisoblab berganmiz.</p>
       <Sources
         label={"Manbalar"}
         items={[
@@ -284,7 +284,7 @@ function RuBody() {
       <p>Он указан вверху страницы оплаты со знаком #. Если вы её закрыли, откройте в меню магазина «Заказы»: аренда подарка видна там вместе с другими покупками. Удобнее всего сделать скриншот до оплаты: на нём будут и номер, и сумма.</p>
       <h2 id="uzaytirish">Срок заканчивается: можно ли продлить аренду</h2>
       <p>Да. Незадолго до конца срока бот пришлёт напоминание. На странице аренды нажмите «История», найдите подарок, выберите «Продлить» и оплатите дополнительные дни. Подарок останется в профиле, сдвинется только дата окончания.</p>
-      <p>Деньги с карты сами не списываются. Если ничего не делать, аренда закончится в срок. Иногда продление временно недоступно, поэтому не откладывайте его на последний час. Сколько дней брать к празднику, мы посчитали в статье <Link href="/blog/tugilgan-kunga-nft-ijara-muddati">аренда NFT на день рождения</Link>.</p>
+      <p>Деньги с карты сами не списываются. Если ничего не делать, аренда закончится в срок. Иногда продление временно недоступно, поэтому не откладывайте его на последний час. Сколько дней брать к празднику, мы посчитали в статье <Link href="/blog/telegram-nft-sovga-ijarasi#tugilgan-kun">аренда NFT на день рождения</Link>.</p>
       <Sources
         label={"Источники"}
         items={[
@@ -428,7 +428,7 @@ function EnBody() {
       <p>It is at the top of the payment page, after the # sign. If you closed the page, open “Orders” in the store menu, where the rental is listed with your other purchases. The easiest way is to take a screenshot before you pay, because it shows both the number and the amount.</p>
       <h2 id="uzaytirish">Time is running out: can you extend the rental?</h2>
       <p>Yes. The bot reminds you shortly before the term ends. On the rental page, open “History”, find the gift, tap “Extend” and pay for the extra days. The gift stays on your profile, and only the end date moves.</p>
-      <p>Your card is never charged automatically. If you do nothing, the rental ends on time. Extending is sometimes unavailable for a while, so do not leave it to the last hour. For how many days to book for a party, see <Link href="/blog/tugilgan-kunga-nft-ijara-muddati">renting an NFT for a birthday</Link>.</p>
+      <p>Your card is never charged automatically. If you do nothing, the rental ends on time. Extending is sometimes unavailable for a while, so do not leave it to the last hour. For how many days to book for a party, see <Link href="/blog/telegram-nft-sovga-ijarasi#tugilgan-kun">renting an NFT for a birthday</Link>.</p>
       <Sources
         label={"Sources"}
         items={[

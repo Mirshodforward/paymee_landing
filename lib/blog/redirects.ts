@@ -807,6 +807,56 @@ export const blogRedirects: BlogRedirect[] = [
     merged: "2026-10-20",
     reason: "Eski URL (ʻ belgili) 500 qaytarardi — Stars nima ekani shu maqolada.",
   },
+  // 2026-12-24: 20–22-dekabrda chiqqan 7 ta tor maqola (tashrif bo‘lmagan). Foydali qismi asosiy maqolaga ko‘chdi.
+  {
+    from: "steam-balans-yetmayapti-qancha-dollar-kerak",
+    to: "uzcard-humo-steam-balans-toldirish",
+    merged: "2026-12-24",
+    reason:
+      "Yetishmayotgan dollarni hisoblash UzCard bilan to‘ldirish maqolasining «O‘yinga qancha dollar yetmayapti?» bo‘limiga ko‘chdi, so‘mdagi narxi bilan.",
+  },
+  {
+    from: "tugilgan-kunga-nft-ijara-muddati",
+    to: "telegram-nft-sovga-ijarasi",
+    merged: "2026-12-24",
+    reason:
+      "Bayram uchun necha kun olish ijara maqolasining «Tug‘ilgan kunga necha kunga olish kerak?» bo‘limida.",
+  },
+  {
+    from: "codm-80-420-cp-narxi-somda",
+    to: "call-of-duty-mobile-cp-sotib-olish",
+    merged: "2026-12-24",
+    reason:
+      "Sarlavha narx so‘rardi, matnda narx yo‘q edi. 80 va 420 CP uchun paket tanlash asosiy CODM maqolasida.",
+  },
+  {
+    from: "standoff-2-avtomatik-donat-gold-muddati",
+    to: "standoff-2-gold-sotib-olish",
+    merged: "2026-12-24",
+    reason:
+      "Faqat «1 daqiqa» haqida edi, do‘konda esa yetkazish 5 daqiqagacha. To‘g‘ri vaqt va u qachondan sanalishi asosiy Gold maqolasida.",
+  },
+  {
+    from: "free-fire-100-10-olmos-nima",
+    to: "free-fire-olmos-narxi-110-341-572",
+    merged: "2026-12-24",
+    reason:
+      "«100+10 nima» savoli paketlarni solishtirish maqolasida alohida bo‘lim bo‘ldi.",
+  },
+  {
+    from: "pubg-uc-click-uzum-bank-orqali",
+    to: "pubg-mobile-uc-sotib-olish",
+    merged: "2026-12-24",
+    reason:
+      "Click va Uzum orqali to‘lash UC xaridining bir qadami. To‘lov haqi jadvali asosiy PUBG maqolasida.",
+  },
+  {
+    from: "bigo-gift-uchun-qancha-olmos-yetishmayapti",
+    to: "bigo-live-olmos-sotib-olish",
+    merged: "2026-12-24",
+    reason:
+      "Butun maqola bitta ayirish misoli edi. Hisob qoidasi va jadvali asosiy Bigo maqolasida.",
+  },
 ];
 
 /** Yo‘naltirilgan (endi ko‘rsatilmaydigan) slug’lar — tez tekshirish uchun. */

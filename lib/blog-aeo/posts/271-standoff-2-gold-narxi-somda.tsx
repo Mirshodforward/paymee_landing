@@ -117,7 +117,7 @@ function UzBody() {
         <Step title={"ID’ni ko‘chiring"}>Standoff 2 har bir akkauntga avtomatik ravishda noyob raqamli ID beradi va akkauntni shu raqam orqali taniydi (<a href={"https://standoff2.com/en/privacy-policy.html"} target="_blank" rel="noopener noreferrer">Axlebolt maxfiylik siyosati</a>). Uni o‘yindan ko‘chirib oling.</Step>
         <Step title={"Botni oching"}>@StarsPaymee_bot’da o‘yinlar bo‘limidan Standoff 2 ni tanlang.</Step>
         <Step title={"ID va paketni kiriting"}>ID’ni o‘yindagi bilan solishtirib, kerakli paketni tanlang.</Step>
-        <Step title={"To‘lang"}>tasdiqlash oynasidagi jami summani to‘laysiz. To‘lov tasdiqlangach, Gold odatda taxminan bir daqiqada o‘yin balansiga avtomatik tushadi.</Step>
+        <Step title={"To‘lang"}>tasdiqlash oynasidagi jami summani to‘laysiz. To‘lov tasdiqlangach, Gold odatda 5 daqiqa ichida o‘yin balansiga avtomatik tushadi.</Step>
       </Steps>
       <p>Gold uchun faqat o‘yinchi ID kerak. Parol, SMS kod yoki akkauntga kirish ma’lumoti so‘ralmaydi.</p>
       <p>Narxni hozir bilmoqchi bo‘lsangiz: <a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">Gold paketlari va so‘mdagi narxlarni ko‘rish</a>.</p>
@@ -159,7 +159,7 @@ const faqUz = [
   { question: "Click yoki Payme orqali to‘lasam qimmatroq bo‘ladimi?", answer: "StarsPaymee Mini App to‘lov oynasida bu usullarda usul haqi bor va u alohida qatorda ko‘rinadi. QR code bilan to‘lash (UzCard yoki HUMO) va balansdan to‘lash haqsiz." },
   { question: "Gold sotib olish uchun parol yoki SMS kod kerakmi?", answer: "Yo‘q, faqat o‘yinchi ID kerak. Kimdir parol, SMS kod yoki akkauntga kirishni so‘rasa, u bilan muloqotni to‘xtating." },
   { question: "Do‘stimga Gold sovg‘a qilsam bo‘ladimi?", answer: "Ha, buyurtmada do‘stingizning o‘yinchi ID’sini kiritasiz. ID’ni u bilan qayta tekshiring: xato kiritilsa, Gold begona akkauntga tushishi mumkin." },
-  { question: "To‘laganimdan keyin Gold qancha vaqtda tushadi?", answer: "To‘lov tasdiqlangach, odatda taxminan bir daqiqada. Kechiksa, qayta to‘lamang — buyurtma raqami bilan @StarsPaymeeSupport’ga yozing." },
+  { question: "To‘laganimdan keyin Gold qancha vaqtda tushadi?", answer: "To‘lov tasdiqlangach, odatda 5 daqiqa ichida. Kechiksa, qayta to‘lamang — buyurtma raqami bilan @StarsPaymeeSupport’ga yozing." },
   { question: "StarsPaymee Standoff 2 ning rasmiy do‘konimi?", answer: "Yo‘q, StarsPaymee — mustaqil xizmat va Axlebolt bilan hamkorlik qilaman demaydi. O‘yin qoidalari bo‘yicha savollarni standoff2.com saytida tekshiring." },
 ];
 
@@ -266,7 +266,7 @@ function RuBody() {
         <Step title={"Скопируйте ID"}>Standoff 2 автоматически присваивает каждому аккаунту уникальный числовой ID и по нему определяет аккаунт (<a href={"https://standoff2.com/en/privacy-policy.html"} target="_blank" rel="noopener noreferrer">политика конфиденциальности Axlebolt</a>). Скопируйте его из игры.</Step>
         <Step title={"Откройте бота"}>в @StarsPaymee_bot выберите Standoff 2 в разделе игр.</Step>
         <Step title={"Укажите ID и пакет"}>сверьте ID с тем, что в игре, и выберите нужный пакет.</Step>
-        <Step title={"Оплатите"}>переведите итоговую сумму из окна подтверждения. После подтверждения оплаты Gold автоматически поступает на игровой баланс, обычно примерно за минуту.</Step>
+        <Step title={"Оплатите"}>переведите итоговую сумму из окна подтверждения. После подтверждения оплаты Gold автоматически поступает на игровой баланс, обычно в течение 5 минут.</Step>
       </Steps>
       <p>Для покупки Gold нужен только ID игрока. Пароль, SMS-код и доступ к аккаунту не запрашиваются.</p>
       <p>Хотите узнать цену сейчас: <a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">посмотреть пакеты Gold и цены в сумах</a>.</p>
@@ -308,7 +308,7 @@ const faqRu = [
   { question: "Через Click или Payme выйдет дороже?", answer: "В окне оплаты Mini App StarsPaymee у этих способов есть комиссия, она видна отдельной строкой. Оплата по QR-коду (UzCard или HUMO) и с баланса бота — без комиссии." },
   { question: "Нужен ли пароль или SMS-код, чтобы купить Gold?", answer: "Нет, достаточно ID игрока. Если кто-то просит пароль, SMS-код или доступ к аккаунту, прекратите общение." },
   { question: "Можно ли подарить Gold другу?", answer: "Да, для этого укажите в заказе ID игрока вашего друга. Перепроверьте номер вместе с ним: при ошибке Gold может попасть на чужой аккаунт." },
-  { question: "Через сколько придёт Gold после оплаты?", answer: "Обычно примерно через минуту после подтверждения оплаты. Если задерживается, не платите повторно — напишите в @StarsPaymeeSupport с номером заказа." },
+  { question: "Через сколько придёт Gold после оплаты?", answer: "Обычно минут через пять после подтверждения оплаты. Если задерживается, не платите повторно — напишите в @StarsPaymeeSupport с номером заказа." },
   { question: "StarsPaymee — это официальный магазин Standoff 2?", answer: "Нет, это независимый сервис, который не заявляет о партнёрстве с Axlebolt. Вопросы о правилах игры уточняйте на сайте standoff2.com." },
 ];
 
@@ -415,7 +415,7 @@ function EnBody() {
         <Step title={"Copy your ID"}>Standoff 2 automatically gives every account a unique numeric ID and uses it to identify that account (<a href={"https://standoff2.com/en/privacy-policy.html"} target="_blank" rel="noopener noreferrer">Axlebolt privacy policy</a>). Copy it from the game.</Step>
         <Step title={"Open the bot"}>go to the games section in @StarsPaymee_bot and choose Standoff 2.</Step>
         <Step title={"Enter your ID and pick a package"}>check the ID against the one in the game, then select the package you need.</Step>
-        <Step title={"Pay"}>pay the total on the confirmation screen. Once payment is confirmed, Gold usually reaches your in-game balance automatically in about a minute.</Step>
+        <Step title={"Pay"}>pay the total on the confirmation screen. Once payment is confirmed, Gold usually reaches your in-game balance automatically within 5 minutes.</Step>
       </Steps>
       <p>All you need to buy Gold is a player ID. You won’t be asked for a password, SMS code or account login.</p>
       <p>To check today’s price: <a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">View Gold packages and prices in so’m</a>.</p>
@@ -457,7 +457,7 @@ const faqEn = [
   { question: "Will it cost more if I pay with Click or Payme?", answer: "In the StarsPaymee Mini App payment window, these methods carry a fee, shown on a separate line. Paying with a QR code (UzCard or HUMO) or from your balance has no fee." },
   { question: "Do I need a password or SMS code to buy Gold?", answer: "No, only a player ID. If anyone asks for your password, an SMS code or access to your account, stop talking to them." },
   { question: "Can I buy Gold as a gift for a friend?", answer: "Yes, just enter your friend’s player ID in the order. Double-check it with them first: if it’s wrong, the Gold could go to a stranger’s account." },
-  { question: "How long does Gold take to arrive after I pay?", answer: "Usually about a minute after the payment is confirmed. If it’s late, don’t pay again; message @StarsPaymeeSupport with your order number." },
+  { question: "How long does Gold take to arrive after I pay?", answer: "Usually within 5 minutes after the payment is confirmed. If it’s late, don’t pay again; message @StarsPaymeeSupport with your order number." },
   { question: "Is StarsPaymee the official Standoff 2 store?", answer: "No, StarsPaymee is an independent service and doesn’t claim any partnership with Axlebolt. For questions about the game’s rules, check standoff2.com." },
 ];
 
@@ -466,7 +466,7 @@ export const post: AeoPost = {
   category: "O‘yinlar",
   type: "howto",
   datePublished: "2026-12-11",
-  dateModified: "2026-12-11",
+  dateModified: "2026-12-24",
   keywords: ["standoff 2 gold narxi","100 gold necha som","500 gold necha som","1000 gold necha som","standoff 2 gold somda","standoff 2 gold sotib olish","standof 2 golda narxi","1000 голды в сумах","стандофф 2 голда цена","сколько стоит 100 голды","голда стандофф 2 купить узбекистан"],
   howToSteps: [
     { name: "Ro‘yxatni oching", text: "botdagi Standoff 2 bo‘limida paketlar va narxlarni ko‘ring." },

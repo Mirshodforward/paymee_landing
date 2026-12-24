@@ -301,22 +301,8 @@ import { post as p280 } from "./posts/280-pubg-325-uc-yoki-660-uc";
 import { post as p281 } from "./posts/281-bigo-live-efirda-birinchi-sovga-yuborish";
 // 2026-12-20 (Avtoblogyoz): Mobile Legends ID qayerda? 2 ta maydonga nima yozaman?
 import { post as p282 } from "./posts/282-mobile-legends-id-qayerda-server-id";
-// 2026-12-20 (Avtoblogyoz): Steam balans yetmayapti — $12 qo‘shsam yetadimi?
-import { post as p283 } from "./posts/283-steam-balans-yetmayapti-qancha-dollar-kerak";
-// 2026-12-21 (Avtoblogyoz): Tug‘ilgan kunga NFT ijara uchun 1 kun yetadimi?
-import { post as p284 } from "./posts/284-tugilgan-kunga-nft-ijara-muddati";
 // 2026-12-21 (Avtoblogyoz): eSIM nima va plastik SIM kartasiz internet qanday ishlaydi?
 import { post as p285 } from "./posts/285-esim-nima-qanday-ishlaydi";
-// 2026-12-21 (Avtoblogyoz): Call of Duty: Mobile’da 80 CP necha so‘m? 420 CP-chi?
-import { post as p286 } from "./posts/286-codm-80-420-cp-narxi-somda";
-// 2026-12-22 (Avtoblogyoz): Standoff 2 avtomatik donat — 1 daqiqa qachondan sanaladi?
-import { post as p287 } from "./posts/287-standoff-2-avtomatik-donat-gold-muddati";
-// 2026-12-22 (Avtoblogyoz): Free Fire’da «100+10 almaz nima»? Jami 110 olmosmi?
-import { post as p288 } from "./posts/288-free-fire-100-10-olmos-nima";
-// 2026-12-22 (Avtoblogyoz): PUBG UC Click orqali qanday olinadi? 5 qadam
-import { post as p289 } from "./posts/289-pubg-uc-click-uzum-bank-orqali";
-// 2026-12-22 (Avtoblogyoz): BIGO LIVE sovg‘asi qancha olmos turadi? 500 olmos misoli
-import { post as p290 } from "./posts/290-bigo-gift-uchun-qancha-olmos-yetishmayapti";
 // 2026-12-23 (Avtoblogyoz): UzCard bilan Steam balansini $5 ga qanday to‘ldiraman?
 import { post as p291 } from "./posts/291-uzcard-humo-steam-balans-toldirish";
 // 2026-12-24 (qo‘lda yozilgan): Roblox kodi, xorijiy raqam (eSIM), NFT gift ijarasi to‘lovi
@@ -535,14 +521,7 @@ export const aeoPosts: RegisteredPost[] = [
   legacy(280, p280),
   legacy(281, p281),
   p282,
-  p283,
-  p284,
   p285,
-  p286,
-  p287,
-  p288,
-  p289,
-  p290,
   p291,
   p292,
   p293,

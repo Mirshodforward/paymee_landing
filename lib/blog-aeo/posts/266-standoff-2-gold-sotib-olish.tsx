@@ -36,7 +36,7 @@ function UzBody() {
           { href: "#gold-xaridida-qaysi-sorovlar-aldov", label: "Gold xaridida qaysi so‘rovlar aldov belgisi?" },
         ]}
       />
-      <p>@StarsPaymee_bot’da buyurtma avtomatik bajariladi: to‘lov tasdiqlangach, Gold odatda taxminan bir daqiqada o‘yin balansiga tushadi. To‘lashdan oldin to‘g‘ri profilga kirganingizni va hozirgi balansni tekshiring, keyin uni tanlagan paketingiz bilan solishtiring. Gold kechiksa, buyurtma raqami kerak bo‘ladi, shuning uchun uni saqlab qo‘ying.</p>
+      <p>@StarsPaymee_bot’da buyurtma avtomatik bajariladi: to‘lov tasdiqlangach, Gold odatda 5 daqiqa ichida o‘yin balansiga tushadi. To‘lashdan oldin to‘g‘ri profilga kirganingizni va hozirgi balansni tekshiring, keyin uni tanlagan paketingiz bilan solishtiring. Gold kechiksa, buyurtma raqami kerak bo‘ladi, shuning uchun uni saqlab qo‘ying.</p>
       <h2 id="standoff-2-gold-sotib-olish">Standoff 2 Gold sotib olish uchun telefonda nimadan boshlash kerak?</h2>
       <p>Botni ochishdan oldin telefonda uchta ishni bajaring. Ular ikki-uch daqiqa oladi, lekin keyingi xatolarning ko‘pini oldini oladi.</p>
       <ul>
@@ -78,7 +78,7 @@ function UzBody() {
         <Step title={"Buyurtmani tekshiring"}>ID, paket hajmi va summani yana bir bor ko‘zdan kechiring.</Step>
         <Step title={"So‘mda to‘lang"}>to‘lov oynasidagi usullardan birini tanlang.</Step>
         <Step title={"Buyurtma raqamini saqlang"}>skrinshot oling yoki yozib qo‘ying.</Step>
-        <Step title={"O‘yinda balansni tekshiring"}>taxminan bir daqiqadan keyin o‘yinni oching. Yangi balans birinchi bosqichda yozib qo‘ygan raqamingizdan paket hajmicha ko‘p bo‘lishi kerak.</Step>
+        <Step title={"O‘yinda balansni tekshiring"}>5 daqiqadan keyin o‘yinni oching. Yangi balans birinchi bosqichda yozib qo‘ygan raqamingizdan paket hajmicha ko‘p bo‘lishi kerak.</Step>
       </Steps>
       <p>Hisob tayyor bo‘lsa: <a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">Gold paketlari va so‘mdagi narxlarni ko‘rish</a>.</p>
       <p>Boshqa o‘yinlar hisobini to‘ldirishning umumiy tartibi <Link href="/blog/oyin-hisobini-toldirish">o‘yin hisobini to‘ldirish</Link> maqolasida bor.</p>
@@ -94,9 +94,9 @@ function UzBody() {
         ]}
       />
       <p>Yakuniy summa to‘lovdan oldin ko‘rsatiladi. Usul haqi bo‘lsa, u shu summada alohida qatorda turadi. Bir xil paket uchun usullar orasidagi farqni shu qatorga qarab solishtirasiz.</p>
-      <p>Telegram Stars bilan to‘lash yoki Stars’ni Gold’ga almashtirish bu maqolada tasdiqlanmagan. Gold uchun so‘mdagi usullardan foydalaning.</p>
+      <p>Do‘konda Gold’ni Telegram Stars bilan to‘lab bo‘lmaydi, Stars’ni Gold’ga almashtirish ham yo‘q. So‘mdagi usullardan birini tanlang.</p>
       <h2 id="gold-qachon-tushadi-va-kechiksa">Gold qachon tushadi va kechiksa nima qilish kerak?</h2>
-      <p>StarsPaymee’da to‘lov tasdiqlangach, Gold odatda taxminan bir daqiqada avtomatik ravishda o‘yin balansiga tushadi. Kechiksa, shu tartibda harakat qiling:</p>
+      <p>StarsPaymee’da to‘lov tasdiqlangach, Gold odatda 5 daqiqa ichida avtomatik ravishda o‘yin balansiga tushadi. Vaqt to‘lov tasdiqlangan paytdan sanaladi: bankning «pul yechildi» xabari undan oldinroq kelishi mumkin. Kechiksa, shu tartibda harakat qiling:</p>
       <Steps>
         <Step title={"Bir necha daqiqa kuting"}>keyin o‘yinni to‘liq yopib, qayta ochib ko‘ring.</Step>
         <Step title={"Akkauntni tekshiring"}>o‘yindagi ID buyurtmadagi ID bilan bir xilmi?</Step>
@@ -153,12 +153,12 @@ const faqUz = [
   { question: "Standoff 2 Gold’ni so‘mda qayerdan sotib olsa bo‘ladi?", answer: "@StarsPaymee_bot’dagi Standoff 2 bo‘limida o‘yinchi ID bo‘yicha so‘mda olish mumkin. Paketlar va yakuniy summa to‘lovdan oldin botda ko‘rsatiladi." },
   { question: "Gold olish uchun parol yoki SMS kod berish kerakmi?", answer: "Yo‘q, faqat o‘yinchi ID kerak. Parol, SMS kod yoki Google va Apple kirish ma’lumotini so‘ragan odamga hech narsa bermang." },
   { question: "100 yoki 500 Gold necha so‘m turadi?", answer: "Standoff 2 Gold’ning so‘mdagi narxi botda, paket tanlaganingizda ko‘rinadi. To‘lov usuli uchun haq bo‘lsa, u tasdiqlash oynasida alohida qatorda chiqadi." },
-  { question: "To‘lovdan keyin Gold qancha vaqtda tushadi?", answer: "To‘lov tasdiqlangach, Gold odatda taxminan bir daqiqada avtomatik tushadi. Balans o‘zgarmasa, o‘yinni yopib qayta ochib ko‘ring, keyin botda buyurtma holatini tekshiring." },
+  { question: "To‘lovdan keyin Gold qancha vaqtda tushadi?", answer: "To‘lov tasdiqlangach, Gold odatda 5 daqiqa ichida avtomatik tushadi. Balans o‘zgarmasa, o‘yinni yopib qayta ochib ko‘ring, keyin botda buyurtma holatini tekshiring." },
   { question: "ID’ni xato yozsam, Gold qaytariladimi?", answer: "Gold kiritilgan ID egasiga tushishi mumkin va uni qaytarishni va’da qilib bo‘lmaydi. Xatoni sezgan zahoti buyurtma raqami bilan @StarsPaymeeSupport’ga yozing." },
   { question: "Do‘stimga yoki ukamga Gold sovg‘a qilsam bo‘ladimi?", answer: "Ha, buyurtmaga uning o‘yinchi ID’sini yozasiz. Raqamni undan yozma ravishda so‘rang va to‘lashdan oldin u bilan yana bir bor solishtiring." },
   { question: "Xalqaro kartasiz, Click yoki Paynet bilan to‘lasa bo‘ladimi?", answer: "Ha, to‘lov so‘mda, xalqaro karta va VPN kerak emas. To‘lov oynasida odatda QR orqali UzCard/HUMO, Click, Payme, Uzum Bank, Paynet va bot balansi bo‘ladi. Standoff 2 buyurtmasida qaysilari chiqishini o‘sha oynada ko‘rasiz." },
   { question: "Gold tushmasa, qayta to‘lashim kerakmi?", answer: "Yo‘q, qayta to‘lov faqat pulni ikki marta yechadi. Bir necha daqiqa kuting, botda buyurtma holatini ko‘ring, keyin buyurtma raqami va chek bilan yordam xizmatiga yozing." },
-  { question: "Standoff 2 Gold’ni Telegram Stars bilan olsa bo‘ladimi?", answer: "Stars bilan to‘lash yoki Stars’ni Gold’ga almashtirish tasdiqlanmagan. Gold uchun so‘mdagi to‘lov usullaridan foydalaning." },
+  { question: "Standoff 2 Gold’ni Telegram Stars bilan olsa bo‘ladimi?", answer: "Yo‘q. Do‘konda Stars bilan to‘lash usuli yo‘q, Gold uchun so‘mda to‘laysiz." },
 ];
 
 /* ---------------- RU ---------------- */
@@ -183,7 +183,7 @@ function RuBody() {
           { href: "#gold-xaridida-qaysi-sorovlar-aldov", label: "Какие просьбы при покупке Gold — признак обмана?" },
         ]}
       />
-      <p>В @StarsPaymee_bot заказ выполняется автоматически. После подтверждения оплаты Gold обычно поступает на игровой баланс примерно за минуту. Перед оплатой проверьте, что в игре открыт нужный профиль, посмотрите текущий баланс и сравните его с выбранным пакетом. Если Gold задержится, понадобится номер заказа, так что сохраните его.</p>
+      <p>В @StarsPaymee_bot заказ выполняется автоматически. После подтверждения оплаты Gold обычно поступает на игровой баланс в течение 5 минут. Перед оплатой проверьте, что в игре открыт нужный профиль, посмотрите текущий баланс и сравните его с выбранным пакетом. Если Gold задержится, понадобится номер заказа, так что сохраните его.</p>
       <h2 id="standoff-2-gold-sotib-olish">С чего начать покупку Gold в Standoff 2 на телефоне?</h2>
       <p>Прежде чем открывать бота, сделайте на телефоне три вещи. Это займёт две-три минуты и убережёт от большинства ошибок.</p>
       <ul>
@@ -225,7 +225,7 @@ function RuBody() {
         <Step title={"Проверьте заказ"}>ещё раз посмотрите ID, объём пакета и сумму.</Step>
         <Step title={"Оплатите в сумах"}>выберите один из способов в окне оплаты.</Step>
         <Step title={"Сохраните номер заказа"}>сделайте скриншот или запишите его.</Step>
-        <Step title={"Проверьте баланс в игре"}>откройте игру примерно через минуту. Баланс должен вырасти по сравнению с записанным на первом шаге ровно на объём пакета.</Step>
+        <Step title={"Проверьте баланс в игре"}>откройте игру минут через пять. Баланс должен вырасти по сравнению с записанным на первом шаге ровно на объём пакета.</Step>
       </Steps>
       <p>Если расчёт готов: <a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">Посмотреть пакеты Gold и цены в сумах</a>.</p>
       <p>Общий порядок пополнения других игр описан в статье <Link href="/blog/oyin-hisobini-toldirish">о пополнении игрового счёта</Link>.</p>
@@ -241,9 +241,9 @@ function RuBody() {
         ]}
       />
       <p>Итоговая сумма видна до оплаты. Если за способ берётся комиссия, она стоит в этой сумме отдельной строкой. По этой строке удобно сравнивать способы оплаты для одного и того же пакета.</p>
-      <p>Оплата Telegram Stars и обмен Stars на Gold в этой статье не подтверждены. Для Gold пользуйтесь способами оплаты в сумах.</p>
+      <p>Оплатить Gold звёздами Telegram в магазине нельзя, обменять Stars на Gold тоже. Выберите один из способов оплаты в сумах.</p>
       <h2 id="gold-qachon-tushadi-va-kechiksa">Когда придёт Gold и что делать, если он задерживается?</h2>
-      <p>В StarsPaymee после подтверждения оплаты Gold обычно автоматически поступает на игровой баланс примерно за минуту. Если этого не произошло, действуйте по порядку:</p>
+      <p>В StarsPaymee после подтверждения оплаты Gold обычно автоматически поступает на игровой баланс в течение 5 минут. Время считайте с момента подтверждения оплаты: сообщение банка о списании может прийти раньше. Если Gold задерживается, действуйте по порядку:</p>
       <Steps>
         <Step title={"Подождите несколько минут"}>затем полностью закройте игру и откройте её снова.</Step>
         <Step title={"Проверьте аккаунт"}>совпадает ли ID в игре с ID в заказе?</Step>
@@ -300,12 +300,12 @@ const faqRu = [
   { question: "Где купить Gold Standoff 2 за сумы?", answer: "В разделе Standoff 2 в @StarsPaymee_bot — по ID игрока, с оплатой в сумах. Пакеты и итоговая сумма видны в боте до оплаты." },
   { question: "Нужно ли давать пароль или SMS-код, чтобы получить Gold?", answer: "Нет, нужен только ID игрока. Тем, кто просит пароль, SMS-код или данные для входа через Google и Apple, ничего не сообщайте." },
   { question: "Сколько сумов стоят 100 или 500 Gold?", answer: "Цену Gold Standoff 2 в сумах бот показывает при выборе пакета. Если за способ оплаты берётся комиссия, она выводится отдельной строкой в окне подтверждения." },
-  { question: "Через сколько после оплаты придёт Gold?", answer: "После подтверждения оплаты Gold обычно зачисляется автоматически примерно за минуту. Если баланс не изменился, перезапустите игру, а затем проверьте статус заказа в боте." },
+  { question: "Через сколько после оплаты придёт Gold?", answer: "После подтверждения оплаты Gold обычно зачисляется автоматически в течение 5 минут. Если баланс не изменился, перезапустите игру, а затем проверьте статус заказа в боте." },
   { question: "Если я ошибся в ID, Gold вернут?", answer: "Gold может уйти владельцу введённого ID, и вернуть его никто не обещает. Как только заметите ошибку, напишите в @StarsPaymeeSupport и укажите номер заказа." },
   { question: "Можно ли подарить Gold другу или младшему брату?", answer: "Да, для этого укажите в заказе его ID игрока. Попросите прислать номер в чат и перед оплатой ещё раз сверьте его с ним." },
   { question: "Можно ли заплатить без иностранной карты — через Click или Paynet?", answer: "Да, оплата в сумах, иностранная карта и VPN не нужны. Обычно в окне оплаты есть UzCard/HUMO по QR-коду, Click, Payme, Uzum Bank, Paynet и баланс бота. Какие способы доступны для заказа Standoff 2, видно в этом же окне." },
   { question: "Gold не пришёл — нужно заплатить ещё раз?", answer: "Нет, повторная оплата только спишет деньги дважды. Подождите несколько минут, проверьте статус заказа в боте, а потом напишите в поддержку и приложите номер заказа и чек." },
-  { question: "Можно ли купить Gold Standoff 2 за Telegram Stars?", answer: "Оплата Stars и обмен Stars на Gold не подтверждены. Для покупки Gold используйте способы оплаты в сумах." },
+  { question: "Можно ли купить Gold Standoff 2 за Telegram Stars?", answer: "Нет. Оплаты звёздами в магазине нет, за Gold вы платите в сумах." },
 ];
 
 /* ---------------- EN ---------------- */
@@ -330,7 +330,7 @@ function EnBody() {
           { href: "#gold-xaridida-qaysi-sorovlar-aldov", label: "Which requests are signs of a scam when buying Gold?" },
         ]}
       />
-      <p>Orders in @StarsPaymee_bot are filled automatically. Once your payment is confirmed, Gold usually lands in your game balance in about a minute. Before you pay, check that you’re logged into the right profile and note your current balance so you can compare it with the package you picked afterwards. If the Gold is late, you’ll need the order number, so keep it somewhere safe.</p>
+      <p>Orders in @StarsPaymee_bot are filled automatically. Once your payment is confirmed, Gold usually lands in your game balance within 5 minutes. Before you pay, check that you’re logged into the right profile and note your current balance so you can compare it with the package you picked afterwards. If the Gold is late, you’ll need the order number, so keep it somewhere safe.</p>
       <h2 id="standoff-2-gold-sotib-olish">Buying Standoff 2 Gold on your phone: what should you do first?</h2>
       <p>Do three things on your phone before you open the bot. They take two or three minutes and prevent most of the mistakes people make later.</p>
       <ul>
@@ -372,7 +372,7 @@ function EnBody() {
         <Step title={"Review the order"}>look over the ID, package size and total one more time.</Step>
         <Step title={"Pay in soums"}>choose one of the methods in the payment window.</Step>
         <Step title={"Save the order number"}>take a screenshot or write it down.</Step>
-        <Step title={"Check your balance in the game"}>open the game after about a minute. Your new balance should be higher than the number you wrote down at the start by exactly the package size.</Step>
+        <Step title={"Check your balance in the game"}>open the game after about 5 minutes. Your new balance should be higher than the number you wrote down at the start by exactly the package size.</Step>
       </Steps>
       <p>If your numbers are ready: <a href={"https://t.me/StarsPaymee_bot"} target="_blank" rel="noopener noreferrer">Gold paketlari va so‘mdagi narxlarni ko‘rish</a>.</p>
       <p>The general steps for topping up other games are in the article on <Link href="/blog/oyin-hisobini-toldirish">topping up a game account</Link>.</p>
@@ -388,9 +388,9 @@ function EnBody() {
         ]}
       />
       <p>The final total is shown before you pay. If there’s a method fee, it sits on its own line in that total. That line is how you compare methods for the same package.</p>
-      <p>This article hasn’t confirmed that you can pay with Telegram Stars or exchange Stars for Gold. Use the soum payment methods for Gold.</p>
+      <p>You can’t pay for Gold with Telegram Stars in the store or exchange Stars for Gold. Choose one of the soum payment methods.</p>
       <h2 id="gold-qachon-tushadi-va-kechiksa">When does the Gold arrive, and what if it’s late?</h2>
-      <p>With StarsPaymee, Gold usually lands in your game balance automatically in about a minute once the payment is confirmed. If it’s late, work through these steps:</p>
+      <p>With StarsPaymee, Gold usually lands in your game balance automatically within 5 minutes once the payment is confirmed. Count from that confirmation, because the bank’s “money withdrawn” message can arrive earlier. If the Gold is late, work through these steps:</p>
       <Steps>
         <Step title={"Wait a few minutes"}>then fully close the game and reopen it.</Step>
         <Step title={"Check the account"}>does the ID in the game match the ID on the order?</Step>
@@ -447,12 +447,12 @@ const faqEn = [
   { question: "Where can I buy Standoff 2 Gold in soums?", answer: "In the Standoff 2 section of @StarsPaymee_bot, using your player ID. The bot shows the packages and the final total before you pay." },
   { question: "Do I need to give a password or SMS code to get Gold?", answer: "No, only your player ID. Don’t give anything to someone who asks for your password, an SMS code or your Google or Apple login." },
   { question: "How many soums does 100 or 500 Gold cost?", answer: "The bot shows the price of Standoff 2 Gold in soums when you pick a package. If the payment method has a fee, it appears on its own line in the confirmation window." },
-  { question: "How long does Gold take to arrive after I pay?", answer: "Once the payment is confirmed, Gold usually arrives automatically in about a minute. If your balance doesn’t change, close and reopen the game, then check the order status in the bot." },
+  { question: "How long does Gold take to arrive after I pay?", answer: "Once the payment is confirmed, Gold usually arrives automatically within 5 minutes. If your balance doesn’t change, close and reopen the game, then check the order status in the bot." },
   { question: "If I type the wrong ID, will I get the Gold back?", answer: "The Gold may go to whoever owns the ID you entered, and nobody can promise it will be returned. As soon as you notice the mistake, message @StarsPaymeeSupport with your order number." },
   { question: "Can I gift Gold to a friend or my younger brother?", answer: "Yes. Just put their player ID on the order. Ask them to send it in writing, and check it with them once more before you pay." },
   { question: "Can I pay without an international card, using Click or Paynet?", answer: "Yes. You pay in soums, and you don’t need an international card or a VPN. The payment window usually offers UzCard/HUMO by QR code, Click, Payme, Uzum Bank, Paynet and the bot balance. That same window shows which ones are available for a Standoff 2 order." },
   { question: "The Gold didn’t arrive. Should I pay again?", answer: "No. Paying again just charges you twice. Wait a few minutes and check the order status in the bot. Then contact support with your order number and receipt." },
-  { question: "Can I buy Standoff 2 Gold with Telegram Stars?", answer: "Paying with Stars or exchanging Stars for Gold hasn’t been confirmed. Use the soum payment methods for Gold." },
+  { question: "Can I buy Standoff 2 Gold with Telegram Stars?", answer: "No. The store does not take Stars as payment, so you pay for Gold in soums." },
 ];
 
 export const post: AeoPost = {
@@ -460,7 +460,7 @@ export const post: AeoPost = {
   category: "O‘yinlar",
   type: "howto",
   datePublished: "2026-12-10",
-  dateModified: "2026-12-10",
+  dateModified: "2026-12-24",
   keywords: ["standoff 2 gold sotib olish","standoff 2 danat","standof 2 gold olish","standoff 2 gold so'mda","standoff 2 gold narxi","standoff 2 gold click payme","standoff 2 donat o'zbekistonda","купить голду standoff 2","голда стандофф 2 узбекистан","донат standoff 2 за сумы","standoff 2 gold по id"],
   howToSteps: [
     { name: "Botni oching", text: "Telegram’da @StarsPaymee_bot ni toping. Username’ni harfma-harf tekshiring: o‘xshash nomli botlar bo‘lishi mumkin." },
@@ -470,12 +470,12 @@ export const post: AeoPost = {
     { name: "Buyurtmani tekshiring", text: "ID, paket hajmi va summani yana bir bor ko‘zdan kechiring." },
     { name: "So‘mda to‘lang", text: "to‘lov oynasidagi usullardan birini tanlang." },
     { name: "Buyurtma raqamini saqlang", text: "skrinshot oling yoki yozib qo‘ying." },
-    { name: "O‘yinda balansni tekshiring", text: "taxminan bir daqiqadan keyin o‘yinni oching. Yangi balans birinchi bosqichda yozib qo‘ygan raqamingizdan paket hajmicha ko‘p bo‘lishi kerak." },
+    { name: "O‘yinda balansni tekshiring", text: "5 daqiqadan keyin o‘yinni oching. Yangi balans birinchi bosqichda yozib qo‘ygan raqamingizdan paket hajmicha ko‘p bo‘lishi kerak." },
   ],
   locales: {
     uz: {
       title: "Standoff 2 Gold sotib olish: telefonda birinchi xarid nimadan boshlanadi?",
-      excerpt: "Avval kerakli Gold miqdorini hisoblang va o‘yinchi ID’ni ko‘chirib oling, keyin @StarsPaymee_bot’da paket tanlab so‘mda to‘lang. To‘lov tasdiqlangach, Gold odatda taxminan bir daqiqada tushadi.",
+      excerpt: "Avval kerakli Gold miqdorini hisoblang va o‘yinchi ID’ni ko‘chirib oling, keyin @StarsPaymee_bot’da paket tanlab so‘mda to‘lang. To‘lov tasdiqlangach, Gold odatda 5 daqiqa ichida tushadi.",
       metaTitle: "Standoff 2 Gold sotib olish",
       metaDescription: "Avval kerakli Gold miqdorini hisoblang va o‘yinchi ID’ni ko‘chirib oling, keyin @StarsPaymee_bot’da paket tanlab so‘mda to‘lang.",
       answerTitle: "Qisqa javob",
@@ -487,7 +487,7 @@ export const post: AeoPost = {
     },
     ru: {
       title: "Как купить Gold в Standoff 2 с телефона: с чего начать первую покупку",
-      excerpt: "Посчитайте, сколько Gold не хватает, и скопируйте ID игрока. Затем выберите пакет в @StarsPaymee_bot и оплатите в сумах. После подтверждения оплаты Gold обычно приходит примерно за минуту.",
+      excerpt: "Посчитайте, сколько Gold не хватает, и скопируйте ID игрока. Затем выберите пакет в @StarsPaymee_bot и оплатите в сумах. После подтверждения оплаты Gold обычно приходит в течение 5 минут.",
       metaTitle: "Как купить Gold в Standoff 2 с телефона",
       metaDescription: "Посчитайте, сколько Gold не хватает, и скопируйте ID игрока. Затем выберите пакет в @StarsPaymee_bot и оплатите в сумах.",
       answerTitle: "Краткий ответ",
@@ -499,7 +499,7 @@ export const post: AeoPost = {
     },
     en: {
       title: "How to buy Standoff 2 Gold on your phone: where does a first purchase start?",
-      excerpt: "First work out how much Gold you need and copy your player ID, then pick a package in @StarsPaymee_bot and pay in soums. Once the payment is confirmed, Gold usually arrives in about a minute.",
+      excerpt: "First work out how much Gold you need and copy your player ID, then pick a package in @StarsPaymee_bot and pay in soums. Once the payment is confirmed, Gold usually arrives within 5 minutes.",
       metaTitle: "How to buy Standoff 2 Gold on your phone",
       metaDescription: "First work out how much Gold you need and copy your player ID, then pick a package in @StarsPaymee_bot and pay in soums.",
       answerTitle: "Short answer",

@@ -98,15 +98,31 @@ export const STATS = {
  * NIMA UCHUN shu yerda: kurs bir necha maqolada takrorlanadi. Qo‘lda
  * yozilsa, kurs o‘zgarganda maqolalar bir-biriga zid bo‘lib qoladi —
  * shuning uchun raqam bitta manbadan o‘qiladi.
+ *
+ * 2026-12-24 da do‘kon sozlamasi bilan solishtirildi (bot env
+ * `STEAM_USD_TO_UZS=13000`): QR, karta o‘tkazmasi va balans uchun shu narx.
  */
-export const STEAM_RATE_UZS_PER_USD = 12_900;
+export const STEAM_RATE_UZS_PER_USD = 13_000;
 export const STEAM_MIN_USD = 1;
 /** Bitta buyurtmada eng ko'p to'ldiriladigan summa. */
 export const STEAM_MAX_USD = 400;
 
-/** Berilgan dollar summasining so‘mdagi qiymati. */
+/** Berilgan dollar summasining so‘mdagi qiymati — do‘kondagidek 100 so‘mgacha yaxlitlanadi. */
 export function steamPriceUzs(usd: number): number {
-  return Math.round(usd * STEAM_RATE_UZS_PER_USD);
+  return Math.round((usd * STEAM_RATE_UZS_PER_USD) / 100) * 100;
+}
+
+/**
+ * Click, Payme, Uzum va Paynet’da narxga qo‘shiladigan haq, foizda. QR, karta
+ * o‘tkazmasi va balansda haq yo‘q. Manba: do‘konning ochiq
+ * `/api/payment-methods` ro‘yxati (`markup_percent`, `round_to: 100`),
+ * 2026-12-24. Stars bundan mustasno: uning narxi `STARS_PER_UNIT_GATEWAY_UZS`.
+ */
+export const GATEWAY_MARKUP_PERCENT = 12;
+
+/** Mahsulot narxi (`base`, so‘mda) Click, Payme, Uzum yoki Paynet orqali to‘langanda. */
+export function gatewayPriceUzs(base: number): number {
+  return Math.round((base * (100 + GATEWAY_MARKUP_PERCENT)) / 10_000) * 100;
 }
 
 /**

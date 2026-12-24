@@ -45,7 +45,7 @@ function UzBody() {
           { href: "#maqsad", label: "Sizga xorijiy raqam nima uchun kerak?" },
           { href: "#esim", label: "eSIM bilan telefon raqami beriladimi?" },
           { href: "#telefon", label: "Telefoningiz eSIM’ni qabul qiladimi?" },
-          { href: "#olish", label: "StarsPaymee’da raqamli eSIM tanlash: 6 qadam" },
+          { href: "#olish", label: "StarsPaymee’da raqami bor eSIM tanlash: 6 qadam" },
           { href: "#telegram", label: "Telegram uchun virtual raqam: nimaga rozi bo‘lasiz?" },
           { href: "#kod", label: "WhatsApp va bank kodlari keladimi?" },
           { href: "#yoqotish", label: "Raqam muddati tugasa, akkauntim nima bo‘ladi?" },
@@ -55,7 +55,7 @@ function UzBody() {
       <h2 id="maqsad">Sizga xorijiy raqam nima uchun kerak?</h2>
       <p>«Menga +1 yoki +44 raqam kerak» degan odamlar aslida har xil narsani nazarda tutadi. Raqam olishning esa uchta yo‘li bor:</p>
       <ul>
-        <li><b>Raqamli eSIM.</b> Safar uchun: internet, qo‘ng‘iroq va SMS bitta paketda.</li>
+        <li><b>Raqami bor eSIM.</b> Safar uchun: internet, qo‘ng‘iroq va SMS bitta paketda.</li>
         <li><b>Virtual raqam.</b> Faqat Telegram’ga kirish uchun.</li>
         <li><b>Mahalliy SIM.</b> O‘sha davlatda uzoq yashaydigan odam uni operatorning o‘zidan oladi.</li>
       </ul>
@@ -92,7 +92,7 @@ function UzBody() {
       </ul>
       <p>+998 SIM’ingiz joyida qolaveradi. Mos iPhone’larda bir vaqtda ikkita liniya ishlaydi: biri uy raqami, ikkinchisi safar uchun.</p>
       <InlineCta text={"eSIM va raqamlar bo‘limini oching"} />
-      <h2 id="olish">StarsPaymee’da raqamli eSIM tanlash: 6 qadam</h2>
+      <h2 id="olish">StarsPaymee’da raqami bor eSIM tanlash: 6 qadam</h2>
       <Steps>
         {stepsUz.map((s) => (
           <Step key={s.name} title={s.name}>{s.text}</Step>
@@ -154,7 +154,7 @@ function UzBody() {
 }
 
 const faqUz = [
-  { question: "O‘zbekistondan chiqmasdan xorijiy raqam olsa bo‘ladimi?", answer: "Raqamli eSIM’ni uyda sotib olib, o‘rnatib qo‘ysa bo‘ladi. Lekin u faqat paket qamragan davlatda tarmoqqa ulanadi. O‘zbekistonda ishlashini to‘lovdan oldin so‘rang." },
+  { question: "O‘zbekistondan chiqmasdan xorijiy raqam olsa bo‘ladimi?", answer: "Raqami bor eSIM’ni uyda sotib olib, o‘rnatib qo‘ysa bo‘ladi. Lekin u faqat paket qamragan davlatda tarmoqqa ulanadi. O‘zbekistonda ishlashini to‘lovdan oldin so‘rang." },
   { question: "eSIM olganda +1 yoki +44 raqamni tanlay olamanmi?", answer: "Paket kartasida raqam kodi yozilmaydi va uni ro‘yxatdan tanlab bo‘lmaydi. Aynan bitta kod kerak bo‘lsa, buyurtmadan oldin @StarsPaymeeSupport’ga yozing." },
   { question: "Faqat internetli eSIM bilan qo‘ng‘iroq qilsa bo‘ladimi?", answer: "Telegram yoki WhatsApp ichida ha, chunki ular internetdan foydalanadi. Oddiy telefon raqamiga qo‘ng‘iroq qilish uchun raqamli paket kerak." },
   { question: "eSIM o‘rnatsam, +998 raqamim o‘chib qoladimi?", answer: "Yo‘q. Mos telefonlarda ikkala liniya birga ishlaydi. Faqat safarda uy liniyasi uchun rouming to‘lovi chiqishi mumkin, uni operatoringizdan so‘rang." },
@@ -475,7 +475,7 @@ export const post: AeoPost & { articleId: number } = {
       title: "Xorijiy raqam sotib olish: eSIM va yana 2 ta yo‘l",
       excerpt: "Hamma eSIM ham raqam beravermaydi, virtual raqam esa rasmiy Telegram’da ishlamaydi. Maqsadingizga qaysi biri mosligini, SMS kod kelish-kelmasligini va akkauntni qanday yo‘qotmaslikni ko‘rib chiqamiz.",
       metaTitle: { absolute: "Xorijiy raqam sotib olish: eSIM va yana 2 ta yo‘l" },
-      metaDescription: "Xorijiy raqam kerakmi? Raqamli eSIM’ni internetli eSIM’dan ajratish, virtual raqam cheklovlari, WhatsApp kodi va akkauntni yo‘qotmaslik yo‘llari.",
+      metaDescription: "Xorijiy raqam kerakmi? Raqami bor eSIM’ni faqat internetlisidan ajratish, virtual raqam cheklovlari, WhatsApp kodi va akkauntni yo‘qotmaslik yo‘llari.",
       answerTitle: "Qisqa javob",
       Answer: UzAnswer,
       Body: UzBody,

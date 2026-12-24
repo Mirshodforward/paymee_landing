@@ -11,7 +11,8 @@ import {
   Steps,
   Toc,
 } from "@/components/blog/aeo-blocks";
-import type { AeoPost } from "@/lib/blog-aeo/types";
+import { GATEWAY_MARKUP_PERCENT } from "@/lib/products";
+import type { AeoPost, HowToStep } from "@/lib/blog-aeo/types";
 
 const SLUG = "telegram-nft-sovga-ijarasi";
 
@@ -19,9 +20,9 @@ const SLUG = "telegram-nft-sovga-ijarasi";
 function RentVsBuy({ locale }: { locale: "uz" | "ru" | "en" }) {
   const copy = {
     uz: {
-      headers: ["Mezon", "Ijara", "Xarid (NFT Market)"],
+      headers: ["Mezon", "Ijara", "Xarid («NFT bozor»)"],
       rows: [
-        ["Xarajat", "Faqat foydalanish vaqti uchun", "Aktivning to‘liq narxi"],
+        ["Xarajat", "Faqat foydalanish vaqti uchun", "Sovg‘aning to‘liq narxi"],
         ["Muddat", "Siz tanlagan kunlar soni", "Cheklanmagan — sizda qoladi"],
         ["Muddat tugagach", "Sovg‘a qaytariladi", "Sovg‘a sizda qoladi"],
         ["Qayta sotish", "Yo‘q — sovg‘a sizniki emas", "Ha, egalik sizda"],
@@ -29,9 +30,9 @@ function RentVsBuy({ locale }: { locale: "uz" | "ru" | "en" }) {
       ],
     },
     ru: {
-      headers: ["Критерий", "Аренда", "Покупка (NFT Market)"],
+      headers: ["Критерий", "Аренда", "Покупка («NFT-маркет»)"],
       rows: [
-        ["Затраты", "Только за время использования", "Полная стоимость актива"],
+        ["Затраты", "Только за время использования", "Полная стоимость подарка"],
         ["Срок", "Выбранное вами количество дней", "Не ограничен — остаётся у вас"],
         ["По окончании срока", "Подарок возвращается", "Подарок остаётся у вас"],
         ["Перепродажа", "Нет — подарок не ваш", "Да, владение у вас"],
@@ -39,9 +40,9 @@ function RentVsBuy({ locale }: { locale: "uz" | "ru" | "en" }) {
       ],
     },
     en: {
-      headers: ["Criterion", "Renting", "Buying (NFT Market)"],
+      headers: ["Criterion", "Renting", "Buying (NFT market)"],
       rows: [
-        ["Cost", "Only for the time you use it", "The asset's full price"],
+        ["Cost", "Only for the time you use it", "The gift’s full price"],
         ["Term", "However many days you choose", "Unlimited — it stays yours"],
         ["When the term ends", "The gift goes back", "The gift stays with you"],
         ["Reselling", "No — the gift is not yours", "Yes, you own it"],
@@ -59,12 +60,22 @@ function RentVsBuy({ locale }: { locale: "uz" | "ru" | "en" }) {
 }
 
 /* ---------------- UZ ---------------- */
+const stepsUz: HowToStep[] = [
+  { name: "Do‘konni oching", text: "@StarsPaymee_bot’da «Xaridni boshlash»ni bosing. Bot shaxsiy havola beradi, do‘kon brauzerda ochiladi. Havolani boshqalarga yubormang." },
+  { name: "«Gift ijara» bo‘limiga kiring", text: "U bosh sahifada turadi. Katalogdagi har bir giftda bir kunlik narxi yozilgan." },
+  { name: "Giftni tanlang", text: "Kolleksiya, model va fon bo‘yicha filtrlab qidirsangiz bo‘ladi." },
+  { name: "Kunlarni belgilang", text: "«1 oy», «3 oy», «MAX» yoki «Boshqa muddat»ni bosing. «Jami» qatori kunlar soniga qarab o‘zgaradi, unga «Bir martalik ustama» ham kiradi." },
+  { name: "Telegram profilingizni ulang", text: "Birinchi ijarada «Profilni ulab davom etish»ni, keyin «Havolani ochish»ni bosing. Telegram «Log in to fragment.com» deb so‘raydi, shuni tasdiqlang. Havola 1 daqiqa ishlaydi. So‘rovni o‘zingiz boshlamagan bo‘lsangiz, tasdiqlamang. Keyingi safar bu qadam qaytarilmaydi." },
+  { name: "To‘lang", text: "So‘mda yoki rublda (СБП) to‘laysiz. Yakuniy summa to‘lashdan oldin ko‘rinadi." },
+  { name: "Profilingizni ko‘ring", text: "Gift odatda bir-ikki daqiqada «Sovg‘alar» bo‘limida chiqadi. Muddat tugagach, o‘zi qaytib ketadi." },
+];
+
 function UzAnswer() {
   return (
     <p>
       NFT sovg‘a ijarasi — kolleksion sovg‘ani <b>butunlay sotib olmasdan</b>, tanlangan muddatga olib turish.
-      Siz aktivning to‘liq narxini emas, faqat <b>foydalanish vaqtini</b> to‘laysiz; muddat tugagach sovg‘a
-      qaytariladi. Bu Telegramning o‘z funksiyasi emas — <b>@StarsPaymee_bot</b> xizmati.
+      Siz sovg‘aning to‘liq narxini emas, faqat <b>foydalanish muddati haqini</b> to‘laysiz; muddat tugagach
+      sovg‘a qaytariladi. Bu Telegramning o‘z funksiyasi emas — <b>@StarsPaymee_bot</b> xizmati.
     </p>
   );
 }
@@ -72,10 +83,10 @@ function UzAnswer() {
 function UzBody() {
   return (
     <>
-      <Notice label="Holat — 2026-yil oktabr">
+      <Notice label="Holat — 2026-yil dekabr">
         <p>
-          NFT ijarasi ishlaydi. Sovg‘ani butunlay o‘zingizniki qilmoqchi bo‘lsangiz — botdagi{" "}
-          <Link href="/blog/starspaymee-nft-market">NFT Market</Link> (300 000 so‘mgacha).
+          NFT ijarasi ishlaydi. Sovg‘ani butunlay o‘zingizniki qilmoqchi bo‘lsangiz, do‘kondagi{" "}
+          <Link href="/blog/starspaymee-nft-market">«NFT bozor»</Link> bo‘limini oching.
         </p>
       </Notice>
 
@@ -86,6 +97,7 @@ function UzBody() {
           { href: "#taqqos", label: "Ijara va xarid — taqqoslash" },
           { href: "#kimga", label: "Kimga mos keladi" },
           { href: "#qadamlar", label: "Qanday ijaraga olinadi" },
+          { href: "#tugilgan-kun", label: "Tug‘ilgan kun uchun necha kunga olish kerak?" },
           { href: "#tolov", label: "To‘lov usullari" },
           { href: "#bilish", label: "Oldindan bilib qo‘yish kerak" },
         ]}
@@ -100,12 +112,12 @@ function UzBody() {
       <h2 id="nima">«NFT sovg‘a ijarasi» nima degani</h2>
       <p>
         Oddiy qilib aytganda: siz sovg‘ani abadiy sotib olmaysiz, balki <b>vaqtinchalik foydalanishga</b>{" "}
-        olasiz — masalan bir necha kunga yoki bir haftaga. Ijara muddati davomida u sizda oddiy NFT sovg‘a kabi
+        olasiz, masalan, bir necha kunga yoki bir haftaga. Ijara muddati davomida u sizda oddiy NFT sovg‘a kabi
         ko‘rinadi, muddat tugagach esa qaytariladi.
       </p>
       <KeyFacts label="Odatda qanday holatlarda kerak bo‘ladi">
         <li>Bayram yoki tug‘ilgan kunga noyob sovg‘a bilan bir marta ajralib turish.</li>
-        <li>Profil yoki kanalni qisqa muddatga statusli ko‘rinishga keltirish.</li>
+        <li>Profilni qisqa muddatga nufuzli ko‘rinishga keltirish.</li>
         <li>Butunlay sotib olishdan oldin NFT sovg‘ani sinab ko‘rish.</li>
         <li>Qisqa vaqtga kerak bo‘lgan narsaga katta summa sarflamaslik.</li>
       </KeyFacts>
@@ -114,17 +126,14 @@ function UzBody() {
       <RentVsBuy locale="uz" />
       <p>
         Asosiy farq egalikda: ijarada sovg‘a <b>sizniki bo‘lmaydi</b>, shuning uchun uni sotish, boshqa odamga
-        o‘tkazish yoki blokcheynga chiqarish mumkin emas. Agar sizga aynan egalik kerak bo‘lsa — botdagi{" "}
-        <Link href="/blog/starspaymee-nft-market">NFT Market</Link> (300 000 so‘mgacha) to‘g‘ri yo‘l.
+        o‘tkazish yoki blokcheynga chiqarish mumkin emas. Sizga aynan egalik kerak bo‘lsa, do‘kondagi{" "}
+        <Link href="/blog/starspaymee-nft-market">«NFT bozor»</Link>dan sotib oling.
       </p>
 
       <h2 id="kimga">Kimga mos keladi</h2>
       <InfoGrid>
         <InfoCard emoji="🎂" title="Bayram uchun">
-          Do‘st yoki yaqin insonni katta summa sarflamasdan noyob sovg‘a bilan xursand qilish.
-        </InfoCard>
-        <InfoCard emoji="📢" title="Kanal egalariga">
-          Kanal yoki chat ko‘rinishini qisqa muddatga ajratib ko‘rsatish.
+          Tug‘ilgan kuningizda profilingizda noyob gift tursin, uni butunlay sotib olish shart emas.
         </InfoCard>
         <InfoCard emoji="🔍" title="Sinab ko‘rmoqchilarga">
           NFT sovg‘alarga qiziqasiz, lekin hali sotib olishga tayyor emassiz.
@@ -136,62 +145,56 @@ function UzBody() {
 
       <h2 id="qadamlar">Qanday ijaraga olinadi</h2>
       <Steps>
-        <Step title="1. Botni oching">
-          Telegramda{" "}
-          <a href="https://t.me/StarsPaymee_bot" target="_blank" rel="noopener noreferrer">
-            @StarsPaymee_bot
-          </a>{" "}
-          ni ishga tushiring.
-        </Step>
-        <Step title="2. NFT sovg‘alar ijarasi bo‘limini tanlang">Bu alohida bo‘lim, oddiy xariddan boshqa.</Step>
-        <Step title="3. Katalogdan sovg‘ani tanlang">
-          Mavjud gift’lar ro‘yxatini ko‘rib chiqing — kolleksiya va xususiyatlariga qarang.
-        </Step>
-        <Step title="4. Ijara muddatini belgilang">
-          Har bir e’londa eng kam va eng ko‘p kun ko‘rsatiladi — muddatni shu oraliqda slayder bilan tanlaysiz.
-        </Step>
-        <Step title="5. To‘lang">Qulay usulni tanlang — so‘mda yoki rublda (SBP).</Step>
-        <Step title="6. Fragment’ga ulang">
-          Ijara faollashgach bot Fragment havolasini so‘raydi: brauzerda fragment.com → Connect Wallet → TON
-          Connect, chiqqan havolani to‘liq nusxalab botga joylaysiz. Havola bir necha daqiqada eskiradi.
-        </Step>
-        <Step title="7. Sovg‘a hisobingizda">
-          Fragment sahifasini yangilang — sovg‘a muddat tugaguncha hisobingizda ko‘rinadi, so‘ng avtomatik
-          qaytariladi.
-        </Step>
+        {stepsUz.map((s) => (
+          <Step key={s.name} title={s.name}>{s.text}</Step>
+        ))}
       </Steps>
 
       <InlineCta text="Noyob sovg‘ani muddatga oling — to‘liq narxsiz." />
 
+      <h2 id="tugilgan-kun">Tug‘ilgan kun uchun necha kunga olish kerak?</h2>
+      <p>Bitta kechaga bir kunlik ijara yetadi, faqat uni bayram kunining o‘zida boshlang. 1 kun 24 soatni anglatadi va gift faollashgan paytdan sanaladi. Bayram shanba soat 20:00 da bo‘lsa:</p>
+      <CompareTable
+        headers={["Ijara boshlandi", "1 kunlik ijara tugaydi", "Kechki bayramga yetadimi"]}
+        rows={[
+          ["Juma 15:00", "Shanba 15:00", "Yo‘q, 5 soat oldin tugaydi"],
+          ["Shanba 09:00", "Yakshanba 09:00", "Ha, tungi tabriklarga ham"],
+          ["Shanba 19:30", "Yakshanba 19:30", "Ha, lekin tekshirishga vaqt kam qoladi"],
+        ]}
+      />
+      <p>Juma kechqurundan yakshanbagacha tursin desangiz, 2 kun oling. Ayrim giftlarning eng qisqa muddati bir kundan uzun bo‘ladi, buni gift sahifasida ko‘rasiz. Bayram cho‘zilsa, «Tarix» ichidagi «Uzaytirish» tugmasi bilan kun qo‘shasiz.</p>
+
       <h2 id="tolov">To‘lov usullari</h2>
       <KeyFacts label="Qabul qilinadigan usullar">
         <li>
-          <b>UzCard</b> va <b>HUMO</b> — mahalliy kartalar.
+          <b>QR-kod, UzCard yoki HUMO’dan karta o‘tkazmasi, do‘kondagi balans:</b> narxga hech narsa qo‘shilmaydi.
         </li>
         <li>
-          <b>Click</b>, <b>Payme</b> va <b>Uzum</b> — ilova orqali bir bosishda.
+          <b>Click, Payme, Uzum va Paynet:</b> narxga {GATEWAY_MARKUP_PERCENT}% qo‘shiladi.
         </li>
         <li>
-          <b>Paynet</b> — onlayn to‘lov.
-        </li>
-        <li>
-          <b>SBP</b> — rublda to‘lash uchun.
+          <b>СБП:</b> rublda to‘lash uchun.
         </li>
         <li>Xalqaro karta talab qilinmaydi.</li>
       </KeyFacts>
+      <p>
+        Har bir usulning qadamlari{" "}
+        <Link href="/blog/nft-ijara-click-payme-orqali-tolash">ijara to‘lovi haqidagi maqolada</Link> yozilgan.
+      </p>
 
       <h2 id="bilish">Buyurtmadan oldin bilib qo‘yish kerak</h2>
-      <p>Ijara xaridga o‘xshamaydi, shuning uchun bir necha nuqtani oldindan aniqlab olgan ma’qul:</p>
-      <KeyFacts label="To‘rt nuqta">
+      <p>Ijara xaridga o‘xshamaydi, shuning uchun bir necha jihatni oldindan aniqlab olgan ma’qul:</p>
+      <KeyFacts label="To‘rt jihat">
         <li>
           <b>Sovg‘a sizniki bo‘lmaydi.</b> Uni sotish, o‘tkazish yoki TON’ga chiqarish mumkin emas — muddat
           oxirida u qaytariladi.
         </li>
         <li>
-          <b>Muddatni aniq tanlang.</b> Bayramga olsangiz, sana atrofida bir-ikki kun zaxira qoldirgan yaxshi.
+          <b>Muddatni aniq tanlang.</b> 1 kun 24 soat, u gift faollashgan paytdan sanaladi. Ijara bayram oxirigacha
+          yetishini tekshiring.
         </li>
         <li>
-          <b>Katalog o‘zgarib turadi.</b> Ijaraga mavjud sovg‘alar ro‘yxati doimiy emas — kerakli gift bugun
+          <b>Katalog o‘zgarib turadi.</b> Ijaraga beriladigan sovg‘alar ro‘yxati doimiy emas — kerakli gift bugun
           bor, ertaga bo‘lmasligi mumkin.
         </li>
         <li>
@@ -218,11 +221,21 @@ function UzBody() {
 }
 
 /* ---------------- RU ---------------- */
+const stepsRu: HowToStep[] = [
+  { name: "Откройте магазин", text: "В @StarsPaymee_bot нажмите «Xaridni boshlash» («Начать покупки»). Бот пришлёт личную ссылку, магазин откроется в браузере. Никому её не пересылайте." },
+  { name: "Зайдите в «Аренду подарков»", text: "Раздел находится на главной странице. У каждого подарка в каталоге указана цена за день." },
+  { name: "Выберите подарок", text: "Каталог можно отфильтровать по коллекции, модели и фону." },
+  { name: "Укажите срок", text: "Нажмите «1 мес.», «3 мес.», «МАКС» или «Другой срок». Строка «Итого» меняется вместе с числом дней, в неё входит и «Разовая наценка»." },
+  { name: "Подключите профиль Telegram", text: "При первой аренде нажмите «Подключить профиль и продолжить», затем «Открыть ссылку». Telegram спросит «Log in to fragment.com», подтвердите вход. Ссылка действует 1 минуту. Если вы сами ничего не запускали, не подтверждайте. В следующий раз этот шаг не понадобится." },
+  { name: "Оплатите", text: "Платите в сумах или в рублях (СБП). Итоговая сумма видна до оплаты." },
+  { name: "Откройте свой профиль", text: "Подарок обычно появляется в разделе подарков через минуту-две. Когда срок закончится, он вернётся сам." },
+];
+
 function RuAnswer() {
   return (
     <p>
       Аренда NFT-подарка — это возможность взять коллекционный подарок <b>во временное пользование</b>, не
-      покупая его насовсем. Вы платите не полную стоимость актива, а только <b>время использования</b>; по
+      покупая его насовсем. Вы платите не полную стоимость подарка, а только за <b>время пользования</b>; по
       окончании срока подарок возвращается. Это не встроенная функция Telegram, а услуга{" "}
       <b>@StarsPaymee_bot</b>.
     </p>
@@ -232,10 +245,10 @@ function RuAnswer() {
 function RuBody() {
   return (
     <>
-      <Notice label="Статус — октябрь 2026">
+      <Notice label="Статус — декабрь 2026">
         <p>
-          Аренда NFT работает. Если подарок нужен насовсем —{" "}
-          <Link href="/blog/starspaymee-nft-market">NFT Market</Link> в боте (до 300 000 сумов).
+          Аренда NFT работает. Если подарок нужен насовсем, откройте в магазине раздел{" "}
+          <Link href="/blog/starspaymee-nft-market">«NFT-маркет»</Link>.
         </p>
       </Notice>
 
@@ -246,6 +259,7 @@ function RuBody() {
           { href: "#taqqos", label: "Аренда и покупка — сравнение" },
           { href: "#kimga", label: "Кому подойдёт" },
           { href: "#qadamlar", label: "Как взять в аренду" },
+          { href: "#tugilgan-kun", label: "На сколько дней брать ко дню рождения" },
           { href: "#tolov", label: "Способы оплаты" },
           { href: "#bilish", label: "Что знать заранее" },
         ]}
@@ -265,7 +279,7 @@ function RuBody() {
       </p>
       <KeyFacts label="Когда это обычно нужно">
         <li>Один раз блеснуть редким подарком к празднику или дню рождения.</li>
-        <li>Ненадолго придать профилю или каналу статусный вид.</li>
+        <li>Ненадолго придать профилю статусный вид.</li>
         <li>Попробовать NFT-гифт до того, как покупать его насовсем.</li>
         <li>Не тратить крупную сумму на вещь, которая нужна ненадолго.</li>
       </KeyFacts>
@@ -274,18 +288,14 @@ function RuBody() {
       <RentVsBuy locale="ru" />
       <p>
         Главное отличие во владении: при аренде подарок <b>вам не принадлежит</b>, поэтому продать, передать
-        или вывести его в блокчейн нельзя. Если нужно именно владение —{" "}
-        <Link href="/blog/starspaymee-nft-market">NFT Market</Link> в боте (до 300 000 сумов) будет правильным
-        путём.
+        или вывести его в блокчейн нельзя. Если нужно именно владение, купите подарок в разделе{" "}
+        <Link href="/blog/starspaymee-nft-market">«NFT-маркет»</Link> магазина.
       </p>
 
       <h2 id="kimga">Кому подойдёт</h2>
       <InfoGrid>
         <InfoCard emoji="🎂" title="К празднику">
-          Порадовать друга или близкого редким подарком без крупных трат.
-        </InfoCard>
-        <InfoCard emoji="📢" title="Владельцам каналов">
-          Ненадолго выделить оформление канала или чата.
+          Редкий подарок в вашем профиле на день рождения, и покупать его насовсем не нужно.
         </InfoCard>
         <InfoCard emoji="🔍" title="Тем, кто присматривается">
           Интересуетесь NFT-подарками, но покупать пока не готовы.
@@ -297,49 +307,42 @@ function RuBody() {
 
       <h2 id="qadamlar">Как взять подарок в аренду</h2>
       <Steps>
-        <Step title="1. Откройте бота">
-          Запустите{" "}
-          <a href="https://t.me/StarsPaymee_bot" target="_blank" rel="noopener noreferrer">
-            @StarsPaymee_bot
-          </a>{" "}
-          в Telegram.
-        </Step>
-        <Step title="2. Выберите раздел аренды NFT-подарков">Это отдельный раздел, не обычная покупка.</Step>
-        <Step title="3. Выберите подарок из каталога">
-          Посмотрите доступные гифты — обратите внимание на коллекцию и свойства.
-        </Step>
-        <Step title="4. Укажите срок аренды">
-          В каждом лоте указаны минимум и максимум дней — срок выбирается ползунком в этих пределах.
-        </Step>
-        <Step title="5. Оплатите">Выберите удобный способ — в сумах или в рублях (СБП).</Step>
-        <Step title="6. Подключите к Fragment">
-          После активации аренды бот попросит ссылку: откройте fragment.com в браузере → Connect Wallet → TON
-          Connect, скопируйте ссылку целиком и вставьте в бот. Ссылка устаревает за несколько минут.
-        </Step>
-        <Step title="7. Подарок на вашем аккаунте">
-          Обновите страницу Fragment — подарок будет на вашем аккаунте до конца срока, затем вернётся
-          автоматически.
-        </Step>
+        {stepsRu.map((s) => (
+          <Step key={s.name} title={s.name}>{s.text}</Step>
+        ))}
       </Steps>
 
       <InlineCta text="Возьмите редкий подарок на срок — без полной стоимости." />
 
+      <h2 id="tugilgan-kun">На сколько дней брать подарок ко дню рождения</h2>
+      <p>На один вечер хватит аренды на день, только начните её в день праздника. 1 день — это 24 часа с момента, когда подарок активирован. Если праздник в субботу в 20:00:</p>
+      <CompareTable
+        headers={["Начало аренды", "Конец аренды на 1 день", "Хватит ли на вечер"]}
+        rows={[
+          ["Пятница, 15:00", "Суббота, 15:00", "Нет, закончится за 5 часов до праздника"],
+          ["Суббота, 09:00", "Воскресенье, 09:00", "Да, и на ночные поздравления тоже"],
+          ["Суббота, 19:30", "Воскресенье, 19:30", "Да, но на проверку останется мало времени"],
+        ]}
+      />
+      <p>Если подарок нужен с вечера пятницы до воскресенья, берите 2 дня. У некоторых подарков минимальный срок больше одного дня, это видно на странице подарка. Если праздник затянется, добавьте дни кнопкой «Продлить» в разделе «История».</p>
+
       <h2 id="tolov">Способы оплаты</h2>
       <KeyFacts label="Принимаемые способы">
         <li>
-          <b>UzCard</b> и <b>Humo</b> — местные карты.
+          <b>QR-код, перевод с UzCard или HUMO, баланс магазина:</b> к цене ничего не добавляется.
         </li>
         <li>
-          <b>Click</b>, <b>Payme</b> и <b>Uzum</b> — в одно нажатие в приложении.
+          <b>Click, Payme, Uzum и Paynet:</b> к цене добавляется {GATEWAY_MARKUP_PERCENT}%.
         </li>
         <li>
-          <b>Paynet</b> — онлайн-оплата.
-        </li>
-        <li>
-          <b>СБП</b> — для оплаты в рублях.
+          <b>СБП:</b> для оплаты в рублях.
         </li>
         <li>Иностранная карта не требуется.</li>
       </KeyFacts>
+      <p>
+        Шаги для каждого способа описаны в статье{" "}
+        <Link href="/blog/nft-ijara-click-payme-orqali-tolash">об оплате аренды</Link>.
+      </p>
 
       <h2 id="bilish">Что стоит знать до заказа</h2>
       <p>Аренда — не покупка, поэтому несколько моментов лучше прояснить заранее:</p>
@@ -349,7 +352,8 @@ function RuBody() {
           возвращается.
         </li>
         <li>
-          <b>Выбирайте срок точно.</b> Если берёте к празднику, лучше оставить день-два запаса вокруг даты.
+          <b>Выбирайте срок точно.</b> 1 день — это 24 часа с момента активации. Проверьте, что аренды хватит до
+          конца праздника.
         </li>
         <li>
           <b>Каталог меняется.</b> Список доступных для аренды подарков не постоянен — нужный гифт есть
@@ -379,11 +383,21 @@ function RuBody() {
 }
 
 /* ---------------- EN ---------------- */
+const stepsEn: HowToStep[] = [
+  { name: "Open the store", text: "In @StarsPaymee_bot, tap “Xaridni boshlash” (“Start shopping”). The bot sends you a personal link and the store opens in your browser. Do not forward the link." },
+  { name: "Go to “Gift rental”", text: "The section is on the home page. Every gift in the catalogue shows its price per day." },
+  { name: "Choose a gift", text: "You can filter by collection, model and backdrop." },
+  { name: "Set the period", text: "Tap “1 mo”, “3 mo”, “MAX” or “Custom”. The “Total” changes with the number of days and includes a “One-time fee”." },
+  { name: "Connect your Telegram profile", text: "On your first rental, tap “Connect your profile to continue”, then “Open link”. Telegram asks “Log in to fragment.com”: confirm it. The link works for 1 minute. If you did not start this yourself, do not confirm. You will not need this step again." },
+  { name: "Pay", text: "Pay in so‘m or in roubles (SBP). You see the final amount before you pay." },
+  { name: "Check your profile", text: "The gift usually appears among your gifts within a minute or two. When the term ends, it goes back by itself." },
+];
+
 function EnAnswer() {
   return (
     <p>
       Renting an NFT gift means taking a collectible <b>for a set period</b> instead of buying it outright. You
-      pay for the <b>time you use it</b> rather than the asset’s full price, and the gift returns when the term
+      pay for the <b>time you use it</b> rather than the gift’s full price, and the gift returns when the term
       ends. This is not a built-in Telegram feature — it is a <b>@StarsPaymee_bot</b> service.
     </p>
   );
@@ -392,10 +406,10 @@ function EnAnswer() {
 function EnBody() {
   return (
     <>
-      <Notice label="Status — October 2026">
+      <Notice label="Status — December 2026">
         <p>
-          NFT rental is live. If you want to own the gift outright, use the bot’s{" "}
-          <Link href="/blog/starspaymee-nft-market">NFT Market</Link> (up to 300,000 so‘m).
+          NFT rental is live. If you want to own the gift outright, open the store’s{" "}
+          <Link href="/blog/starspaymee-nft-market">NFT market</Link>.
         </p>
       </Notice>
 
@@ -406,6 +420,7 @@ function EnBody() {
           { href: "#taqqos", label: "Renting versus buying" },
           { href: "#kimga", label: "Who it suits" },
           { href: "#qadamlar", label: "How to rent one" },
+          { href: "#tugilgan-kun", label: "How many days for a birthday?" },
           { href: "#tolov", label: "Payment methods" },
           { href: "#bilish", label: "What to know first" },
         ]}
@@ -425,7 +440,7 @@ function EnBody() {
       </p>
       <KeyFacts label="When people usually want it">
         <li>To show off a rare gift once, for a holiday or a birthday.</li>
-        <li>To give a profile or channel a status look for a short while.</li>
+        <li>To make a profile look more impressive for a short while.</li>
         <li>To try an NFT gift before committing to buying it.</li>
         <li>To avoid spending a large sum on something needed only briefly.</li>
       </KeyFacts>
@@ -434,17 +449,14 @@ function EnBody() {
       <RentVsBuy locale="en" />
       <p>
         The key difference is ownership: with a rental the gift <b>is not yours</b>, so it cannot be sold,
-        transferred or withdrawn to the blockchain. If ownership is what you actually want, the bot’s{" "}
-        <Link href="/blog/starspaymee-nft-market">NFT Market</Link> (up to 300,000 so‘m) is the right route.
+        transferred or withdrawn to the blockchain. If ownership is what you actually want, buy the gift on the
+        store’s <Link href="/blog/starspaymee-nft-market">NFT market</Link>.
       </p>
 
       <h2 id="kimga">Who it suits</h2>
       <InfoGrid>
         <InfoCard emoji="🎂" title="For an occasion">
-          Delight a friend with a rare gift without a large outlay.
-        </InfoCard>
-        <InfoCard emoji="📢" title="For channel owners">
-          Give a channel or chat a distinctive look for a short period.
+          A rare gift on your profile for your birthday, without buying it outright.
         </InfoCard>
         <InfoCard emoji="🔍" title="For the curious">
           You are interested in NFT gifts but not ready to buy one yet.
@@ -456,50 +468,42 @@ function EnBody() {
 
       <h2 id="qadamlar">How to rent a gift</h2>
       <Steps>
-        <Step title="1. Open the bot">
-          Start{" "}
-          <a href="https://t.me/StarsPaymee_bot" target="_blank" rel="noopener noreferrer">
-            @StarsPaymee_bot
-          </a>{" "}
-          in Telegram.
-        </Step>
-        <Step title="2. Pick the NFT gift rental section">It is a separate section, not the usual purchase.</Step>
-        <Step title="3. Choose a gift from the catalogue">
-          Look through what is available — check the collection and its properties.
-        </Step>
-        <Step title="4. Set the rental period">
-          Each listing shows a minimum and maximum number of days — pick the term within that range with the
-          slider.
-        </Step>
-        <Step title="5. Pay">Choose whichever method suits you — in so‘m or in roubles (SBP).</Step>
-        <Step title="6. Connect to Fragment">
-          Once the rental is active the bot asks for a link: open fragment.com in a browser → Connect Wallet → TON
-          Connect, copy the whole link and paste it into the bot. The link expires within minutes.
-        </Step>
-        <Step title="7. The gift is on your account">
-          Refresh the Fragment page — the gift stays on your account until the term ends, then returns
-          automatically.
-        </Step>
+        {stepsEn.map((s) => (
+          <Step key={s.name} title={s.name}>{s.text}</Step>
+        ))}
       </Steps>
 
       <InlineCta text="Take a rare gift for a period — without the full price." />
 
+      <h2 id="tugilgan-kun">How many days do you need for a birthday?</h2>
+      <p>One day is enough for a single evening, as long as you start the rental on the day of the party. One day means 24 hours from the moment the gift is activated. If the party is on Saturday at 20:00:</p>
+      <CompareTable
+        headers={["Rental starts", "A 1-day rental ends", "Is it enough for the evening?"]}
+        rows={[
+          ["Friday 15:00", "Saturday 15:00", "No, it ends 5 hours too early"],
+          ["Saturday 09:00", "Sunday 09:00", "Yes, late-night wishes included"],
+          ["Saturday 19:30", "Sunday 19:30", "Yes, but there is little time to check it"],
+        ]}
+      />
+      <p>If you want the gift from Friday evening until Sunday, take 2 days. Some gifts have a minimum term longer than one day, which is shown on the gift’s page. If the party goes on, add days with the “Extend” button under “History”.</p>
+
       <h2 id="tolov">Payment methods</h2>
       <KeyFacts label="Accepted methods">
         <li>
-          <b>UzCard</b> and <b>HUMO</b> — local cards.
+          <b>QR code, transfer from UzCard or HUMO, store balance:</b> nothing is added to the price.
         </li>
         <li>
-          <b>Click</b>, <b>Payme</b> and <b>Uzum</b> — one tap in the app.
+          <b>Click, Payme, Uzum and Paynet:</b> {GATEWAY_MARKUP_PERCENT}% is added to the price.
         </li>
         <li>
-          <b>Paynet</b> — online payment.
-        </li>
-        <li>
-          <b>SBP</b> — for paying in roubles.
+          <b>SBP:</b> for paying in roubles.
         </li>
         <li>No international card required.</li>
       </KeyFacts>
+      <p>
+        The steps for each method are in our article on{" "}
+        <Link href="/blog/nft-ijara-click-payme-orqali-tolash">paying for a rental</Link>.
+      </p>
 
       <h2 id="bilish">What to know before ordering</h2>
       <p>Renting is not buying, so a few points are worth settling in advance:</p>
@@ -509,7 +513,8 @@ function EnBody() {
           term it returns.
         </li>
         <li>
-          <b>Pick the term carefully.</b> For an occasion, leaving a day or two of margin around the date helps.
+          <b>Pick the term carefully.</b> One day is 24 hours from activation, so make sure the rental lasts until
+          the party ends.
         </li>
         <li>
           <b>The catalogue changes.</b> What is available to rent is not fixed — a gift that is there today may
@@ -545,9 +550,9 @@ const uzFaq = [
       "Kolleksion sovg‘ani butunlay sotib olmasdan, tanlangan muddatga olib turish. Muddat tugagach sovg‘a qaytariladi.",
   },
   {
-    question: "Ijara xariddan qanchalik arzon?",
+    question: "Ijara xariddan arzonmi?",
     answer:
-      "Siz aktivning to‘liq narxini emas, faqat foydalanish vaqtini to‘laysiz — shuning uchun summa sezilarli kam bo‘ladi. Aniq narx sovg‘aga va muddatga bog‘liq.",
+      "Qisqa muddatga ha: sovg‘aning to‘liq narxini emas, faqat foydalanish muddati haqini to‘laysiz. Aniq narx sovg‘aga va kunlar soniga bog‘liq.",
   },
   {
     question: "Ijaradagi sovg‘ani sota olamanmi?",
@@ -564,16 +569,16 @@ const uzFaq = [
   },
   {
     question: "To‘lov qanday usullarda qabul qilinadi?",
-    answer: "UzCard, HUMO, Click, Payme, Uzum yoki Paynet orqali so‘mda; rublda SBP ham bor.",
+    answer: `So‘mda: QR-kod, UzCard yoki HUMO’dan karta o‘tkazmasi, do‘kondagi balans, Click, Payme, Uzum va Paynet. Oxirgi to‘rttasida narxga ${GATEWAY_MARKUP_PERCENT}% qo‘shiladi. Rublda СБП bor.`,
   },
   {
     question: "Ijaradagi sovg‘a qachon ko‘rinadi?",
     answer:
-      "To‘lovdan keyin ijara zanjirda faollashadi, so‘ng uni Fragment’ga ulaysiz: brauzerda fragment.com → Connect Wallet → TON Connect, chiqqan havolani botga joylaysiz. Shundan keyin sovg‘a hisobingizda ko‘rinadi.",
+      "Telegram profilingiz ulangan bo‘lsa, odatda to‘lovdan keyin bir-ikki daqiqada: ijara 30–60 soniyada faollashadi, gift 10–40 soniyada profilingizga qo‘yiladi. Natijasi botga ham yoziladi.",
   },
   {
-    question: "Ijaraga olgan sovg‘amni uzaytirsam bo‘ladimi?",
-    answer: "Muddatni uzaytirish imkoniyati sovg‘a katalogda hali mavjudligiga bog‘liq — botda tekshiring.",
+    question: "Ijara muddatini uzaytirsam bo‘ladimi?",
+    answer: "Ha, muddat tugamagan bo‘lsa. Ijara sahifasida «Tarix»ni oching, giftni topib, «Uzaytirish»ni bosing. Buni oxirgi soatga qoldirmang: uzaytirish vaqtincha yopiq bo‘lishi mumkin.",
   },
   {
     question: "Bu Telegramning o‘z funksiyasimi?",
@@ -588,9 +593,9 @@ const ruFaq = [
       "Это возможность взять коллекционный подарок на выбранный срок, не покупая насовсем. По окончании срока подарок возвращается.",
   },
   {
-    question: "Насколько аренда дешевле покупки?",
+    question: "Аренда дешевле покупки?",
     answer:
-      "Вы платите не полную стоимость актива, а только время использования — поэтому сумма заметно меньше. Точная цена зависит от подарка и срока.",
+      "На короткий срок да: вы платите не полную стоимость подарка, а только за время пользования. Точная цена зависит от подарка и числа дней.",
   },
   {
     question: "Можно ли продать арендованный подарок?",
@@ -607,16 +612,16 @@ const ruFaq = [
   },
   {
     question: "Какие способы оплаты принимаются?",
-    answer: "UzCard, Humo, Click, Payme, Uzum или Paynet — в сумах; в рублях есть СБП.",
+    answer: `В сумах: QR-код, перевод с UzCard или HUMO, баланс магазина, Click, Payme, Uzum и Paynet. При оплате последними четырьмя к цене добавляется ${GATEWAY_MARKUP_PERCENT}%. В рублях есть СБП.`,
   },
   {
     question: "Когда арендованный подарок появится?",
     answer:
-      "После оплаты аренда активируется в блокчейне, затем вы подключаете её к Fragment: fragment.com в браузере → Connect Wallet → TON Connect, полученную ссылку вставляете в бот. После этого подарок отображается на вашем аккаунте.",
+      "Если профиль Telegram подключён, обычно через минуту-две после оплаты: аренда активируется за 30–60 секунд, ещё 10–40 секунд подарок ставится на профиль. Результат придёт и в бот.",
   },
   {
     question: "Можно ли продлить аренду?",
-    answer: "Возможность продления зависит от того, доступен ли подарок в каталоге — уточните в боте.",
+    answer: "Да, пока срок не закончился. Откройте на странице аренды «Историю», найдите подарок и нажмите «Продлить». Не тяните до последнего часа: продление может быть временно закрыто.",
   },
   {
     question: "Это встроенная функция Telegram?",
@@ -631,9 +636,9 @@ const enFaq = [
       "Taking a collectible gift for a chosen period instead of buying it outright. When the term ends, the gift returns.",
   },
   {
-    question: "How much cheaper is renting than buying?",
+    question: "Is renting cheaper than buying?",
     answer:
-      "You pay for the time you use it rather than the asset's full price, so the amount is noticeably lower. The exact price depends on the gift and the term.",
+      "For a short term, yes: you pay for the time you use it rather than the gift’s full price. The exact price depends on the gift and the number of days.",
   },
   {
     question: "Can I sell a rented gift?",
@@ -647,16 +652,16 @@ const enFaq = [
   },
   {
     question: "Which payment methods are accepted?",
-    answer: "UzCard, HUMO, Click, Payme, Uzum or Paynet in so‘m; SBP in roubles.",
+    answer: `In so‘m: QR code, transfer from UzCard or HUMO, store balance, Click, Payme, Uzum and Paynet. The last four add ${GATEWAY_MARKUP_PERCENT}% to the price. In roubles: SBP.`,
   },
   {
     question: "When does the rented gift appear?",
     answer:
-      "After payment the rental activates on-chain; then you connect it to Fragment: fragment.com in a browser → Connect Wallet → TON Connect, and paste the link into the bot. After that the gift shows on your account.",
+      "If your Telegram profile is connected, usually within a minute or two of paying: the rental activates in 30–60 seconds, and the gift is placed on your profile 10–40 seconds later. The bot sends you the result as well.",
   },
   {
     question: "Can a rental be extended?",
-    answer: "Whether it can be extended depends on the gift still being in the catalogue — check in the bot.",
+    answer: "Yes, as long as the term has not ended. Open “History” on the rental page, find the gift and tap “Extend”. Do not leave it to the last hour, because extending may be temporarily closed.",
   },
   {
     question: "Is this a built-in Telegram feature?",
@@ -669,7 +674,7 @@ export const post: AeoPost = {
   category: "Gifts",
   type: "info",
   datePublished: "2026-09-08",
-  dateModified: "2026-10-06",
+  dateModified: "2026-12-24",
   keywords: [
     "telegram nft sovga ijarasi",
     "nft gift ijaraga olish",
@@ -677,18 +682,6 @@ export const post: AeoPost = {
     "arzon nft sovga telegram",
     "аренда nft подарков telegram",
     "арендовать подарок телеграм",
-  ],
-  howToSteps: [
-    { name: "Botni oching", text: "Telegramda @StarsPaymee_bot ni ishga tushiring." },
-    { name: "Ijara bo‘limini tanlang", text: "NFT sovg‘alar ijarasi bo‘limiga o‘ting." },
-    { name: "Sovg‘ani tanlang", text: "Katalogdan kerakli gift’ni belgilang." },
-    { name: "Muddatni belgilang", text: "E’londagi eng kam va eng ko‘p kun oralig‘ida slayder bilan tanlang." },
-    { name: "To‘lang", text: "UzCard, HUMO, Click, Payme, Uzum yoki Paynet orqali so‘mda yoki SBP orqali rublda." },
-    {
-      name: "Fragment’ga ulang",
-      text: "Ijara faollashgach brauzerda fragment.com → Connect Wallet → TON Connect; chiqqan havolani to‘liq nusxalab botga joylang. Havola bir necha daqiqada eskiradi.",
-    },
-    { name: "Sovg‘ani ko‘ring", text: "Fragment sahifasini yangilang — sovg‘a muddat tugaguncha hisobingizda ko‘rinadi." },
   ],
   locales: {
     uz: {
@@ -701,6 +694,7 @@ export const post: AeoPost = {
       answerTitle: "Qisqa javob",
       Answer: UzAnswer,
       Body: UzBody,
+      howToSteps: stepsUz,
       ctaHeading: "Noyob sovg‘ani sinab ko‘ring",
       ctaBody: "@StarsPaymee_bot — ijara katalogi, so‘mda to‘lov va tezkor yetkazish.",
       faq: uzFaq,
@@ -715,6 +709,7 @@ export const post: AeoPost = {
       answerTitle: "Краткий ответ",
       Answer: RuAnswer,
       Body: RuBody,
+      howToSteps: stepsRu,
       ctaHeading: "Попробуйте редкий подарок",
       ctaBody: "@StarsPaymee_bot — каталог аренды, оплата в сумах и быстрая выдача.",
       faq: ruFaq,
@@ -729,6 +724,7 @@ export const post: AeoPost = {
       answerTitle: "Short answer",
       Answer: EnAnswer,
       Body: EnBody,
+      howToSteps: stepsEn,
       ctaHeading: "Try a rare gift",
       ctaBody: "@StarsPaymee_bot — rental catalogue, payment in so‘m and fast delivery.",
       faq: enFaq,

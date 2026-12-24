@@ -1,8 +1,9 @@
-import { InlineCta, KeyFacts, Steps, Step, InfoGrid, InfoCard } from "@/components/blog/aeo-blocks";
+import { CompareTable, InlineCta, KeyFacts, Steps, Step, InfoGrid, InfoCard } from "@/components/blog/aeo-blocks";
 import { GamPaySeriesNav } from "@/components/blog/gampay-series-nav";
 import type { GameInfo } from "@/lib/games";
 import type { AeoPost, FaqItem } from "@/lib/blog-aeo/types";
 import { GEMPAY_URL } from "@/lib/site";
+import { formatUzs, gatewayPriceUzs, GATEWAY_MARKUP_PERCENT } from "@/lib/products";
 
 /**
  * O'yin to'ldirish maqolalari uchun umumiy qatlam.
@@ -20,6 +21,66 @@ import { GEMPAY_URL } from "@/lib/site";
 
 /** So'mda to'lov — barcha o'yinlarda bir xil. */
 const PAYMENT_METHODS = "UzCard, HUMO, Click, Payme, Uzum, Paynet";
+
+/** Maqola matnidagi summa: inglizchada minglar vergul bilan (65,000 UZS), boshqa tillarda bo‘sh joy bilan. */
+export function uzsText(value: number, locale: "uz" | "ru" | "en"): string {
+  const s = formatUzs(value, locale);
+  return locale === "en" ? s.replace(/(\d) (?=\d{3})/g, "$1,") : s;
+}
+
+/**
+ * To'lov usuliga qarab narxga nima qo'shiladi — o'yin maqolalari uchun bitta manba.
+ * Foiz `lib/products.ts` dan olinadi (do'konning ochiq /api/payment-methods ro'yxati).
+ * O'yin narxining o'zi yozilmaydi: u dollar kursi bilan o'zgaradi (`lib/games.ts` izohi).
+ */
+export function GameFee({ locale }: { locale: "uz" | "ru" | "en" }) {
+  const pct = `+${GATEWAY_MARKUP_PERCENT}%`;
+  const base = uzsText(50_000, locale);
+  const paid = uzsText(gatewayPriceUzs(50_000), locale);
+  if (locale === "ru") {
+    return (
+      <>
+        <CompareTable
+          headers={["Способ оплаты", "Добавится к цене", "На что смотреть"]}
+          rows={[
+            ["QR-код, перевод на карту, баланс магазина", "Ничего", "Отправьте ровно ту сумму, что в заказе"],
+            ["Click, Payme", pct, "VPN должен быть выключен"],
+            ["Uzum Bank, Paynet", pct, "Подтвердите платёж в этом приложении"],
+          ]}
+        />
+        <p>Например, если пакет стоит {base}, через Click вы заплатите {paid}. Эта надбавка видна отдельной строкой ещё до оплаты. Хотите сэкономить — выбирайте QR или перевод с UzCard или HUMO.</p>
+      </>
+    );
+  }
+  if (locale === "en") {
+    return (
+      <>
+        <CompareTable
+          headers={["Payment method", "Added to the price", "What to watch for"]}
+          rows={[
+            ["QR code, card transfer, store balance", "Nothing", "Send exactly the amount shown in the order"],
+            ["Click, Payme", pct, "Turn your VPN off"],
+            ["Uzum Bank, Paynet", pct, "Confirm the payment inside that app"],
+          ]}
+        />
+        <p>For example, if a pack costs {base}, you pay {paid} through Click. The fee is shown on its own line before you pay. To save money, choose QR or a transfer from UzCard or HUMO.</p>
+      </>
+    );
+  }
+  return (
+    <>
+      <CompareTable
+        headers={["To‘lov usuli", "Narxga qo‘shiladi", "Nimaga e’tibor berasiz"]}
+        rows={[
+          ["QR-kod, karta o‘tkazmasi, do‘kondagi balans", "Hech narsa", "Buyurtmadagi summani aynan yuboring"],
+          ["Click, Payme", pct, "VPN o‘chiq bo‘lsin"],
+          ["Uzum Bank, Paynet", pct, "To‘lovni o‘sha ilovaning ichida tasdiqlang"],
+        ]}
+      />
+      <p>Masalan, paket {base} tursa, Click orqali {paid} to‘laysiz. Bu haq to‘lashdan oldin alohida qatorda ko‘rinadi. Tejamoqchi bo‘lsangiz, QR yoki UzCard va HUMO’dan karta o‘tkazmasini tanlang.</p>
+    </>
+  );
+}
 
 type Copy = {
   /** Qisqa javob — AnswerBox uchun (40–60 so'z). */
