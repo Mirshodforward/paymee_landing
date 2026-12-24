@@ -1,10 +1,14 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import { Picture } from "@/components/ui/picture";
+import { Qr } from "@/components/ui/qr";
 import { ANDROID_APK } from "@/lib/app-download";
 import { hreflangAlternates } from "@/lib/hreflang-alternates";
-import { getSiteUrl, siteConfig } from "@/lib/site";
+import { duoImage } from "@/lib/phone-images";
+import { apkQr } from "@/lib/qr-codes";
+import { WEB_STORE_URL, getSiteUrl, siteConfig } from "@/lib/site";
 import { botDeepLink } from "@/lib/telegram-deeplink";
+import "../../home.css";
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -51,15 +55,21 @@ export default async function ApkPage({ params }: Props) {
   const t = await getTranslations({ locale, namespace: "apk" });
 
   const benefits = [
-    { title: t("b1Title"), body: t("b1Body"), icon: "📱" },
-    { title: t("b2Title"), body: t("b2Body"), icon: "💳" },
-    { title: t("b3Title"), body: t("b3Body"), icon: "🔑" },
+    { title: t("b1Title"), body: t("b1Body") },
+    { title: t("b2Title"), body: t("b2Body") },
+    { title: t("b3Title"), body: t("b3Body") },
   ];
-  const steps = [
+  const android = [
     { title: t("s1Title"), body: t("s1Body") },
     { title: t("s2Title"), body: t("s2Body") },
     { title: t("s3Title"), body: t("s3Body") },
     { title: t("s4Title"), body: t("s4Body") },
+  ];
+  const iphone = [
+    { title: t("i1Title"), body: t("i1Body") },
+    { title: t("i2Title"), body: t("i2Body") },
+    { title: t("i3Title"), body: t("i3Body") },
+    { title: t("i4Title"), body: t("i4Body") },
   ];
   const notes = [
     { title: t("updateTitle"), body: t("updateBody") },
@@ -67,124 +77,112 @@ export default async function ApkPage({ params }: Props) {
   ];
 
   return (
-    <div className="apk-page">
-      <section className="sec apk-hero">
-        <div className="wrap apk-hero-grid">
-          <div className="rv">
-            <div className="kicker">{t("kicker")}</div>
-            <h1 className="h2 apk-h1">{t("h1")}</h1>
-            <p className="sec-sub apk-lead">{t("lead")}</p>
-
-            <a
-              className="btn btn-grad mag apk-dl"
-              data-cta="apk-download"
-              href={ANDROID_APK.url}
-              rel="noopener"
-            >
-              <DownloadIcon />
-              {t("download")}
-            </a>
-            <p className="apk-file">
-              {t("fileMeta", { version: ANDROID_APK.version, size: ANDROID_APK.sizeMb })}
+    <>
+      <section className="app app-top">
+        <div className="box app-grid">
+          <div className="app-copy">
+            <h1>{t("h1")}</h1>
+            <p className="hero-lead">{t("lead")}</p>
+            <div className="hero-cta">
+              <a className="btn btn-white btn-xl" data-cta="apk-download" href={ANDROID_APK.url} rel="noopener">
+                <DownloadIcon />
+                {t("download")}
+              </a>
+              <a className="btn btn-line btn-xl" href="#iphone">
+                {t("iosTitle")}
+              </a>
+            </div>
+            <p className="app-file">
+              <b>{t("fileMeta", { version: ANDROID_APK.version, size: ANDROID_APK.sizeMb })}</b>
+              {t("fileNote")}
             </p>
-            <p className="apk-file-note">{t("fileNote")}</p>
-          </div>
-
-          <div className="apk-shot rv" style={{ "--d": ".1s" } as React.CSSProperties}>
-            <div className="phone">
-              <div className="screen">
-                <span className="isl" aria-hidden />
-                <Image
-                  className="screen-shot"
-                  src="/app-screen.png"
-                  alt=""
-                  width={640}
-                  height={1387}
-                  sizes="300px"
-                  priority
-                />
-              </div>
+            <div className="scan">
+              <Qr code={apkQr(locale)} label={t("qrLabel")} />
+              <p>
+                <b>{t("qrTitle")}</b>
+                {t("qrBody")}
+              </p>
             </div>
           </div>
-        </div>
-      </section>
-
-      <section className="sec apk-sec">
-        <div className="wrap">
-          <div className="sec-head rv">
-            <h2 className="h2">{t("benefitsTitle")}</h2>
-          </div>
-          <div className="apk-grid">
-            {benefits.map((b, i) => (
-              <div
-                key={b.title}
-                className="cell spot rv"
-                style={{ "--d": `${i * 0.07}s` } as React.CSSProperties}
-              >
-                <div className="apk-ic" aria-hidden>
-                  {b.icon}
-                </div>
-                <h3 className="h3">{b.title}</h3>
-                <p>{b.body}</p>
-              </div>
-            ))}
+          <div className="app-art">
+            <Picture
+              {...duoImage("apk", locale)}
+              alt={t("shotAlt")}
+              sizes="(min-width: 960px) min(42vw, 540px), min(86vw, 400px)"
+              eager
+            />
           </div>
         </div>
       </section>
 
-      <section className="sec apk-sec">
-        <div className="wrap">
-          <div className="sec-head rv">
+      <section className="part" id="ornatish">
+        <div className="box">
+          <div className="part-head">
             <h2 className="h2">{t("stepsTitle")}</h2>
           </div>
-          <ol className="apk-steps">
-            {steps.map((s, i) => (
-              <li
-                key={s.title}
-                className="apk-step rv"
-                style={{ "--d": `${i * 0.06}s` } as React.CSSProperties}
-              >
-                <span className="apk-step-n" aria-hidden>
-                  {i + 1}
-                </span>
-                <div>
-                  <h3 className="h3">{s.title}</h3>
-                  <p>{s.body}</p>
-                </div>
-              </li>
-            ))}
-          </ol>
+          <div className="ins">
+            <div>
+              <h3>{t("androidTitle")}</h3>
+              <Steps items={android} />
+            </div>
+            <div id="iphone">
+              <h3>{t("iosTitle")}</h3>
+              <p>{t("iosLead")}</p>
+              <Steps items={iphone} />
+              <a className="btn btn-ghost" href={WEB_STORE_URL} target="_blank" rel="noopener noreferrer">
+                {t("iosCta")}
+              </a>
+            </div>
+          </div>
         </div>
       </section>
 
-      <section className="sec apk-sec">
-        <div className="wrap">
-          <div className="apk-notes">
-            {notes.map((n) => (
-              <div key={n.title} className="apk-note rv">
-                <h3 className="h3">{n.title}</h3>
-                <p>{n.body}</p>
+      <section className="part part-top">
+        <div className="box split">
+          <div className="split-head">
+            <h2 className="h2">{t("benefitsTitle")}</h2>
+          </div>
+          <dl className="why">
+            {[...benefits, ...notes].map((b) => (
+              <div key={b.title}>
+                <dt>{b.title}</dt>
+                <dd>{b.body}</dd>
               </div>
             ))}
-          </div>
-
-          <div className="apk-bot rv">
-            <div>
-              <h2 className="h3">{t("ctaTitle")}</h2>
-              <p>{t("ctaBody")}</p>
-            </div>
-            <a
-              className="btn btn-ghost mag"
-              data-cta="apk-bot"
-              href={botDeepLink({ page: "home", placement: "cta" })}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              {t("ctaBtn")}
-            </a>
-          </div>
+          </dl>
         </div>
       </section>
-    </div>
+
+      <section className="part part-top">
+        <div className="box biz">
+          <div>
+            <h2 className="h2">{t("ctaTitle")}</h2>
+            <p className="sec-sub">{t("ctaBody")}</p>
+          </div>
+          <a
+            className="btn btn-grad btn-xl"
+            data-cta="apk-bot"
+            href={botDeepLink({ page: "home", placement: "cta" })}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {t("ctaBtn")}
+          </a>
+        </div>
+      </section>
+    </>
+  );
+}
+
+function Steps({ items }: { items: { title: string; body: string }[] }) {
+  return (
+    <ol>
+      {items.map((s) => (
+        <li key={s.title}>
+          <b>{s.title}</b>
+          <span>{s.body}</span>
+        </li>
+      ))}
+    </ol>
   );
 }

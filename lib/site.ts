@@ -42,6 +42,9 @@ export const TELEGRAM_API_BOT_URL = "https://t.me/starspaymee_api_bot";
  */
 export const GEMPAY_URL = "https://www.gempay.uz/";
 
+/** Do'kon brauzerda. iPhone'da shu manzil bosh ekranga qo'shiladi. */
+export const WEB_STORE_URL = "https://web.starstg.uz/";
+
 export function getSiteUrl(): string {
   return SITE_URL_PUBLIC.replace(/\/$/, "");
 }

@@ -19,6 +19,14 @@ const nextConfig: NextConfig = {
     minimumCacheTTL: 2678400, // 31 kun — logotip kabi o‘zgarmas rasmlar uchun
   },
 
+  /** Telefon suratlari va do'kon ikonkalari: papkada versiya bor (`v1`), fayl hech qachon o'zgarmaydi. */
+  async headers() {
+    return ["/phone/:path*", "/shop/:path*"].map((source) => ({
+      source,
+      headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
+    }));
+  },
+
   /**
    * Birlashtirilgan bloglarning eski URL’lari — doimiy yo‘naltirish.
    *

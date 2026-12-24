@@ -284,36 +284,21 @@ export function V2Nav({
             <span className="logo2-mark" aria-hidden="true">
               <Image
                 className="logo2-img"
-                src="/logo-mark-clear.png"
-                alt="StarsPaymee logotipi"
+                src="/shop/v1/star-120.webp"
+                alt=""
                 width={120}
                 height={120}
-                sizes="56px"
+                unoptimized
                 loading="eager"
-                fetchPriority="high"
               />
             </span>
-            <span>
-              <span className="gt">Stars</span>Paymee
-            </span>
+            <span>StarsPaymee</span>
           </Link>
 
           <nav className="nav2-links" aria-label="Asosiy menyu">
             {NAV_MENUS.map(renderMenu)}
             {renderGamesMenu()}
-            {/* Desktopda faqat ikkita bo'lim havolasi — qolgani menyularda
-                va drawerda; aks holda panel to'lib ketadi. */}
-            {/* Sharhlar — ijtimoiy dalil, shuning uchun anchorlar ichida
-                birinchi va oxirigacha ko'rinadigani. */}
-            <a className="nav2-plain nav2-keep" href={hashHref("#izohlar")}>
-              {t("navReviews")}
-            </a>
-            <a className="nav2-plain" href={hashHref("#qanday")}>
-              {labels.how}
-            </a>
-            <a className="nav2-plain" href={hashHref("#faq")}>
-              {labels.faq}
-            </a>
+            {/* Bo'limlarga havolalar (sharhlar, qanday ishlaydi, FAQ) faqat drawerda. */}
             <Link href="/blog" aria-current={activeBlog ? "page" : undefined}>
               {labels.blog}
             </Link>

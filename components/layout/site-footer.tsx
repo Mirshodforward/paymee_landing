@@ -60,7 +60,7 @@ export async function SiteFooter({ page = "home" }: { page?: DeepLinkPage } = {}
             rel="noopener noreferrer"
             className="mt-2 block text-[#229ED9] hover:text-sky-300"
           >
-            {telegramBotUrl.replace(/^https?:\/\//, "")}
+            @StarsPaymee_bot
           </a>
           <p className="mt-6 text-xs uppercase tracking-wider text-slate-500">{f("supportHeading")}</p>
           <a
@@ -69,7 +69,7 @@ export async function SiteFooter({ page = "home" }: { page?: DeepLinkPage } = {}
             rel="noopener noreferrer"
             className="mt-2 block text-[#229ED9] hover:text-sky-300"
           >
-            {telegramSupportUrl.replace(/^https?:\/\//, "")}
+            @StarsPaymeeSupport
           </a>
         </address>
       </div>

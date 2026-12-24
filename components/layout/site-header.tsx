@@ -42,18 +42,18 @@ export async function SiteHeader({
 
   return (
     <header className="site-header sticky top-0 z-50 border-b border-slate-200/80 bg-white/90 pt-[env(safe-area-inset-top)] backdrop-blur-xl dark:border-slate-800/80 dark:bg-slate-950/90">
-      <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-2 px-3 sm:h-16 sm:gap-3 sm:px-6 lg:h-28 lg:gap-4">
+      <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-2 px-3 sm:h-16 sm:gap-3 sm:px-6 lg:h-20 lg:gap-4">
         <Link
           href="/"
           className="flex min-w-0 max-w-[58%] shrink items-center gap-2.5 text-[15px] font-semibold tracking-tight text-slate-900 sm:max-w-none sm:gap-3 sm:text-base lg:gap-3.5 lg:text-lg dark:text-white"
         >
           <Image
-            src="/logo-mark-clear.png"
+            src="/shop/v1/star-240.webp"
             alt={`${siteConfig.name} logotipi`}
             width={120}
             height={120}
-            sizes="(min-width: 1024px) 120px, 44px"
-            className="h-11 w-11 shrink-0 object-contain drop-shadow-sm sm:h-14 sm:w-14 lg:h-[120px] lg:w-[120px]"
+            sizes="48px"
+            className="h-10 w-10 shrink-0 object-contain sm:h-12 sm:w-12"
             loading="eager"
             fetchPriority="high"
           />

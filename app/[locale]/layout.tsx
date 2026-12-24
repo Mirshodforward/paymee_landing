@@ -5,7 +5,7 @@ import { NextIntlClientProvider } from "next-intl";
 import { getMessages, setRequestLocale, getTranslations } from "next-intl/server";
 import { notFound } from "next/navigation";
 import type { Viewport } from "next";
-import { Geist, Syne, Space_Mono } from "next/font/google";
+import { Onest } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { TelegramClickTracker } from "@/components/analytics/telegram-click-tracker";
@@ -22,24 +22,11 @@ import "../globals.css";
 
 const brandLogoPath = "/logo-512.png";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+// Do'konning o'z shrifti: lotin va kirill bitta oilada, shuning uchun ruscha
+// sarlavhalar ham zaxira shriftga tushib qolmaydi.
+const onest = Onest({
+  variable: "--font-onest",
   subsets: ["latin"],
-  display: "swap",
-});
-
-// V2 «Aurora» dizayni uchun display va mono fontlar.
-const syne = Syne({
-  variable: "--font-syne",
-  subsets: ["latin"],
-  weight: ["600", "700", "800"],
-  display: "swap",
-});
-
-const spaceMono = Space_Mono({
-  variable: "--font-space-mono",
-  subsets: ["latin"],
-  weight: ["400", "700"],
   display: "swap",
 });
 
@@ -227,7 +214,7 @@ export default async function LocaleLayout({ children, params }: Props) {
   return (
     <html
       lang={htmlLangFor(locale)}
-      className={`${geistSans.variable} ${syne.variable} ${spaceMono.variable} scroll-smooth antialiased`}
+      className={`${onest.variable} scroll-smooth antialiased`}
     >
       {/* RSS discovery — React 19 buni <head> ga ko‘taradi (barcha sahifalarda). */}
       <link

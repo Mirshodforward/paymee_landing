@@ -65,10 +65,12 @@ export function V2ReviewsSection({ kicker, title, subtitle, data, locale, labels
     <section className="sec rev-sec" id="izohlar">
       <div className="wrap">
         <div className="sec-head center rv">
-          <div className="kicker">
-            {kicker}
-            <StarIcon />
-          </div>
+          {variant === "deck" ? null : (
+            <div className="kicker">
+              {kicker}
+              <StarIcon />
+            </div>
+          )}
           <h2 className="h2">{title}</h2>
           <p className="sec-sub">{subtitle}</p>
           {rating.count > 0 && variant !== "deck" ? (

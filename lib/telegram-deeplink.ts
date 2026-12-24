@@ -69,7 +69,9 @@ export type DeepLinkPlacement =
   | "footer"
   | "article"
   | "card"
-  | "sticky";
+  | "sticky"
+  /** QR kod — kompyuterdan telefonga o‘tganlar. */
+  | "qr";
 
 export type DeepLinkOptions = {
   page: DeepLinkPage;
