@@ -151,6 +151,10 @@ function UzBody() {
           Tug‘ilgan kun, yubiley, Yangi yil, 8-mart yoki shunchaki syurpriz.
         </InfoCard>
       </InfoGrid>
+      <p>
+        Yangi yilga bir necha do‘stni tabriklamoqchi bo‘lsangiz, jami summa va tayyor tabriklar{" "}
+        <Link href="/blog/yangi-yilga-telegram-premium-sovga">uch kishiga Premium</Link> maqolasida.
+      </p>
 
       <h2 id="bilish">Rejalashtirishdan oldin bilib qo‘yish kerak</h2>
       <KeyFacts label="Uch nuqta">
@@ -287,6 +291,10 @@ function RuBody() {
           День рождения, годовщина, Новый год, 8 марта или сюрприз без повода.
         </InfoCard>
       </InfoGrid>
+      <p>
+        Поздравляете с Новым годом нескольких друзей? Общая сумма и готовые тексты есть в статье{" "}
+        <Link href="/blog/yangi-yilga-telegram-premium-sovga">о Premium для троих</Link>.
+      </p>
 
       <h2 id="bilish">Что учесть до планирования</h2>
       <KeyFacts label="Три момента">
@@ -423,6 +431,10 @@ function EnBody() {
           A birthday, an anniversary, New Year, 8 March or a surprise for no reason.
         </InfoCard>
       </InfoGrid>
+      <p>
+        Sending New Year gifts to several friends? The totals and ready-made greetings are in{" "}
+        <Link href="/blog/yangi-yilga-telegram-premium-sovga">Premium for three</Link>.
+      </p>
 
       <h2 id="bilish">What to settle before scheduling</h2>
       <KeyFacts label="Three points">

@@ -33,6 +33,7 @@ for (const [slug, keywords, expected] of cases) {
 
 test("coverTitle strips pictographs, variation selectors and ZWJ, collapses whitespace", () => {
   assert.equal(coverTitle("Robux 🎮 sotib olish"), "Robux sotib olish");
+  assert.equal(coverTitle("Premium: 479 700 so‘mdan"), "Premium: 479\u00a0700 so‘mdan");
   assert.equal(coverTitle("  Stars ⭐️ narxi 👨‍👩‍👧  "), "Stars narxi");
   assert.equal(coverTitle("Robux sotib olish: «Gift Card»"), "Robux sotib olish: «Gift Card»");
   assert.equal(coverTitle("Покупка 🚀 Robux"), "Покупка Robux");

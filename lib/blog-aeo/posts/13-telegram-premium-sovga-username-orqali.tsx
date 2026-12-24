@@ -149,6 +149,10 @@ function UzBody() {
         uchun esa <b>6 yoki 12 oylik</b> obuna qadrliroq tuhfa bo‘ladi — 12 oylik oyiga hisoblaganda eng tejamkor.
       </p>
       <p>
+        Yangi yil kechasi bir necha odamga yubormoqchimisiz? Jami summa va sovg‘ani 1-yanvar 00:00 ga qo‘yish tartibi{" "}
+        <Link href="/blog/yangi-yilga-telegram-premium-sovga">uch kishiga Yangi yil sovg‘asi</Link> maqolasida.
+      </p>
+      <p>
         Qarang: <Link href="/blog/telegram-premium-eng-oson-usul">Premium olishning eng oson usuli</Link>,{" "}
         <Link href="/blog/telegram-premium-narxi-ozbekistonda-2026">narxlar</Link> va{" "}
         <Link href="/blog/telegram-gifts-qanday-yuboriladi-qollanma">Telegram sovg‘alarini yuborish</Link>.
@@ -298,6 +302,10 @@ function RuBody() {
         <b>6 или 12 месяцев</b>, причём годовой в пересчёте на месяц самый выгодный.
       </p>
       <p>
+        Дарите на Новый год сразу нескольким людям? Общая сумма и доставка 1 января в 00:00 разобраны в статье{" "}
+        <Link href="/blog/yangi-yilga-telegram-premium-sovga">о новогоднем Premium для троих</Link>.
+      </p>
+      <p>
         Смотрите: <Link href="/blog/telegram-premium-eng-oson-usul">самый простой способ купить Premium</Link>,{" "}
         <Link href="/blog/telegram-premium-narxi-ozbekistonda-2026">цены</Link> и{" "}
         <Link href="/blog/telegram-gifts-qanday-yuboriladi-qollanma">отправка подарков Telegram</Link>.
@@ -442,6 +450,10 @@ function EnBody() {
       <p>
         For a first gift, <b>3 months</b> is a good start. For a close friend or family member <b>6 or 12 months</b>{" "}
         lands better — and the yearly pack is the cheapest per month.
+      </p>
+      <p>
+        Sending New Year gifts to several people? The total and how to schedule delivery for 1 January, 00:00 are in{" "}
+        <Link href="/blog/yangi-yilga-telegram-premium-sovga">New Year Premium for three friends</Link>.
       </p>
       <p>
         See also: <Link href="/blog/telegram-premium-eng-oson-usul">the easiest way to buy Premium</Link>,{" "}

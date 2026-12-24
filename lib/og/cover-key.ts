@@ -68,5 +68,7 @@ export function coverTitle(title: string): string {
   return title
     .replace(/\p{Extended_Pictographic}|\uFE0F|\u200D/gu, "")
     .replace(/\s+/g, " ")
+    // «479 700» ikki qatorga bo'linib, «479» bo'lib o'qilmasin
+    .replace(/(\d) (?=\d{3}(?!\d))/g, "$1\u00a0")
     .trim();
 }
