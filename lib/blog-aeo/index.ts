@@ -312,6 +312,11 @@ import { post as p294 } from "./posts/294-nft-ijara-click-payme-orqali-tolash";
 import { post as p295 } from "./posts/295-yangi-yilga-telegram-premium-sovga";
 import { post as p296 } from "./posts/296-telegram-premium-3-oylik-yoki-6-oylik";
 import { post as p297 } from "./posts/297-rossiyadan-telegram-premium-sbp";
+// 2026-12-25 (qo‘lda yozilgan): Premium — iPhone, Android, PremiumBot, Uzum Bank
+import { post as p298 } from "./posts/298-iphone-telegram-premium-olish";
+import { post as p299 } from "./posts/299-android-telegram-premium-olish";
+import { post as p300 } from "./posts/300-premiumbot-ishlamayapti";
+import { post as p301 } from "./posts/301-uzum-bank-orqali-telegram-premium";
 // Gift marketlar nomidan yozadigan soxta akkauntlar (Telegram ogohlantirishi)
 
 /** Barcha AEO-optimized maqolalar (sana bo‘yicha yangidan eskiga). */
@@ -532,6 +537,10 @@ export const aeoPosts: RegisteredPost[] = [
   p295,
   p296,
   p297,
+  p298,
+  p299,
+  p300,
+  p301,
 ].sort((a, b) => (a.datePublished < b.datePublished ? 1 : a.datePublished > b.datePublished ? -1 : 0));
 
 const bySlug = new Map(aeoPosts.map((p) => [p.slug, p]));
