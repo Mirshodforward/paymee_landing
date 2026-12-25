@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useRef, useState, type CSSProperties } from "react";
-import { CalendarClock, PackageCheck, Star, Users } from "lucide-react";
 
 /**
  * `/instagram` dagi raqamlar — ANIQ va JONLI (egasining so'rovi, 2026-09-27).
@@ -31,7 +30,6 @@ const FIELDS: Record<Exclude<LiveStatId, "years">, { key: string; max: number }>
 
 const POLL_MS = 30_000;
 const COUNT_MS = 900;
-const STAT_ICONS = { stars: Star, orders: PackageCheck, users: Users, years: CalendarClock };
 
 /** `formatStatNumber` (lib/live-stats.ts) bilan aynan bir xil — server va brauzer matni mos kelsin. */
 function fmt(value: number, locale: string): string {
@@ -70,9 +68,8 @@ function useCountUp(target: number, entered: boolean): number {
   return entered ? shown : target;
 }
 
-function Stat({ id, value, label, locale, entered }: LiveStatTile & { locale: string; entered: boolean }) {
+function Stat({ value, label, locale, entered }: LiveStatTile & { locale: string; entered: boolean }) {
   const shown = useCountUp(value, entered);
-  const Icon = STAT_ICONS[id];
   // Son o'zgarganini render paytida aniqlaymiz (effect'da emas) — bir lahza yonadi
   const [prev, setPrev] = useState(value);
   const [bump, setBump] = useState(false);
@@ -83,12 +80,9 @@ function Stat({ id, value, label, locale, entered }: LiveStatTile & { locale: st
 
   return (
     <div className="ig-stat">
-      <div className="ig-stat-value">
-        <Icon className={`ig-stat-icon is-${id}`} size={18} strokeWidth={2.1} aria-hidden="true" />
-        <b className={bump ? "is-bump" : undefined} onAnimationEnd={() => setBump(false)}>
-          {fmt(shown, locale)}
-        </b>
-      </div>
+      <b className={bump ? "is-bump" : undefined} onAnimationEnd={() => setBump(false)}>
+        {fmt(shown, locale)}
+      </b>
       <span>{label}</span>
     </div>
   );

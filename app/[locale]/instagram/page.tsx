@@ -1,26 +1,32 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import Image from "next/image";
+import type { ReactNode } from "react";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import { QrCode } from "lucide-react";
 import { Link } from "@/i18n/navigation";
-import { ArrowRight, ArrowUpRight, QrCode } from "lucide-react";
-import { TelegramIcon } from "@/components/v2/icons";
+import { AngelBear } from "@/components/insta/angel-bear";
 import { AnimatedRating } from "@/components/insta/animated-rating";
-import { ProductStar } from "@/components/insta/product-star";
 import { LiveStats, type LiveStatTile } from "@/components/insta/live-stats";
-import { ReviewCard } from "@/components/v2/review-card";
-import { ReviewStack } from "@/components/insta/review-stack";
+import { ProductStar } from "@/components/insta/product-star";
+import { TelegramIcon } from "@/components/v2/icons";
+import { Stars, cleanName, productLabel } from "@/components/v2/review-card";
+import { FEATURED_GIFT } from "@/lib/featured-gift";
 import { getLandingStats } from "@/lib/live-stats";
-import { STATS } from "@/lib/products";
+import { GATEWAY_MARKUP_PERCENT, STATS, formatAmount, formatUzs, gatewayPriceUzs } from "@/lib/products";
 import { getReviews, hasRating, ratingRows } from "@/lib/reviews";
-import { PUBLIC_API_BASE, SOCIAL_LINKS, getSiteUrl, getTelegramBotUrl, getTelegramSupportUrl, siteConfig } from "@/lib/site";
-import { buildStartPayload, type DeepLinkPlacement, type DeepLinkProduct } from "@/lib/telegram-deeplink";
+import { PUBLIC_API_BASE, SOCIAL_LINKS, getSiteUrl, getTelegramSupportUrl, siteConfig } from "@/lib/site";
+import { botDeepLink, type DeepLinkPlacement, type DeepLinkProduct } from "@/lib/telegram-deeplink";
 import "./instagram.css";
 
 /**
- * `/instagram` — Instagram reklamasi uchun bitta sahifali landing.
+ * `/instagram` — Instagram reklamasidan kelganlar uchun bitta sahifa.
  *
- * Reklama manbasi Telegram /start payloadida w_instagram_<joy> orqali uzatiladi.
- * Landing noindex va jonli ko'rsatkichlar backenddan olinadi.
+ * Birinchi ekran yangi sovg‘aniki (lib/featured-gift.ts): ayiqcha, narx, tugma.
+ * Do‘konning qolgan qismi pastda. Sahifa noindex, jonli raqamlar backenddan.
+ *
+ * Havolalar: bot hisoboti (vercel.starstg.uz/biznes/instagram) faqat
+ * `w_instagram_` + nav | hero | card | cta | sticky manbalarini sanaydi —
+ * boshqa joy nomi qo‘shilsa, u bosishlar hisobotga tushmaydi.
  */
 
 type Props = { params: Promise<{ locale: string }> };
@@ -28,12 +34,16 @@ type Props = { params: Promise<{ locale: string }> };
 // 6 soat (2026-11-14): Vercel ISR yozish limiti
 export const revalidate = 21600;
 
+// Instagram ichidagi brauzerning yuqori qatori ham tun rangida
+export const viewport: Viewport = { themeColor: "#0b1f57" };
+
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "insta" });
-  const title = t("metaTitle");
+  const title = t("metaTitle", { price: formatUzs(FEATURED_GIFT.viaBotUzs, locale) });
   const description = t("metaDescription");
   const url = `${getSiteUrl()}/${locale}/instagram`;
+  const image = { url: `/insta/farishta/og-${locale}.jpg`, width: 1200, height: 630, alt: t("heroTitle") };
   return {
     title: { absolute: title },
     description,
@@ -46,19 +56,24 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       siteName: siteConfig.name,
       title,
       description,
+      images: [image],
     },
-    twitter: { card: "summary_large_image", title, description },
+    twitter: { card: "summary_large_image", title, description, images: [image.url] },
   };
 }
 
-// Botning Telegram bo'limidagi tartib va brand-icons rasmlari.
-type TelegramProduct = { label: string; icon: string; product?: DeepLinkProduct };
+const GIFT: DeepLinkProduct = { kind: "gift", slug: FEATURED_GIFT.slug };
+const GAMES: DeepLinkProduct = { kind: "section", key: "games" };
 
-const PRODUCTS: TelegramProduct[] = [
+type TelegramCard = { label: string; icon: string; product?: DeepLinkProduct };
+
+const TELEGRAM_CARDS: TelegramCard[] = [
   { label: "iconStars", icon: "stars", product: { kind: "stars", amount: 50 } },
   { label: "iconPremium", icon: "premium", product: { kind: "premium", months: 3 } },
-  { label: "pGift", icon: "gifts" },
-  { label: "pNft", icon: "nft" },
+  { label: "pGift", icon: "gifts", product: { kind: "section", key: "gifts" } },
+  { label: "pNft", icon: "nft", product: { kind: "section", key: "nft" } },
+  { label: "pBoost", icon: "boost", product: { kind: "section", key: "boost" } },
+  { label: "pRent", icon: "rent" },
 ];
 
 // GamPay katalogi. Mobile Legends mintaqalari botda bitta karta ichida tanlanadi.
@@ -99,24 +114,36 @@ const GAMES_AND_APPS = [
 
 const PAYMENT_METHODS = [
   { id: "uzqr", name: "UzQR", Icon: QrCode },
+  { id: "card", name: "Uzcard / HUMO", image: "uzcardlogo.png" },
   { id: "click", name: "Click", image: "clicklog.png" },
   { id: "payme", name: "Payme", image: "paymeelogo.png" },
   { id: "uzum", name: "Uzum Bank", image: "uzumbanklogo.png" },
   { id: "paynet", name: "Paynet", image: "paynetapplogo-sm.png" },
   { id: "terminal", label: "payTerminal", image: "paynetbankomat-sm.webp" },
   { id: "sbp", name: "СБП", image: "cbp-logo.png" },
-  { id: "hitpay", name: "HitPay", image: "tj-pay.svg" },
-  { id: "card", name: "Uzcard / HUMO", image: "uzcardlogo.png" },
+  { id: "hitpay", name: "Alif, DC, Eskhata", image: "tj-pay.svg" },
 ] as const;
 
-/** Gradient tugma — hero, oxiri va pastki doimiy qatorda bir xil. */
+const isGiftBuyer = (type?: string) => Boolean(type && type.includes("gift") && type !== "giftcard" && type !== "gift_rent");
+
 function BotButton({ href, label, className = "" }: { href: string; label: string; className?: string }) {
   return (
     <a className={`ig-cta ${className}`.trim()} href={href}>
-      <TelegramIcon className="ig-cta-tg" />
+      <TelegramIcon className="ig-cta-tg" aria-hidden="true" />
       <span>{label}</span>
-      <ArrowRight className="ig-cta-arrow" strokeWidth={2.4} />
     </a>
+  );
+}
+
+/** Uzluksiz qator: ikkinchi nusxa faqat halqa uchun, ekran o‘quvchiga va klaviaturaga yopiq. */
+function Lane({ children, reverse }: { children: ReactNode; reverse?: boolean }) {
+  return (
+    <div className={`ig-lane${reverse ? " is-reverse" : ""}`}>
+      <div className="ig-lane-track">
+        <ul className="ig-lane-set">{children}</ul>
+        <ul className="ig-lane-set ig-lane-copy" aria-hidden="true" inert>{children}</ul>
+      </div>
+    </div>
   );
 }
 
@@ -131,14 +158,20 @@ export default async function InstagramPage({ params }: Props) {
     getReviews(locale),
   ]);
 
-  const botUrl = getTelegramBotUrl();
-  const link = (placement: DeepLinkPlacement, product?: DeepLinkProduct) => {
-    const payload = buildStartPayload({ page: "instagram", placement, product });
-    const start = placement === "nav" || placement === "cta" ? payload.replace(/^ref-/, "xgames-") : payload;
-    return `${botUrl}?start=${encodeURIComponent(start)}`;
-  };
+  const link = (placement: DeepLinkPlacement, product?: DeepLinkProduct) =>
+    botDeepLink({ page: "instagram", placement, product });
+  // Narx qatorda bo‘linmasin
+  const sum = (value: number) => formatUzs(value, locale).replace(/\s/g, "\u00a0");
+  const botKey = (chunks: ReactNode) => <b className="ig-key">{chunks}</b>;
 
-  const telegramCard = ({ label, icon, product }: TelegramProduct) => (
+  const giftPrice = sum(FEATURED_GIFT.viaBotUzs);
+  const ways = [
+    { label: t("rowSpeed"), bot: t("speedBot"), account: t("speedAccount") },
+    { label: t("rowConvert"), bot: t("convertBot"), account: t("convertAccount") },
+    { label: t("rowFriend"), bot: t("friendBot"), account: t("friendAccount") },
+  ];
+
+  const telegramCard = ({ label, icon, product }: TelegramCard) => (
     <li key={icon}>
       <a className="ig-product" href={link("card", product)}>
         {icon === "stars" || icon === "premium" ? (
@@ -150,32 +183,28 @@ export default async function InstagramPage({ params }: Props) {
       </a>
     </li>
   );
-
   const gameCard = ([icon, name]: (typeof GAMES_AND_APPS)[number]) => (
-    <li key={icon} className="ig-product">
-      <Image src={`/insta/games/${icon}.webp`} alt="" width={64} height={64} unoptimized />
-      <span>{name}</span>
+    <li key={icon}>
+      <a className="ig-product" href={link("card", GAMES)}>
+        <Image src={`/insta/games/${icon}.webp`} alt="" width={64} height={64} unoptimized />
+        <span>{name}</span>
+      </a>
     </li>
   );
-
-  const catalog = [
-    ...PRODUCTS.map(telegramCard),
-    ...GAMES_AND_APPS.map(gameCard),
-    telegramCard({ label: "pBoost", icon: "boost" }),
-    telegramCard({ label: "pRent", icon: "rent" }),
-  ];
-  const midpoint = Math.ceil(catalog.length / 2);
-  const catalogRows = [catalog.slice(0, midpoint), catalog.slice(midpoint)];
+  const catalog = [...TELEGRAM_CARDS.map(telegramCard), ...GAMES_AND_APPS.map(gameCard)];
+  const half = Math.ceil(catalog.length / 2);
 
   const showRating = hasRating(reviews.rating);
 
-  // Sharhlar lentasi: sahifa tilidagi (getReviews shuni filtrlaydi) eng yangi 12 ta
-  // TASDIQLANGAN XARIDLI matnli sharh — reklama sahifasida faqat haqiqiy xaridorlar
-  // (botdagi yetkazilgan buyurtmaga bog'langan).
-  // «50 Stars olgan mijoz» — botdagi haqiqiy buyurtmadan; «Premium · 6 oy» → «Premium 6 oy»
+  // Sahifa tilidagi (getReviews filtrlaydi), xaridi botda tasdiqlangan 12 ta sharh;
+  // sovg‘a olganlar oldinda, qolgani yangidan eskiga.
   const buyerLabel = (bought: string | null) =>
     bought ? t("revBought", { product: bought.replace(" · ", " ") }) : t("revBuyer");
-  const revSet = reviews.reviews.filter((r) => r.verified && r.text.trim().length >= 10).slice(0, 12);
+  const buyers = reviews.reviews.filter((r) => r.verified && r.text.trim().length >= 10);
+  const revSet = [
+    ...buyers.filter((r) => isGiftBuyer(r.product?.type)),
+    ...buyers.filter((r) => !isGiftBuyer(r.product?.type)),
+  ].slice(0, 12);
 
   // Faqat backend'dan kelgan raqamlar, aniq — zaxira son hech qachon ko'rinmaydi.
   const tiles: LiveStatTile[] = [];
@@ -193,163 +222,166 @@ export default async function InstagramPage({ params }: Props) {
   ].filter((s) => s.href);
 
   return (
-    <div className="v2 ig ig-campaign">
+    <div className="v2 ig">
       <header className="ig-header">
         <div className="ig-top">
           <Link href="/" className="ig-brand">
-            <Image
-              src="/insta/brand-mark.webp"
-              alt=""
-              width={36}
-              height={36}
-              unoptimized
-              className="ig-brand-mark"
-            />
-            <span className="ig-brand-name">StarsPaymee</span>
+            <Image src="/insta/brand-mark.webp" alt="" width={34} height={34} unoptimized />
+            <span>StarsPaymee</span>
           </Link>
-          <a className="ig-header-link" href={link("nav")} data-cta="ig-nav">
-            <TelegramIcon className="ig-header-tg" aria-hidden="true" />
+          <a className="ig-header-link" href={link("nav", GIFT)} data-cta="ig-nav">
+            <TelegramIcon aria-hidden="true" />
             <span>{t("headerBot")}</span>
-            <ArrowRight className="ig-header-arrow" size={14} strokeWidth={2.5} aria-hidden="true" />
           </a>
         </div>
       </header>
 
-      <div className="ig-wrap">
-        <main>
-          <section className="ig-entry" aria-labelledby="ig-title">
-            <div className="ig-intro">
-              <h1 id="ig-title">{t("heroTitle")}</h1>
-              <p className="ig-lead">{t("heroLead")}</p>
+      <main>
+        <section className="ig-hero" aria-labelledby="ig-title" data-cta="ig-hero">
+          <AngelBear alt={t("bearAlt")} />
+          <div className="ig-hero-body">
+            <h1 id="ig-title">{t("heroTitle")}</h1>
+            <p className="ig-lead">{t("heroLead")}</p>
+            <div className="ig-buy">
+              <p className="ig-price">{t("heroPrice", { price: giftPrice })}</p>
+              <BotButton href={link("hero", GIFT)} label={t("heroCta")} />
             </div>
-            <section className="ig-catalog" data-cta="ig-card" aria-labelledby="ig-products">
-              <h2 id="ig-products" className="sr-only">{t("catalogTitle")}</h2>
-              <div className="ig-catalog-preview">
-                {catalogRows.map((row, index) => (
-                  <div key={index} className="ig-catalog-lane">
-                    <div className="ig-catalog-track">
-                      {[index === 0, index !== 0].map((copy) => (
-                        <ul
-                          key={copy ? "copy" : "main"}
-                          className={`ig-catalog-strip${copy ? " ig-catalog-copy" : ""}`}
-                          aria-hidden={copy || undefined}
-                          inert={copy || undefined}
-                        >
-                          {row}
-                        </ul>
-                      ))}
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </section>
-          </section>
-
-          {/* ── Jonli raqamlar — aniq son, brauzer 30 soniyada yangilaydi ── */}
-          <section className="ig-block" aria-labelledby="ig-t-stats">
-            <h2 className="ig-h2" id="ig-t-stats">
-              <span className="ig-live-dot" aria-hidden />
-              {t("statsTitle")}
-            </h2>
-            <LiveStats
-              tiles={tiles}
-              locale={locale}
-              apiBase={PUBLIC_API_BASE}
-              ariaLabel={t("statsLabel")}
-              className="ig-panel ig-stats"
-            />
-          </section>
-
-          <section className="ig-block" aria-labelledby="ig-t-pay">
-            <h2 className="ig-h2" id="ig-t-pay">{t("payTitle")}</h2>
-            <div className="ig-catalog-lane ig-payment-lane">
-                <div className="ig-catalog-track">
-                  {[false, true].map((copy) => (
-                    <ul
-                      key={copy ? "copy" : "main"}
-                      className={`ig-payment-list ig-catalog-strip${copy ? " ig-catalog-copy" : ""}`}
-                      aria-hidden={copy || undefined}
-                      inert={copy || undefined}
-                    >
-                      {PAYMENT_METHODS.map((method) => (
-                        <li key={method.id} className="ig-payment-item">
-                          <span className={`ig-payment-icon is-${method.id}`} aria-hidden="true">
-                            {"image" in method ? (
-                              <Image src={`/pay/checkout/${method.image}`} alt="" width={60} height={60} unoptimized />
-                            ) : (
-                              <method.Icon size={30} strokeWidth={2.2} />
-                            )}
-                          </span>
-                          <span className="sr-only">
-                            {"label" in method ? t(method.label) : method.name}
-                          </span>
-                        </li>
-                      ))}
-                    </ul>
-                  ))}
-                </div>
-            </div>
-          </section>
-
-          {/* ── Reyting: aniq ball, ulushda to'lgan yulduzlar va har yulduz bo'yicha soni ── */}
-          {showRating ? (
-            <section className="ig-block" aria-labelledby="ig-t-rate">
-              <h2 className="ig-h2" id="ig-t-rate">{t("ratingTitle")}</h2>
-              <AnimatedRating value={reviews.rating.value} count={reviews.rating.count} rows={ratingRows(reviews)} />
-            </section>
-          ) : null}
-
-          {revSet.length ? (
-            <section className="ig-block" aria-labelledby="ig-t-revs">
-              <h2 className="ig-h2" id="ig-t-revs">{t("reviewsTitle")}</h2>
-              <ReviewStack>
-                {revSet.map((r) => (
-                  <ReviewCard
-                    key={r.id}
-                    r={r}
-                    verified={tv2("reviewsVerified")}
-                    locale={locale}
-                    dup={false}
-                    buyerLabel={buyerLabel}
-                  />
-                ))}
-              </ReviewStack>
-            </section>
-          ) : null}
-
-          <section className="ig-bottom-cta" aria-labelledby="ig-bottom-title" data-cta="ig-final">
-            <div className="ig-bottom-copy">
-              <span className="ig-bottom-mark" aria-hidden="true"><TelegramIcon /></span>
-              <div>
-                <h2 id="ig-bottom-title">{t("bottomTitle")}</h2>
-                <p>{t("bottomLead")}</p>
-              </div>
-            </div>
-            <BotButton href={link("cta")} label={t("headerBot")} className="ig-cta-bottom" />
-          </section>
-        </main>
-
-        <footer className="ig-foot" data-cta="ig-social">
-          <nav className="ig-social" aria-label={t("socialTitle")}>
-            {social.map(({ href, label, image }) => (
-              <a key={image} className="ig-soc" href={href} target="_blank" rel="noopener noreferrer">
-                <Image className="ig-soc-image" src={image} alt="" width={34} height={34} unoptimized />
-                <span className="ig-soc-l">{label}</span>
-                <ArrowUpRight className="ig-soc-arrow" size={13} aria-hidden="true" />
-              </a>
-            ))}
-          </nav>
-          <div className="ig-foot-meta">
-            <span>© {new Date().getFullYear()} StarsPaymee</span>
-            <div className="ig-foot-links">
-              <Link href="/aloqa">{tv2("footerContact")}</Link>
-              <Link href="/oferta">{tv2("footerOffer")}</Link>
-              <Link href="/maxfiylik">{tv2("footerPrivacy")}</Link>
-            </div>
+            <p className="ig-note">{t("heroNote")}</p>
           </div>
-        </footer>
-      </div>
+        </section>
 
+        <div className="ig-wrap">
+          <div className="ig-pair">
+            <section className="ig-sec" aria-labelledby="ig-t-ways">
+              <h2 id="ig-t-ways">{t("waysTitle")}</h2>
+              <table className="ig-ways">
+                <thead>
+                  <tr>
+                    <td />
+                    <th scope="col">{t("wayBot")} <b>{sum(FEATURED_GIFT.viaBotUzs)}</b></th>
+                    <th scope="col">{t("wayAccount")} <b>{sum(FEATURED_GIFT.viaAccountUzs)}</b></th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {ways.map((row) => (
+                    <tr key={row.label}>
+                      <th scope="row">{row.label}</th>
+                      <td>{row.bot}</td>
+                      <td>{row.account}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </section>
+
+            <section className="ig-sec" aria-labelledby="ig-t-steps">
+              <h2 id="ig-t-steps">{t("stepsTitle")}</h2>
+              <ol className="ig-steps">
+                <li>{t.rich("step1", { k: botKey })}</li>
+                <li>{t.rich("step2", { k: botKey })}</li>
+                <li>{t("step3")}</li>
+              </ol>
+            </section>
+          </div>
+
+          <section className="ig-sec" aria-labelledby="ig-t-pay">
+            <h2 id="ig-t-pay">{t("payTitle")}</h2>
+            <ul className="ig-pay">
+              {PAYMENT_METHODS.map((method) => (
+                <li key={method.id} className={`is-${method.id}`}>
+                  {"image" in method ? (
+                    <Image src={`/pay/checkout/${method.image}`} alt="" width={60} height={60} unoptimized />
+                  ) : (
+                    <method.Icon size={30} strokeWidth={2.2} aria-hidden="true" />
+                  )}
+                  <span className="sr-only">{"label" in method ? t(method.label) : method.name}</span>
+                </li>
+              ))}
+            </ul>
+            <p className="ig-small">
+              {t("payNote", {
+                percent: GATEWAY_MARKUP_PERCENT,
+                bot: formatAmount(gatewayPriceUzs(FEATURED_GIFT.viaBotUzs), locale).replace(/\s/g, "\u00a0"),
+                account: sum(gatewayPriceUzs(FEATURED_GIFT.viaAccountUzs)),
+              })}
+            </p>
+          </section>
+
+          <section className="ig-sec" aria-labelledby="ig-t-trust">
+            <h2 id="ig-t-trust">{t("trustTitle")}</h2>
+            <div className="ig-trust">
+              {showRating ? (
+                <AnimatedRating value={reviews.rating.value} count={reviews.rating.count} rows={ratingRows(reviews)} />
+              ) : null}
+              <LiveStats
+                tiles={tiles}
+                locale={locale}
+                apiBase={PUBLIC_API_BASE}
+                ariaLabel={t("statsLabel")}
+                className="ig-stats"
+              />
+            </div>
+            {revSet.length ? (
+              <ul className="ig-revs" tabIndex={0} aria-label={t("reviewsLabel")}>
+                {revSet.map((r) => (
+                  <li key={r.id} className="ig-rev">
+                    <Stars n={r.rating} small />
+                    <blockquote>{r.text}</blockquote>
+                    <p>
+                      <b>{cleanName(r.name, locale)}</b>
+                      <span>{buyerLabel(productLabel(r.product, locale))}</span>
+                      <time dateTime={r.date}>{r.date.split("-").reverse().join(".")}</time>
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            ) : null}
+          </section>
+
+          <section className="ig-sec" aria-labelledby="ig-t-more" data-cta="ig-card">
+            <h2 id="ig-t-more">{t("catalogTitle")}</h2>
+            <p className="ig-small">{t("catalogLead", { count: GAMES_AND_APPS.length })}</p>
+            <div className="ig-lanes">
+              <Lane>{catalog.slice(0, half)}</Lane>
+              <Lane reverse>{catalog.slice(half)}</Lane>
+            </div>
+          </section>
+
+          <section className="ig-final" aria-labelledby="ig-t-final" data-cta="ig-final">
+            <Image
+              className="ig-final-bear"
+              src="/insta/farishta/ayiqcha-nur.webp"
+              alt=""
+              width={320}
+              height={320}
+              unoptimized
+            />
+            <div className="ig-final-body">
+              <h2 id="ig-t-final">{t("bottomTitle")}</h2>
+              <p>{t("bottomLead", { price: giftPrice })}</p>
+              <BotButton href={link("cta", GIFT)} label={t("heroCta")} />
+              <a className="ig-final-other" href={link("cta")}>{t("bottomOther")}</a>
+            </div>
+          </section>
+        </div>
+      </main>
+
+      <footer className="ig-foot" data-cta="ig-social">
+        <nav className="ig-social" aria-label={t("socialTitle")}>
+          {social.map(({ href, label, image }) => (
+            <a key={image} href={href} target="_blank" rel="noopener noreferrer">
+              <Image src={image} alt="" width={38} height={38} unoptimized />
+              <span>{label}</span>
+            </a>
+          ))}
+        </nav>
+        <div className="ig-legal">
+          <span>© {new Date().getFullYear()} StarsPaymee</span>
+          <Link href="/aloqa">{tv2("footerContact")}</Link>
+          <Link href="/oferta">{tv2("footerOffer")}</Link>
+          <Link href="/maxfiylik">{tv2("footerPrivacy")}</Link>
+        </div>
+      </footer>
     </div>
   );
 }

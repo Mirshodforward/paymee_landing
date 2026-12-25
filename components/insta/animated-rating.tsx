@@ -49,7 +49,7 @@ export function AnimatedRating({ value, count, rows }: { value: number; count: n
   const starMax = Math.max(1, ...rows.map((row) => row.count));
 
   return (
-    <div ref={panel} className="ig-panel ig-rate">
+    <div ref={panel} className="ig-rate">
       <div className="ig-rate-score">
         <b aria-hidden="true">{format(value * progress)}</b>
         <span className="ig-rate-stars" role="img" aria-label={finalLabel} style={{ "--fill": `${fill}%` } as CSSProperties}>
