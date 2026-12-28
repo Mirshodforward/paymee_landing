@@ -318,6 +318,8 @@ import { post as p299 } from "./posts/299-android-telegram-premium-olish";
 import { post as p300 } from "./posts/300-premiumbot-ishlamayapti";
 import { post as p301 } from "./posts/301-uzum-bank-orqali-telegram-premium";
 import { post as p302 } from "./posts/302-telegram-premium-tolovda-ustama";
+import { post as p303 } from "./posts/303-chet-elga-telegram-premium-sovga";
+import { post as p304 } from "./posts/304-talabaga-telegram-premium-kerakmi";
 // Gift marketlar nomidan yozadigan soxta akkauntlar (Telegram ogohlantirishi)
 
 /** Barcha AEO-optimized maqolalar (sana bo‘yicha yangidan eskiga). */
@@ -543,6 +545,8 @@ export const aeoPosts: RegisteredPost[] = [
   p300,
   p301,
   p302,
+  p303,
+  p304,
 ].sort((a, b) => (a.datePublished < b.datePublished ? 1 : a.datePublished > b.datePublished ? -1 : 0));
 
 const bySlug = new Map(aeoPosts.map((p) => [p.slug, p]));
