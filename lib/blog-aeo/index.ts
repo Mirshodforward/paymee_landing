@@ -320,6 +320,8 @@ import { post as p301 } from "./posts/301-uzum-bank-orqali-telegram-premium";
 import { post as p302 } from "./posts/302-telegram-premium-tolovda-ustama";
 import { post as p303 } from "./posts/303-chet-elga-telegram-premium-sovga";
 import { post as p304 } from "./posts/304-talabaga-telegram-premium-kerakmi";
+// 2026-12-31 (Avtoblogyoz): Username’siz odamga Telegram Premium sovg‘a qilish
+import { post as p305 } from "./posts/305-usernamesiz-premium-sovga";
 // Gift marketlar nomidan yozadigan soxta akkauntlar (Telegram ogohlantirishi)
 
 /** Barcha AEO-optimized maqolalar (sana bo‘yicha yangidan eskiga). */
@@ -547,6 +549,7 @@ export const aeoPosts: RegisteredPost[] = [
   p302,
   p303,
   p304,
+  p305,
 ].sort((a, b) => (a.datePublished < b.datePublished ? 1 : a.datePublished > b.datePublished ? -1 : 0));
 
 const bySlug = new Map(aeoPosts.map((p) => [p.slug, p]));
