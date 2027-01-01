@@ -334,6 +334,8 @@ import { post as p309 } from "./posts/309-blood-strike-gold-sotib-olish";
 import { post as p310 } from "./posts/310-mobile-legends-skin-uchun-olmos-hisoblash";
 // 2027-01-01 (Avtoblogyoz): Brawl Stars donat Uzbekistan — xaridning 7 qadami qanday?
 import { post as p311 } from "./posts/311-brawl-stars-donat-uzbekistan";
+// 2027-01-01 (Avtoblogyoz): Brawl Pass Plus farqi — mavsum skini uchun Plus shartmi?
+import { post as p312 } from "./posts/312-brawl-pass-plus-farqi";
 // Gift marketlar nomidan yozadigan soxta akkauntlar (Telegram ogohlantirishi)
 
 /** Barcha AEO-optimized maqolalar (sana bo‘yicha yangidan eskiga). */
@@ -568,6 +570,7 @@ export const aeoPosts: RegisteredPost[] = [
   p309,
   p310,
   p311,
+  p312,
 ].sort((a, b) => (a.datePublished < b.datePublished ? 1 : a.datePublished > b.datePublished ? -1 : 0));
 
 const bySlug = new Map(aeoPosts.map((p) => [p.slug, p]));
