@@ -332,6 +332,8 @@ import { post as p308 } from "./posts/308-xodimlarga-telegram-premium-olinganda-
 import { post as p309 } from "./posts/309-blood-strike-gold-sotib-olish";
 // 2027-01-01 (Avtoblogyoz): Skin uchun olmos hisoblash — 899 ga qancha yetmaydi?
 import { post as p310 } from "./posts/310-mobile-legends-skin-uchun-olmos-hisoblash";
+// 2027-01-01 (Avtoblogyoz): Brawl Stars donat Uzbekistan — xaridning 7 qadami qanday?
+import { post as p311 } from "./posts/311-brawl-stars-donat-uzbekistan";
 // Gift marketlar nomidan yozadigan soxta akkauntlar (Telegram ogohlantirishi)
 
 /** Barcha AEO-optimized maqolalar (sana bo‘yicha yangidan eskiga). */
@@ -565,6 +567,7 @@ export const aeoPosts: RegisteredPost[] = [
   p308,
   p309,
   p310,
+  p311,
 ].sort((a, b) => (a.datePublished < b.datePublished ? 1 : a.datePublished > b.datePublished ? -1 : 0));
 
 const bySlug = new Map(aeoPosts.map((p) => [p.slug, p]));
