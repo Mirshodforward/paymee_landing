@@ -336,6 +336,8 @@ import { post as p310 } from "./posts/310-mobile-legends-skin-uchun-olmos-hisobl
 import { post as p311 } from "./posts/311-brawl-stars-donat-uzbekistan";
 // 2027-01-01 (Avtoblogyoz): Brawl Pass Plus farqi — mavsum skini uchun Plus shartmi?
 import { post as p312 } from "./posts/312-brawl-pass-plus-farqi";
+// 2027-01-02 (Avtoblogyoz): CODM Player ID: 4 qadam va UID bilan adashmaslik
+import { post as p313 } from "./posts/313-codm-player-id-qayerda-uid-farqi";
 // Gift marketlar nomidan yozadigan soxta akkauntlar (Telegram ogohlantirishi)
 
 /** Barcha AEO-optimized maqolalar (sana bo‘yicha yangidan eskiga). */
@@ -571,6 +573,7 @@ export const aeoPosts: RegisteredPost[] = [
   p310,
   p311,
   p312,
+  p313,
 ].sort((a, b) => (a.datePublished < b.datePublished ? 1 : a.datePublished > b.datePublished ? -1 : 0));
 
 const bySlug = new Map(aeoPosts.map((p) => [p.slug, p]));
