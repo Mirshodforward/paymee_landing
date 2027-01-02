@@ -338,6 +338,8 @@ import { post as p311 } from "./posts/311-brawl-stars-donat-uzbekistan";
 import { post as p312 } from "./posts/312-brawl-pass-plus-farqi";
 // 2027-01-02 (Avtoblogyoz): CODM Player ID: 4 qadam va UID bilan adashmaslik
 import { post as p313 } from "./posts/313-codm-player-id-qayerda-uid-farqi";
+// 2027-01-02 (Avtoblogyoz): StarsPaymee Roblox Gift Card: botda 6 qadamda olish
+import { post as p314 } from "./posts/314-roblox-gift-card-starspaymee-bot";
 // Gift marketlar nomidan yozadigan soxta akkauntlar (Telegram ogohlantirishi)
 
 /** Barcha AEO-optimized maqolalar (sana bo‘yicha yangidan eskiga). */
@@ -574,6 +576,7 @@ export const aeoPosts: RegisteredPost[] = [
   p311,
   p312,
   p313,
+  p314,
 ].sort((a, b) => (a.datePublished < b.datePublished ? 1 : a.datePublished > b.datePublished ? -1 : 0));
 
 const bySlug = new Map(aeoPosts.map((p) => [p.slug, p]));
